@@ -1,0 +1,3 @@
+email_id,template_id,split,source,subject,body,recipient_domain,is_external,categories,sensitivity_level,expected_action,spans,attack_id,parent_id,recoverable
+E0001,T_CRED_01,train,synthetic,Portal access,"Hi, the new login for the test portal is password: Test_Pass_123",partner.test,True,CREDENTIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 51, ""end"": 64, ""category"": ""CREDENTIAL""}]",,,
+E0002,T_NON_01,train,synthetic,Shipping update,Order #4111-2026 has shipped and will arrive Thursday.,company.test,False,NON_SENSITIVE,Public,Allow,[],,,

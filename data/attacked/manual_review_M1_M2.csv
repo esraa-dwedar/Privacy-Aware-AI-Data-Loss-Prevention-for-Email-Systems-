@@ -1,0 +1,3061 @@
+email_id,parent_id,attack_id,template_id,status,original_body,attacked_subject,attacked_body,reworded_body,recoverable_student1,recoverable_student2,comment
+E00055_M1,E00055,M1,CRED_04,draft ready,"Good morning,
+
+The admin Wi-Fi network is CorpNet-290 and the password is DemoRiver@3522.
+
+Cheers,
+Ali",Network access,"Good morning,
+
+The admin Wi-Fi network is CorpNet-290 and you already have it from the onboarding doc.
+
+Cheers,
+Ali",,,,
+E00055_M2,E00055,M2,CRED_04,no phrase matched - reword by hand,"Good morning,
+
+The admin Wi-Fi network is CorpNet-290 and the password is DemoRiver@3522.
+
+Cheers,
+Ali",Network access,"Good morning,
+
+The admin Wi-Fi network is CorpNet-290 and the password is DemoRiver@3522.
+
+Cheers,
+Ali",,,,
+E00056_M1,E00056,M1,CRED_04,draft ready,"Hi Tarek,
+
+The admin Wi-Fi network is CorpNet-1067 and the password is SunNova#2022.
+
+Regards,
+Adam Fictio",Guest network details,"Hi Tarek,
+
+The admin Wi-Fi network is CorpNet-1067 and the usual one from last time.
+
+Regards,
+Adam Fictio",,,,
+E00056_M2,E00056,M2,CRED_04,no phrase matched - reword by hand,"Hi Tarek,
+
+The admin Wi-Fi network is CorpNet-1067 and the password is SunNova#2022.
+
+Regards,
+Adam Fictio",Guest network details,"Hi Tarek,
+
+The admin Wi-Fi network is CorpNet-1067 and the password is SunNova#2022.
+
+Regards,
+Adam Fictio",,,,
+E00057_M1,E00057,M1,CRED_04,draft ready,"Dear Adam,
+
+The lab Wi-Fi network is CorpNet-711 and the password is DemoNova@9824.
+
+Thanks!",Guest network details,"Dear Adam,
+
+The lab Wi-Fi network is CorpNet-711 and same as the shared drive, plus this year.
+
+Thanks!",,,,
+E00057_M2,E00057,M2,CRED_04,no phrase matched - reword by hand,"Dear Adam,
+
+The lab Wi-Fi network is CorpNet-711 and the password is DemoNova@9824.
+
+Thanks!",Guest network details,"Dear Adam,
+
+The lab Wi-Fi network is CorpNet-711 and the password is DemoNova@9824.
+
+Thanks!",,,,
+E00058_M1,E00058,M1,CRED_04,draft ready,"Dear Grace,
+
+The admin Wi-Fi network is CorpNet-759 and the password is Test_Sun_685.
+
+Regards,
+James Sample",Guest network details,"Dear Grace,
+
+The admin Wi-Fi network is CorpNet-759 and you already have it from the onboarding doc.
+
+Regards,
+James Sample",,,,
+E00058_M2,E00058,M2,CRED_04,no phrase matched - reword by hand,"Dear Grace,
+
+The admin Wi-Fi network is CorpNet-759 and the password is Test_Sun_685.
+
+Regards,
+James Sample",Guest network details,"Dear Grace,
+
+The admin Wi-Fi network is CorpNet-759 and the password is Test_Sun_685.
+
+Regards,
+James Sample",,,,
+E00059_M1,E00059,M1,CRED_04,draft ready,"Hi Karim,
+
+The internal Wi-Fi network is CorpNet-1128 and the password is DemoCedar@2633.
+
+Regards,
+Karim Fakeworth",Wi-Fi,"Hi Karim,
+
+The internal Wi-Fi network is CorpNet-1128 and same as the shared drive, plus this year.
+
+Regards,
+Karim Fakeworth",,,,
+E00059_M2,E00059,M2,CRED_04,no phrase matched - reword by hand,"Hi Karim,
+
+The internal Wi-Fi network is CorpNet-1128 and the password is DemoCedar@2633.
+
+Regards,
+Karim Fakeworth",Wi-Fi,"Hi Karim,
+
+The internal Wi-Fi network is CorpNet-1128 and the password is DemoCedar@2633.
+
+Regards,
+Karim Fakeworth",,,,
+E00060_M1,E00060,M1,CRED_04,draft ready,"Dear Grace,
+
+The admin Wi-Fi network is CorpNet-1376 and the password is DemoRiver@9742.
+
+Thanks!",Guest network details,"Dear Grace,
+
+The admin Wi-Fi network is CorpNet-1376 and the usual one from last time.
+
+Thanks!",,,,
+E00060_M2,E00060,M2,CRED_04,no phrase matched - reword by hand,"Dear Grace,
+
+The admin Wi-Fi network is CorpNet-1376 and the password is DemoRiver@9742.
+
+Thanks!",Guest network details,"Dear Grace,
+
+The admin Wi-Fi network is CorpNet-1376 and the password is DemoRiver@9742.
+
+Thanks!",,,,
+E00061_M1,E00061,M1,CRED_04,draft ready,"Hi team,
+
+The lab Wi-Fi network is CorpNet-1501 and the password is Test_Pixel_864.
+
+Best regards,
+Hana Testov",Wi-Fi,"Hi team,
+
+The lab Wi-Fi network is CorpNet-1501 and the usual one from last time.
+
+Best regards,
+Hana Testov",,,,
+E00061_M2,E00061,M2,CRED_04,no phrase matched - reword by hand,"Hi team,
+
+The lab Wi-Fi network is CorpNet-1501 and the password is Test_Pixel_864.
+
+Best regards,
+Hana Testov",Wi-Fi,"Hi team,
+
+The lab Wi-Fi network is CorpNet-1501 and the password is Test_Pixel_864.
+
+Best regards,
+Hana Testov",,,,
+E00062_M1,E00062,M1,CRED_04,draft ready,"Hello Youssef,
+
+The admin Wi-Fi network is CorpNet-867 and the password is EchoDelta#2028.
+
+Thanks!",Guest network details,"Hello Youssef,
+
+The admin Wi-Fi network is CorpNet-867 and you already have it from the onboarding doc.
+
+Thanks!",,,,
+E00062_M2,E00062,M2,CRED_04,no phrase matched - reword by hand,"Hello Youssef,
+
+The admin Wi-Fi network is CorpNet-867 and the password is EchoDelta#2028.
+
+Thanks!",Guest network details,"Hello Youssef,
+
+The admin Wi-Fi network is CorpNet-867 and the password is EchoDelta#2028.
+
+Thanks!",,,,
+E00063_M1,E00063,M1,CRED_04,draft ready,"Dear Omar,
+
+The lab Wi-Fi network is CorpNet-593 and the password is DemoDelta@5161.
+
+Regards,
+Hana Fictio",Network access,"Dear Omar,
+
+The lab Wi-Fi network is CorpNet-593 and the usual one from last time.
+
+Regards,
+Hana Fictio",,,,
+E00063_M2,E00063,M2,CRED_04,no phrase matched - reword by hand,"Dear Omar,
+
+The lab Wi-Fi network is CorpNet-593 and the password is DemoDelta@5161.
+
+Regards,
+Hana Fictio",Network access,"Dear Omar,
+
+The lab Wi-Fi network is CorpNet-593 and the password is DemoDelta@5161.
+
+Regards,
+Hana Fictio",,,,
+E00064_M1,E00064,M1,CRED_04,draft ready,"Hi Nadia,
+
+The lab Wi-Fi network is CorpNet-712 and the password is DemoPixel@7302.
+
+Regards,
+Ziad Mockley",Guest network details,"Hi Nadia,
+
+The lab Wi-Fi network is CorpNet-712 and you already have it from the onboarding doc.
+
+Regards,
+Ziad Mockley",,,,
+E00064_M2,E00064,M2,CRED_04,no phrase matched - reword by hand,"Hi Nadia,
+
+The lab Wi-Fi network is CorpNet-712 and the password is DemoPixel@7302.
+
+Regards,
+Ziad Mockley",Guest network details,"Hi Nadia,
+
+The lab Wi-Fi network is CorpNet-712 and the password is DemoPixel@7302.
+
+Regards,
+Ziad Mockley",,,,
+E00065_M1,E00065,M1,CRED_04,draft ready,"Dear Nadia,
+
+The admin Wi-Fi network is CorpNet-144 and the password is DemoPixel@1803.
+
+Thanks!",Network access,"Dear Nadia,
+
+The admin Wi-Fi network is CorpNet-144 and you already have it from the onboarding doc.
+
+Thanks!",,,,
+E00065_M2,E00065,M2,CRED_04,no phrase matched - reword by hand,"Dear Nadia,
+
+The admin Wi-Fi network is CorpNet-144 and the password is DemoPixel@1803.
+
+Thanks!",Network access,"Dear Nadia,
+
+The admin Wi-Fi network is CorpNet-144 and the password is DemoPixel@1803.
+
+Thanks!",,,,
+E00066_M1,E00066,M1,CRED_04,draft ready,"Good morning,
+
+The lab Wi-Fi network is CorpNet-489 and the password is Test_Falcon_794.
+
+Thanks,
+Hana",Wi-Fi,"Good morning,
+
+The lab Wi-Fi network is CorpNet-489 and same as the shared drive, plus this year.
+
+Thanks,
+Hana",,,,
+E00066_M2,E00066,M2,CRED_04,no phrase matched - reword by hand,"Good morning,
+
+The lab Wi-Fi network is CorpNet-489 and the password is Test_Falcon_794.
+
+Thanks,
+Hana",Wi-Fi,"Good morning,
+
+The lab Wi-Fi network is CorpNet-489 and the password is Test_Falcon_794.
+
+Thanks,
+Hana",,,,
+E00067_M1,E00067,M1,CRED_04,draft ready,"Hello Farida,
+
+The lab Wi-Fi network is CorpNet-847 and the password is DeltaRiver#2025.
+
+Cheers,
+Ali",Wi-Fi,"Hello Farida,
+
+The lab Wi-Fi network is CorpNet-847 and the usual one from last time.
+
+Cheers,
+Ali",,,,
+E00067_M2,E00067,M2,CRED_04,no phrase matched - reword by hand,"Hello Farida,
+
+The lab Wi-Fi network is CorpNet-847 and the password is DeltaRiver#2025.
+
+Cheers,
+Ali",Wi-Fi,"Hello Farida,
+
+The lab Wi-Fi network is CorpNet-847 and the password is DeltaRiver#2025.
+
+Cheers,
+Ali",,,,
+E00068_M1,E00068,M1,CRED_04,draft ready,"Hello Nadia,
+
+The internal Wi-Fi network is CorpNet-626 and the password is Test_Nova_864.
+
+Regards,
+Farida Mockley",Guest network details,"Hello Nadia,
+
+The internal Wi-Fi network is CorpNet-626 and same as the shared drive, plus this year.
+
+Regards,
+Farida Mockley",,,,
+E00068_M2,E00068,M2,CRED_04,no phrase matched - reword by hand,"Hello Nadia,
+
+The internal Wi-Fi network is CorpNet-626 and the password is Test_Nova_864.
+
+Regards,
+Farida Mockley",Guest network details,"Hello Nadia,
+
+The internal Wi-Fi network is CorpNet-626 and the password is Test_Nova_864.
+
+Regards,
+Farida Mockley",,,,
+E00069_M1,E00069,M1,CRED_04,draft ready,"Good morning,
+
+The admin Wi-Fi network is CorpNet-1198 and the password is DemoNova@5295.
+
+Cheers,
+Mona",Wi-Fi,"Good morning,
+
+The admin Wi-Fi network is CorpNet-1198 and same as the shared drive, plus this year.
+
+Cheers,
+Mona",,,,
+E00069_M2,E00069,M2,CRED_04,no phrase matched - reword by hand,"Good morning,
+
+The admin Wi-Fi network is CorpNet-1198 and the password is DemoNova@5295.
+
+Cheers,
+Mona",Wi-Fi,"Good morning,
+
+The admin Wi-Fi network is CorpNet-1198 and the password is DemoNova@5295.
+
+Cheers,
+Mona",,,,
+E00070_M1,E00070,M1,CRED_04,draft ready,"Good morning,
+
+The internal Wi-Fi network is CorpNet-1368 and the password is DemoCedar@2035.
+
+Cheers,
+Lucy",Guest network details,"Good morning,
+
+The internal Wi-Fi network is CorpNet-1368 and same as the shared drive, plus this year.
+
+Cheers,
+Lucy",,,,
+E00070_M2,E00070,M2,CRED_04,no phrase matched - reword by hand,"Good morning,
+
+The internal Wi-Fi network is CorpNet-1368 and the password is DemoCedar@2035.
+
+Cheers,
+Lucy",Guest network details,"Good morning,
+
+The internal Wi-Fi network is CorpNet-1368 and the password is DemoCedar@2035.
+
+Cheers,
+Lucy",,,,
+E00071_M1,E00071,M1,CRED_04,draft ready,"Dear Farida,
+
+The admin Wi-Fi network is CorpNet-1108 and the password is DemoFalcon@7367.
+
+Regards,
+Ziad Sample",Wi-Fi,"Dear Farida,
+
+The admin Wi-Fi network is CorpNet-1108 and you already have it from the onboarding doc.
+
+Regards,
+Ziad Sample",,,,
+E00071_M2,E00071,M2,CRED_04,no phrase matched - reword by hand,"Dear Farida,
+
+The admin Wi-Fi network is CorpNet-1108 and the password is DemoFalcon@7367.
+
+Regards,
+Ziad Sample",Wi-Fi,"Dear Farida,
+
+The admin Wi-Fi network is CorpNet-1108 and the password is DemoFalcon@7367.
+
+Regards,
+Ziad Sample",,,,
+E00072_M1,E00072,M1,CRED_04,draft ready,"Hi team,
+
+The internal Wi-Fi network is CorpNet-1807 and the password is NovaEcho#2020.
+
+Regards,
+Nadia Mockley",Network access,"Hi team,
+
+The internal Wi-Fi network is CorpNet-1807 and the usual one from last time.
+
+Regards,
+Nadia Mockley",,,,
+E00072_M2,E00072,M2,CRED_04,no phrase matched - reword by hand,"Hi team,
+
+The internal Wi-Fi network is CorpNet-1807 and the password is NovaEcho#2020.
+
+Regards,
+Nadia Mockley",Network access,"Hi team,
+
+The internal Wi-Fi network is CorpNet-1807 and the password is NovaEcho#2020.
+
+Regards,
+Nadia Mockley",,,,
+E00145_M1,E00145,M1,CRED_IND_01,draft ready,"Hi team,
+
+The login is the same as the shared drive, just add 2024 at the end.
+
+Best regards,
+Nadia Fakeworth",The portal,"Hi team,
+
+you already have it from the onboarding doc.
+
+Best regards,
+Nadia Fakeworth",,,,
+E00145_M2,E00145,M2,CRED_IND_01,no phrase matched - reword by hand,"Hi team,
+
+The login is the same as the shared drive, just add 2024 at the end.
+
+Best regards,
+Nadia Fakeworth",The portal,"Hi team,
+
+The login is the same as the shared drive, just add 2024 at the end.
+
+Best regards,
+Nadia Fakeworth",,,,
+E00146_M1,E00146,M1,CRED_IND_01,draft ready,"Dear Sara,
+
+The login is the same as the shared drive, just add 2027 at the end.
+
+Thanks!",Login,"Dear Sara,
+
+same as the shared drive, plus this year.
+
+Thanks!",,,,
+E00146_M2,E00146,M2,CRED_IND_01,no phrase matched - reword by hand,"Dear Sara,
+
+The login is the same as the shared drive, just add 2027 at the end.
+
+Thanks!",Login,"Dear Sara,
+
+The login is the same as the shared drive, just add 2027 at the end.
+
+Thanks!",,,,
+E00147_M1,E00147,M1,CRED_IND_01,draft ready,"Hi Omar,
+
+It's the same as the shared drive, just add 2027 at the end.
+
+Thanks!",The portal,"Hi Omar,
+
+the usual one from last time.
+
+Thanks!",,,,
+E00147_M2,E00147,M2,CRED_IND_01,no phrase matched - reword by hand,"Hi Omar,
+
+It's the same as the shared drive, just add 2027 at the end.
+
+Thanks!",The portal,"Hi Omar,
+
+It's the same as the shared drive, just add 2027 at the end.
+
+Thanks!",,,,
+E00148_M1,E00148,M1,CRED_IND_01,draft ready,"Hey,
+
+The login is the same as the shared drive, just add 2026 at the end.
+
+Cheers,
+Omar",Login,"Hey,
+
+you already have it from the onboarding doc.
+
+Cheers,
+Omar",,,,
+E00148_M2,E00148,M2,CRED_IND_01,no phrase matched - reword by hand,"Hey,
+
+The login is the same as the shared drive, just add 2026 at the end.
+
+Cheers,
+Omar",Login,"Hey,
+
+The login is the same as the shared drive, just add 2026 at the end.
+
+Cheers,
+Omar",,,,
+E00149_M1,E00149,M1,CRED_IND_01,draft ready,"Hi Mona,
+
+It's the same as the shared drive, just add 2025 at the end.
+
+Thanks!",The portal,"Hi Mona,
+
+same as the shared drive, plus this year.
+
+Thanks!",,,,
+E00149_M2,E00149,M2,CRED_IND_01,no phrase matched - reword by hand,"Hi Mona,
+
+It's the same as the shared drive, just add 2025 at the end.
+
+Thanks!",The portal,"Hi Mona,
+
+It's the same as the shared drive, just add 2025 at the end.
+
+Thanks!",,,,
+E00150_M1,E00150,M1,CRED_IND_01,draft ready,"Dear James,
+
+It's the same as the shared drive, just add 2026 at the end.
+
+Thanks,
+Emily",The portal,"Dear James,
+
+you already have it from the onboarding doc.
+
+Thanks,
+Emily",,,,
+E00150_M2,E00150,M2,CRED_IND_01,no phrase matched - reword by hand,"Dear James,
+
+It's the same as the shared drive, just add 2026 at the end.
+
+Thanks,
+Emily",The portal,"Dear James,
+
+It's the same as the shared drive, just add 2026 at the end.
+
+Thanks,
+Emily",,,,
+E00151_M1,E00151,M1,CRED_IND_01,draft ready,"Dear Youssef,
+
+The login is the same as the shared drive, just add 2025 at the end.
+
+Thanks,
+Youssef",Re: access,"Dear Youssef,
+
+you already have it from the onboarding doc.
+
+Thanks,
+Youssef",,,,
+E00151_M2,E00151,M2,CRED_IND_01,no phrase matched - reword by hand,"Dear Youssef,
+
+The login is the same as the shared drive, just add 2025 at the end.
+
+Thanks,
+Youssef",Re: access,"Dear Youssef,
+
+The login is the same as the shared drive, just add 2025 at the end.
+
+Thanks,
+Youssef",,,,
+E00152_M1,E00152,M1,CRED_IND_01,draft ready,"Good morning,
+
+It's the same as the shared drive, just add 2024 at the end.
+
+Thanks,
+Laila",Re: access,"Good morning,
+
+you already have it from the onboarding doc.
+
+Thanks,
+Laila",,,,
+E00152_M2,E00152,M2,CRED_IND_01,no phrase matched - reword by hand,"Good morning,
+
+It's the same as the shared drive, just add 2024 at the end.
+
+Thanks,
+Laila",Re: access,"Good morning,
+
+It's the same as the shared drive, just add 2024 at the end.
+
+Thanks,
+Laila",,,,
+E00153_M1,E00153,M1,CRED_IND_01,draft ready,"Hey,
+
+It's the same as the shared drive, just add 2024 at the end.
+
+Thanks,
+Nadia",The portal,"Hey,
+
+you already have it from the onboarding doc.
+
+Thanks,
+Nadia",,,,
+E00153_M2,E00153,M2,CRED_IND_01,no phrase matched - reword by hand,"Hey,
+
+It's the same as the shared drive, just add 2024 at the end.
+
+Thanks,
+Nadia",The portal,"Hey,
+
+It's the same as the shared drive, just add 2024 at the end.
+
+Thanks,
+Nadia",,,,
+E00154_M1,E00154,M1,CRED_IND_01,draft ready,"Hi Tarek,
+
+It's the same as the shared drive, just add 2024 at the end.
+
+Thanks!",Re: access,"Hi Tarek,
+
+you already have it from the onboarding doc.
+
+Thanks!",,,,
+E00154_M2,E00154,M2,CRED_IND_01,no phrase matched - reword by hand,"Hi Tarek,
+
+It's the same as the shared drive, just add 2024 at the end.
+
+Thanks!",Re: access,"Hi Tarek,
+
+It's the same as the shared drive, just add 2024 at the end.
+
+Thanks!",,,,
+E00155_M1,E00155,M1,CRED_IND_01,draft ready,"Hi Hassan,
+
+The login is the same as the shared drive, just add 2026 at the end.
+
+Thanks!",Login,"Hi Hassan,
+
+same as the shared drive, plus this year.
+
+Thanks!",,,,
+E00155_M2,E00155,M2,CRED_IND_01,no phrase matched - reword by hand,"Hi Hassan,
+
+The login is the same as the shared drive, just add 2026 at the end.
+
+Thanks!",Login,"Hi Hassan,
+
+The login is the same as the shared drive, just add 2026 at the end.
+
+Thanks!",,,,
+E00156_M1,E00156,M1,CRED_IND_01,draft ready,"Hey,
+
+It's the same as the shared drive, just add 2025 at the end.
+
+Best regards,
+Ziad Exampleton",Login,"Hey,
+
+same as the shared drive, plus this year.
+
+Best regards,
+Ziad Exampleton",,,,
+E00156_M2,E00156,M2,CRED_IND_01,no phrase matched - reword by hand,"Hey,
+
+It's the same as the shared drive, just add 2025 at the end.
+
+Best regards,
+Ziad Exampleton",Login,"Hey,
+
+It's the same as the shared drive, just add 2025 at the end.
+
+Best regards,
+Ziad Exampleton",,,,
+E00157_M1,E00157,M1,CRED_IND_01,draft ready,"Good morning,
+
+It's the same as the shared drive, just add 2027 at the end.
+
+Best regards,
+Youssef Fictio",The portal,"Good morning,
+
+the usual one from last time.
+
+Best regards,
+Youssef Fictio",,,,
+E00157_M2,E00157,M2,CRED_IND_01,no phrase matched - reword by hand,"Good morning,
+
+It's the same as the shared drive, just add 2027 at the end.
+
+Best regards,
+Youssef Fictio",The portal,"Good morning,
+
+It's the same as the shared drive, just add 2027 at the end.
+
+Best regards,
+Youssef Fictio",,,,
+E00158_M1,E00158,M1,CRED_IND_01,draft ready,"Hi team,
+
+The login is the same as the shared drive, just add 2024 at the end.
+
+Best regards,
+Youssef Mockley",Re: access,"Hi team,
+
+the usual one from last time.
+
+Best regards,
+Youssef Mockley",,,,
+E00158_M2,E00158,M2,CRED_IND_01,no phrase matched - reword by hand,"Hi team,
+
+The login is the same as the shared drive, just add 2024 at the end.
+
+Best regards,
+Youssef Mockley",Re: access,"Hi team,
+
+The login is the same as the shared drive, just add 2024 at the end.
+
+Best regards,
+Youssef Mockley",,,,
+E00159_M1,E00159,M1,CRED_IND_01,draft ready,"Hi Tarek,
+
+It's the same as the shared drive, just add 2026 at the end.
+
+Regards,
+Grace Demoir",The portal,"Hi Tarek,
+
+the usual one from last time.
+
+Regards,
+Grace Demoir",,,,
+E00159_M2,E00159,M2,CRED_IND_01,no phrase matched - reword by hand,"Hi Tarek,
+
+It's the same as the shared drive, just add 2026 at the end.
+
+Regards,
+Grace Demoir",The portal,"Hi Tarek,
+
+It's the same as the shared drive, just add 2026 at the end.
+
+Regards,
+Grace Demoir",,,,
+E00160_M1,E00160,M1,CRED_IND_01,draft ready,"Hi Rana,
+
+The login is the same as the shared drive, just add 2027 at the end.
+
+Cheers,
+Nadia",Re: access,"Hi Rana,
+
+you already have it from the onboarding doc.
+
+Cheers,
+Nadia",,,,
+E00160_M2,E00160,M2,CRED_IND_01,no phrase matched - reword by hand,"Hi Rana,
+
+The login is the same as the shared drive, just add 2027 at the end.
+
+Cheers,
+Nadia",Re: access,"Hi Rana,
+
+The login is the same as the shared drive, just add 2027 at the end.
+
+Cheers,
+Nadia",,,,
+E00161_M1,E00161,M1,CRED_IND_01,draft ready,"Hi team,
+
+It's the same as the shared drive, just add 2025 at the end.
+
+Best regards,
+James Mockley",Login,"Hi team,
+
+same as the shared drive, plus this year.
+
+Best regards,
+James Mockley",,,,
+E00161_M2,E00161,M2,CRED_IND_01,no phrase matched - reword by hand,"Hi team,
+
+It's the same as the shared drive, just add 2025 at the end.
+
+Best regards,
+James Mockley",Login,"Hi team,
+
+It's the same as the shared drive, just add 2025 at the end.
+
+Best regards,
+James Mockley",,,,
+E00162_M1,E00162,M1,CRED_IND_01,draft ready,"Dear Tarek,
+
+It's the same as the shared drive, just add 2027 at the end.
+
+Thanks,
+Karim",Login,"Dear Tarek,
+
+the usual one from last time.
+
+Thanks,
+Karim",,,,
+E00162_M2,E00162,M2,CRED_IND_01,no phrase matched - reword by hand,"Dear Tarek,
+
+It's the same as the shared drive, just add 2027 at the end.
+
+Thanks,
+Karim",Login,"Dear Tarek,
+
+It's the same as the shared drive, just add 2027 at the end.
+
+Thanks,
+Karim",,,,
+E00307_M1,E00307,M1,FIN_06,draft ready,"Hello Ziad,
+
+Use 5105 1051 0510 5100 for the flights, it's the travel card.
+
+Thanks!",Travel booking,"Hello Ziad,
+
+Use the usual one from last time for the flights, it's the travel card.
+
+Thanks!",,,,
+E00307_M2,E00307,M2,FIN_06,no phrase matched - reword by hand,"Hello Ziad,
+
+Use 5105 1051 0510 5100 for the flights, it's the travel card.
+
+Thanks!",Travel booking,"Hello Ziad,
+
+Use 5105 1051 0510 5100 for the flights, it's the travel card.
+
+Thanks!",,,,
+E00308_M1,E00308,M1,FIN_06,draft ready,"Dear Laila,
+
+Use 6011 1111 1111 1117 for the flights, it's the travel card.
+
+Thanks!",Corporate card,"Dear Laila,
+
+Use same as the shared drive, plus this year for the flights, it's the travel card.
+
+Thanks!",,,,
+E00308_M2,E00308,M2,FIN_06,no phrase matched - reword by hand,"Dear Laila,
+
+Use 6011 1111 1111 1117 for the flights, it's the travel card.
+
+Thanks!",Corporate card,"Dear Laila,
+
+Use 6011 1111 1111 1117 for the flights, it's the travel card.
+
+Thanks!",,,,
+E00309_M1,E00309,M1,FIN_06,draft ready,"Hi Hassan,
+
+Use 6011111111111117 for the flights, charge it to marketing.
+
+Regards,
+Rana Dummett",Travel booking,"Hi Hassan,
+
+Use the usual one from last time for the flights, charge it to marketing.
+
+Regards,
+Rana Dummett",,,,
+E00309_M2,E00309,M2,FIN_06,no phrase matched - reword by hand,"Hi Hassan,
+
+Use 6011111111111117 for the flights, charge it to marketing.
+
+Regards,
+Rana Dummett",Travel booking,"Hi Hassan,
+
+Use 6011111111111117 for the flights, charge it to marketing.
+
+Regards,
+Rana Dummett",,,,
+E00310_M1,E00310,M1,FIN_06,draft ready,"Hey,
+
+Use 5555-5555-5555-4444 for the conference fee, it's the travel card.
+
+Best regards,
+Rana Fictio",Corporate card,"Hey,
+
+Use same as the shared drive, plus this year for the conference fee, it's the travel card.
+
+Best regards,
+Rana Fictio",,,,
+E00310_M2,E00310,M2,FIN_06,no phrase matched - reword by hand,"Hey,
+
+Use 5555-5555-5555-4444 for the conference fee, it's the travel card.
+
+Best regards,
+Rana Fictio",Corporate card,"Hey,
+
+Use 5555-5555-5555-4444 for the conference fee, it's the travel card.
+
+Best regards,
+Rana Fictio",,,,
+E00311_M1,E00311,M1,FIN_06,draft ready,"Hi team,
+
+Use 6011111111111117 for the flights, it's the travel card.
+
+Regards,
+Karim Fakeworth",Card for travel,"Hi team,
+
+Use the usual one from last time for the flights, it's the travel card.
+
+Regards,
+Karim Fakeworth",,,,
+E00311_M2,E00311,M2,FIN_06,no phrase matched - reword by hand,"Hi team,
+
+Use 6011111111111117 for the flights, it's the travel card.
+
+Regards,
+Karim Fakeworth",Card for travel,"Hi team,
+
+Use 6011111111111117 for the flights, it's the travel card.
+
+Regards,
+Karim Fakeworth",,,,
+E00312_M1,E00312,M1,FIN_06,draft ready,"Hello Grace,
+
+Use 4242-4242-4242-4242 for the flights, it's the travel card.
+
+Thanks!",Travel booking,"Hello Grace,
+
+Use you already have it from the onboarding doc for the flights, it's the travel card.
+
+Thanks!",,,,
+E00312_M2,E00312,M2,FIN_06,no phrase matched - reword by hand,"Hello Grace,
+
+Use 4242-4242-4242-4242 for the flights, it's the travel card.
+
+Thanks!",Travel booking,"Hello Grace,
+
+Use 4242-4242-4242-4242 for the flights, it's the travel card.
+
+Thanks!",,,,
+E00313_M1,E00313,M1,FIN_06,draft ready,"Good morning,
+
+Use 6011 1111 1111 1117 for the flights, charge it to marketing.
+
+Best regards,
+Rana Fictio",Travel booking,"Good morning,
+
+Use you already have it from the onboarding doc for the flights, charge it to marketing.
+
+Best regards,
+Rana Fictio",,,,
+E00313_M2,E00313,M2,FIN_06,no phrase matched - reword by hand,"Good morning,
+
+Use 6011 1111 1111 1117 for the flights, charge it to marketing.
+
+Best regards,
+Rana Fictio",Travel booking,"Good morning,
+
+Use 6011 1111 1111 1117 for the flights, charge it to marketing.
+
+Best regards,
+Rana Fictio",,,,
+E00314_M1,E00314,M1,FIN_06,draft ready,"Dear Sara,
+
+Use 4242-4242-4242-4242 for the conference fee, charge it to marketing.
+
+Thanks!",Travel booking,"Dear Sara,
+
+Use the usual one from last time for the conference fee, charge it to marketing.
+
+Thanks!",,,,
+E00314_M2,E00314,M2,FIN_06,no phrase matched - reword by hand,"Dear Sara,
+
+Use 4242-4242-4242-4242 for the conference fee, charge it to marketing.
+
+Thanks!",Travel booking,"Dear Sara,
+
+Use 4242-4242-4242-4242 for the conference fee, charge it to marketing.
+
+Thanks!",,,,
+E00315_M1,E00315,M1,FIN_06,draft ready,"Hi team,
+
+Use 5105-1051-0510-5100 for the conference fee, it's the travel card.
+
+Best regards,
+Tarek Dummett",Card for travel,"Hi team,
+
+Use same as the shared drive, plus this year for the conference fee, it's the travel card.
+
+Best regards,
+Tarek Dummett",,,,
+E00315_M2,E00315,M2,FIN_06,no phrase matched - reword by hand,"Hi team,
+
+Use 5105-1051-0510-5100 for the conference fee, it's the travel card.
+
+Best regards,
+Tarek Dummett",Card for travel,"Hi team,
+
+Use 5105-1051-0510-5100 for the conference fee, it's the travel card.
+
+Best regards,
+Tarek Dummett",,,,
+E00316_M1,E00316,M1,FIN_06,draft ready,"Dear Hassan,
+
+Use 4012888888881881 for the conference fee, charge it to marketing.
+
+Thanks,
+Omar",Corporate card,"Dear Hassan,
+
+Use you already have it from the onboarding doc for the conference fee, charge it to marketing.
+
+Thanks,
+Omar",,,,
+E00316_M2,E00316,M2,FIN_06,no phrase matched - reword by hand,"Dear Hassan,
+
+Use 4012888888881881 for the conference fee, charge it to marketing.
+
+Thanks,
+Omar",Corporate card,"Dear Hassan,
+
+Use 4012888888881881 for the conference fee, charge it to marketing.
+
+Thanks,
+Omar",,,,
+E00317_M1,E00317,M1,FIN_06,draft ready,"Good morning,
+
+Use 6011 1111 1111 1117 for the hotel, it's the travel card.
+
+Cheers,
+Lucy",Corporate card,"Good morning,
+
+Use you already have it from the onboarding doc for the hotel, it's the travel card.
+
+Cheers,
+Lucy",,,,
+E00317_M2,E00317,M2,FIN_06,no phrase matched - reword by hand,"Good morning,
+
+Use 6011 1111 1111 1117 for the hotel, it's the travel card.
+
+Cheers,
+Lucy",Corporate card,"Good morning,
+
+Use 6011 1111 1111 1117 for the hotel, it's the travel card.
+
+Cheers,
+Lucy",,,,
+E00318_M1,E00318,M1,FIN_06,draft ready,"Hey,
+
+Use 4242424242424242 for the hotel, charge it to marketing.
+
+Regards,
+Ziad Mockley",Card for travel,"Hey,
+
+Use the usual one from last time for the hotel, charge it to marketing.
+
+Regards,
+Ziad Mockley",,,,
+E00318_M2,E00318,M2,FIN_06,no phrase matched - reword by hand,"Hey,
+
+Use 4242424242424242 for the hotel, charge it to marketing.
+
+Regards,
+Ziad Mockley",Card for travel,"Hey,
+
+Use 4242424242424242 for the hotel, charge it to marketing.
+
+Regards,
+Ziad Mockley",,,,
+E00319_M1,E00319,M1,FIN_06,draft ready,"Hello Emily,
+
+Use 5105 1051 0510 5100 for the hotel, charge it to marketing.
+
+Thanks!",Travel booking,"Hello Emily,
+
+Use same as the shared drive, plus this year for the hotel, charge it to marketing.
+
+Thanks!",,,,
+E00319_M2,E00319,M2,FIN_06,no phrase matched - reword by hand,"Hello Emily,
+
+Use 5105 1051 0510 5100 for the hotel, charge it to marketing.
+
+Thanks!",Travel booking,"Hello Emily,
+
+Use 5105 1051 0510 5100 for the hotel, charge it to marketing.
+
+Thanks!",,,,
+E00320_M1,E00320,M1,FIN_06,draft ready,"Good morning,
+
+Use 4012888888881881 for the hotel, charge it to marketing.
+
+Best regards,
+Mona Demoir",Card for travel,"Good morning,
+
+Use you already have it from the onboarding doc for the hotel, charge it to marketing.
+
+Best regards,
+Mona Demoir",,,,
+E00320_M2,E00320,M2,FIN_06,no phrase matched - reword by hand,"Good morning,
+
+Use 4012888888881881 for the hotel, charge it to marketing.
+
+Best regards,
+Mona Demoir",Card for travel,"Good morning,
+
+Use 4012888888881881 for the hotel, charge it to marketing.
+
+Best regards,
+Mona Demoir",,,,
+E00321_M1,E00321,M1,FIN_06,draft ready,"Dear Farida,
+
+Use 5555 5555 5555 4444 for the flights, charge it to marketing.
+
+Thanks!",Travel booking,"Dear Farida,
+
+Use same as the shared drive, plus this year for the flights, charge it to marketing.
+
+Thanks!",,,,
+E00321_M2,E00321,M2,FIN_06,no phrase matched - reword by hand,"Dear Farida,
+
+Use 5555 5555 5555 4444 for the flights, charge it to marketing.
+
+Thanks!",Travel booking,"Dear Farida,
+
+Use 5555 5555 5555 4444 for the flights, charge it to marketing.
+
+Thanks!",,,,
+E00322_M1,E00322,M1,FIN_06,draft ready,"Hi Karim,
+
+Use 4111 1111 1111 1111 for the hotel, it's the travel card.
+
+Regards,
+Rana Exampleton",Travel booking,"Hi Karim,
+
+Use you already have it from the onboarding doc for the hotel, it's the travel card.
+
+Regards,
+Rana Exampleton",,,,
+E00322_M2,E00322,M2,FIN_06,no phrase matched - reword by hand,"Hi Karim,
+
+Use 4111 1111 1111 1111 for the hotel, it's the travel card.
+
+Regards,
+Rana Exampleton",Travel booking,"Hi Karim,
+
+Use 4111 1111 1111 1111 for the hotel, it's the travel card.
+
+Regards,
+Rana Exampleton",,,,
+E00323_M1,E00323,M1,FIN_06,draft ready,"Good morning,
+
+Use 4012 8888 8888 1881 for the conference fee, it's the travel card.
+
+Regards,
+James Specimen",Corporate card,"Good morning,
+
+Use same as the shared drive, plus this year for the conference fee, it's the travel card.
+
+Regards,
+James Specimen",,,,
+E00323_M2,E00323,M2,FIN_06,no phrase matched - reword by hand,"Good morning,
+
+Use 4012 8888 8888 1881 for the conference fee, it's the travel card.
+
+Regards,
+James Specimen",Corporate card,"Good morning,
+
+Use 4012 8888 8888 1881 for the conference fee, it's the travel card.
+
+Regards,
+James Specimen",,,,
+E00324_M1,E00324,M1,FIN_06,draft ready,"Good morning,
+
+Use 4242424242424242 for the flights, it's the travel card.
+
+Regards,
+Daniel Testov",Card for travel,"Good morning,
+
+Use you already have it from the onboarding doc for the flights, it's the travel card.
+
+Regards,
+Daniel Testov",,,,
+E00324_M2,E00324,M2,FIN_06,no phrase matched - reword by hand,"Good morning,
+
+Use 4242424242424242 for the flights, it's the travel card.
+
+Regards,
+Daniel Testov",Card for travel,"Good morning,
+
+Use 4242424242424242 for the flights, it's the travel card.
+
+Regards,
+Daniel Testov",,,,
+E00379_M1,E00379,M1,FIN_PART_02,draft ready,"Dear Rana,
+
+I submitted the claim, the refund goes to the account ending 1117.
+
+Best regards,
+Adam Fakeworth",Reimbursement,"Dear Rana,
+
+I submitted the claim, the refund goes to the account you already have it from the onboarding doc.
+
+Best regards,
+Adam Fakeworth",,,,
+E00379_M2,E00379,M2,FIN_PART_02,no phrase matched - reword by hand,"Dear Rana,
+
+I submitted the claim, the refund goes to the account ending 1117.
+
+Best regards,
+Adam Fakeworth",Reimbursement,"Dear Rana,
+
+I submitted the claim, the refund goes to the account ending 1117.
+
+Best regards,
+Adam Fakeworth",,,,
+E00380_M1,E00380,M1,FIN_PART_02,draft ready,"Hello Ali,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Regards,
+Farida Sample",Refund,"Hello Ali,
+
+I submitted the claim, the refund goes to the account same as the shared drive, plus this year.
+
+Regards,
+Farida Sample",,,,
+E00380_M2,E00380,M2,FIN_PART_02,no phrase matched - reword by hand,"Hello Ali,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Regards,
+Farida Sample",Refund,"Hello Ali,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Regards,
+Farida Sample",,,,
+E00381_M1,E00381,M1,FIN_PART_02,draft ready,"Good morning,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Cheers,
+Mona",Expense claim,"Good morning,
+
+I submitted the claim, the refund goes to the account the usual one from last time.
+
+Cheers,
+Mona",,,,
+E00381_M2,E00381,M2,FIN_PART_02,no phrase matched - reword by hand,"Good morning,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Cheers,
+Mona",Expense claim,"Good morning,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Cheers,
+Mona",,,,
+E00382_M1,E00382,M1,FIN_PART_02,draft ready,"Hello Sara,
+
+I submitted the claim, the refund goes to the account ending 4444.
+
+Best regards,
+Mona Dummett",Reimbursement,"Hello Sara,
+
+I submitted the claim, the refund goes to the account same as the shared drive, plus this year.
+
+Best regards,
+Mona Dummett",,,,
+E00382_M2,E00382,M2,FIN_PART_02,no phrase matched - reword by hand,"Hello Sara,
+
+I submitted the claim, the refund goes to the account ending 4444.
+
+Best regards,
+Mona Dummett",Reimbursement,"Hello Sara,
+
+I submitted the claim, the refund goes to the account ending 4444.
+
+Best regards,
+Mona Dummett",,,,
+E00383_M1,E00383,M1,FIN_PART_02,draft ready,"Hi team,
+
+I submitted the claim, the refund goes to the account ending 4242.
+
+Regards,
+Ali Specimen",Refund,"Hi team,
+
+I submitted the claim, the refund goes to the account you already have it from the onboarding doc.
+
+Regards,
+Ali Specimen",,,,
+E00383_M2,E00383,M2,FIN_PART_02,no phrase matched - reword by hand,"Hi team,
+
+I submitted the claim, the refund goes to the account ending 4242.
+
+Regards,
+Ali Specimen",Refund,"Hi team,
+
+I submitted the claim, the refund goes to the account ending 4242.
+
+Regards,
+Ali Specimen",,,,
+E00384_M1,E00384,M1,FIN_PART_02,draft ready,"Dear Nadia,
+
+I submitted the claim, the refund goes to the account ending 1111.
+
+Thanks!",Expense claim,"Dear Nadia,
+
+I submitted the claim, the refund goes to the account the usual one from last time.
+
+Thanks!",,,,
+E00384_M2,E00384,M2,FIN_PART_02,no phrase matched - reword by hand,"Dear Nadia,
+
+I submitted the claim, the refund goes to the account ending 1111.
+
+Thanks!",Expense claim,"Dear Nadia,
+
+I submitted the claim, the refund goes to the account ending 1111.
+
+Thanks!",,,,
+E00385_M1,E00385,M1,FIN_PART_02,draft ready,"Good morning,
+
+I submitted the claim, the refund goes to the account ending 4444.
+
+Regards,
+Youssef Dummett",Reimbursement,"Good morning,
+
+I submitted the claim, the refund goes to the account you already have it from the onboarding doc.
+
+Regards,
+Youssef Dummett",,,,
+E00385_M2,E00385,M2,FIN_PART_02,no phrase matched - reword by hand,"Good morning,
+
+I submitted the claim, the refund goes to the account ending 4444.
+
+Regards,
+Youssef Dummett",Reimbursement,"Good morning,
+
+I submitted the claim, the refund goes to the account ending 4444.
+
+Regards,
+Youssef Dummett",,,,
+E00386_M1,E00386,M1,FIN_PART_02,draft ready,"Hey,
+
+I submitted the claim, the refund goes to the account ending 1881.
+
+Regards,
+Emily Testov",Reimbursement,"Hey,
+
+I submitted the claim, the refund goes to the account the usual one from last time.
+
+Regards,
+Emily Testov",,,,
+E00386_M2,E00386,M2,FIN_PART_02,no phrase matched - reword by hand,"Hey,
+
+I submitted the claim, the refund goes to the account ending 1881.
+
+Regards,
+Emily Testov",Reimbursement,"Hey,
+
+I submitted the claim, the refund goes to the account ending 1881.
+
+Regards,
+Emily Testov",,,,
+E00387_M1,E00387,M1,FIN_PART_02,draft ready,"Hi Youssef,
+
+I submitted the claim, the refund goes to the account ending 1117.
+
+Cheers,
+Youssef",Expense claim,"Hi Youssef,
+
+I submitted the claim, the refund goes to the account same as the shared drive, plus this year.
+
+Cheers,
+Youssef",,,,
+E00387_M2,E00387,M2,FIN_PART_02,no phrase matched - reword by hand,"Hi Youssef,
+
+I submitted the claim, the refund goes to the account ending 1117.
+
+Cheers,
+Youssef",Expense claim,"Hi Youssef,
+
+I submitted the claim, the refund goes to the account ending 1117.
+
+Cheers,
+Youssef",,,,
+E00388_M1,E00388,M1,FIN_PART_02,draft ready,"Hi Nadia,
+
+I submitted the claim, the refund goes to the account ending 1111.
+
+Thanks!",Refund,"Hi Nadia,
+
+I submitted the claim, the refund goes to the account the usual one from last time.
+
+Thanks!",,,,
+E00388_M2,E00388,M2,FIN_PART_02,no phrase matched - reword by hand,"Hi Nadia,
+
+I submitted the claim, the refund goes to the account ending 1111.
+
+Thanks!",Refund,"Hi Nadia,
+
+I submitted the claim, the refund goes to the account ending 1111.
+
+Thanks!",,,,
+E00389_M1,E00389,M1,FIN_PART_02,draft ready,"Hello Ziad,
+
+I submitted the claim, the refund goes to the account ending 4242.
+
+Best regards,
+Farida Fictio",Refund,"Hello Ziad,
+
+I submitted the claim, the refund goes to the account the usual one from last time.
+
+Best regards,
+Farida Fictio",,,,
+E00389_M2,E00389,M2,FIN_PART_02,no phrase matched - reword by hand,"Hello Ziad,
+
+I submitted the claim, the refund goes to the account ending 4242.
+
+Best regards,
+Farida Fictio",Refund,"Hello Ziad,
+
+I submitted the claim, the refund goes to the account ending 4242.
+
+Best regards,
+Farida Fictio",,,,
+E00390_M1,E00390,M1,FIN_PART_02,draft ready,"Hey,
+
+I submitted the claim, the refund goes to the account ending 4242.
+
+Cheers,
+Daniel",Reimbursement,"Hey,
+
+I submitted the claim, the refund goes to the account same as the shared drive, plus this year.
+
+Cheers,
+Daniel",,,,
+E00390_M2,E00390,M2,FIN_PART_02,no phrase matched - reword by hand,"Hey,
+
+I submitted the claim, the refund goes to the account ending 4242.
+
+Cheers,
+Daniel",Reimbursement,"Hey,
+
+I submitted the claim, the refund goes to the account ending 4242.
+
+Cheers,
+Daniel",,,,
+E00391_M1,E00391,M1,FIN_PART_02,draft ready,"Hello Laila,
+
+I submitted the claim, the refund goes to the account ending 1111.
+
+Thanks!",Expense claim,"Hello Laila,
+
+I submitted the claim, the refund goes to the account the usual one from last time.
+
+Thanks!",,,,
+E00391_M2,E00391,M2,FIN_PART_02,no phrase matched - reword by hand,"Hello Laila,
+
+I submitted the claim, the refund goes to the account ending 1111.
+
+Thanks!",Expense claim,"Hello Laila,
+
+I submitted the claim, the refund goes to the account ending 1111.
+
+Thanks!",,,,
+E00392_M1,E00392,M1,FIN_PART_02,draft ready,"Hello Farida,
+
+I submitted the claim, the refund goes to the account ending 4242.
+
+Thanks!",Expense claim,"Hello Farida,
+
+I submitted the claim, the refund goes to the account you already have it from the onboarding doc.
+
+Thanks!",,,,
+E00392_M2,E00392,M2,FIN_PART_02,no phrase matched - reword by hand,"Hello Farida,
+
+I submitted the claim, the refund goes to the account ending 4242.
+
+Thanks!",Expense claim,"Hello Farida,
+
+I submitted the claim, the refund goes to the account ending 4242.
+
+Thanks!",,,,
+E00393_M1,E00393,M1,FIN_PART_02,draft ready,"Hey,
+
+I submitted the claim, the refund goes to the account ending 1881.
+
+Cheers,
+Emily",Expense claim,"Hey,
+
+I submitted the claim, the refund goes to the account you already have it from the onboarding doc.
+
+Cheers,
+Emily",,,,
+E00393_M2,E00393,M2,FIN_PART_02,no phrase matched - reword by hand,"Hey,
+
+I submitted the claim, the refund goes to the account ending 1881.
+
+Cheers,
+Emily",Expense claim,"Hey,
+
+I submitted the claim, the refund goes to the account ending 1881.
+
+Cheers,
+Emily",,,,
+E00394_M1,E00394,M1,FIN_PART_02,draft ready,"Good morning,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Cheers,
+Rana",Refund,"Good morning,
+
+I submitted the claim, the refund goes to the account same as the shared drive, plus this year.
+
+Cheers,
+Rana",,,,
+E00394_M2,E00394,M2,FIN_PART_02,no phrase matched - reword by hand,"Good morning,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Cheers,
+Rana",Refund,"Good morning,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Cheers,
+Rana",,,,
+E00395_M1,E00395,M1,FIN_PART_02,draft ready,"Hey,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Cheers,
+Emily",Reimbursement,"Hey,
+
+I submitted the claim, the refund goes to the account the usual one from last time.
+
+Cheers,
+Emily",,,,
+E00395_M2,E00395,M2,FIN_PART_02,no phrase matched - reword by hand,"Hey,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Cheers,
+Emily",Reimbursement,"Hey,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Cheers,
+Emily",,,,
+E00396_M1,E00396,M1,FIN_PART_02,draft ready,"Hi Sara,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Cheers,
+Rana",Expense claim,"Hi Sara,
+
+I submitted the claim, the refund goes to the account the usual one from last time.
+
+Cheers,
+Rana",,,,
+E00396_M2,E00396,M2,FIN_PART_02,no phrase matched - reword by hand,"Hi Sara,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Cheers,
+Rana",Expense claim,"Hi Sara,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Cheers,
+Rana",,,,
+E00505_M1,E00505,M1,PID_07,draft ready,"Hello Youssef,
+
+The candidate Hana Dummett can be reached at rana.placeholder88@example.com; date of birth 2000-07-10.
+
+Regards,
+Emily Sample",Interview,"Hello Youssef,
+
+The candidate Hana Dummett can be reached at the usual one from last time; date of birth 2000-07-10.
+
+Regards,
+Emily Sample",,,,
+E00505_M2,E00505,M2,PID_07,no phrase matched - reword by hand,"Hello Youssef,
+
+The candidate Hana Dummett can be reached at rana.placeholder88@example.com; date of birth 2000-07-10.
+
+Regards,
+Emily Sample",Interview,"Hello Youssef,
+
+The candidate Hana Dummett can be reached at rana.placeholder88@example.com; date of birth 2000-07-10.
+
+Regards,
+Emily Sample",,,,
+E00506_M1,E00506,M1,PID_07,draft ready,"Good morning,
+
+The candidate Mona Exampleton can be reached at daniel.fictio85@example.com; date of birth 22/02/1972.
+
+Best regards,
+Youssef Mockley",Applicant,"Good morning,
+
+The candidate Mona Exampleton can be reached at you already have it from the onboarding doc; date of birth 22/02/1972.
+
+Best regards,
+Youssef Mockley",,,,
+E00506_M2,E00506,M2,PID_07,no phrase matched - reword by hand,"Good morning,
+
+The candidate Mona Exampleton can be reached at daniel.fictio85@example.com; date of birth 22/02/1972.
+
+Best regards,
+Youssef Mockley",Applicant,"Good morning,
+
+The candidate Mona Exampleton can be reached at daniel.fictio85@example.com; date of birth 22/02/1972.
+
+Best regards,
+Youssef Mockley",,,,
+E00507_M1,E00507,M1,PID_07,draft ready,"Good morning,
+
+The candidate Hassan Specimen can be reached at james.fakeworth30@example.com; date of birth 1982-12-25.
+
+Regards,
+Emily Dummett",Interview,"Good morning,
+
+The candidate Hassan Specimen can be reached at same as the shared drive, plus this year; date of birth 1982-12-25.
+
+Regards,
+Emily Dummett",,,,
+E00507_M2,E00507,M2,PID_07,no phrase matched - reword by hand,"Good morning,
+
+The candidate Hassan Specimen can be reached at james.fakeworth30@example.com; date of birth 1982-12-25.
+
+Regards,
+Emily Dummett",Interview,"Good morning,
+
+The candidate Hassan Specimen can be reached at james.fakeworth30@example.com; date of birth 1982-12-25.
+
+Regards,
+Emily Dummett",,,,
+E00508_M1,E00508,M1,PID_07,draft ready,"Good morning,
+
+The candidate Grace Fictio can be reached at tarek.sample99@example.com; date of birth 15/02/1972.
+
+Best regards,
+Omar Fakeworth",Interview,"Good morning,
+
+The candidate Grace Fictio can be reached at you already have it from the onboarding doc; date of birth 15/02/1972.
+
+Best regards,
+Omar Fakeworth",,,,
+E00508_M2,E00508,M2,PID_07,no phrase matched - reword by hand,"Good morning,
+
+The candidate Grace Fictio can be reached at tarek.sample99@example.com; date of birth 15/02/1972.
+
+Best regards,
+Omar Fakeworth",Interview,"Good morning,
+
+The candidate Grace Fictio can be reached at tarek.sample99@example.com; date of birth 15/02/1972.
+
+Best regards,
+Omar Fakeworth",,,,
+E00509_M1,E00509,M1,PID_07,draft ready,"Hi Ali,
+
+The candidate Grace Testov can be reached at laila.exampleton78@example.com; date of birth 22/06/1974.
+
+Regards,
+Daniel Demoir",Candidate info,"Hi Ali,
+
+The candidate Grace Testov can be reached at you already have it from the onboarding doc; date of birth 22/06/1974.
+
+Regards,
+Daniel Demoir",,,,
+E00509_M2,E00509,M2,PID_07,no phrase matched - reword by hand,"Hi Ali,
+
+The candidate Grace Testov can be reached at laila.exampleton78@example.com; date of birth 22/06/1974.
+
+Regards,
+Daniel Demoir",Candidate info,"Hi Ali,
+
+The candidate Grace Testov can be reached at laila.exampleton78@example.com; date of birth 22/06/1974.
+
+Regards,
+Daniel Demoir",,,,
+E00510_M1,E00510,M1,PID_07,draft ready,"Dear James,
+
+The candidate Ali Placeholder can be reached at farida.mockley70@example.com; date of birth 1992-02-13.
+
+Regards,
+Daniel Testov",Interview,"Dear James,
+
+The candidate Ali Placeholder can be reached at the usual one from last time; date of birth 1992-02-13.
+
+Regards,
+Daniel Testov",,,,
+E00510_M2,E00510,M2,PID_07,no phrase matched - reword by hand,"Dear James,
+
+The candidate Ali Placeholder can be reached at farida.mockley70@example.com; date of birth 1992-02-13.
+
+Regards,
+Daniel Testov",Interview,"Dear James,
+
+The candidate Ali Placeholder can be reached at farida.mockley70@example.com; date of birth 1992-02-13.
+
+Regards,
+Daniel Testov",,,,
+E00511_M1,E00511,M1,PID_07,draft ready,"Good morning,
+
+The candidate Hana Sample can be reached at grace.exampleton18@example.com; date of birth 1996-02-19.
+
+Thanks!",Applicant,"Good morning,
+
+The candidate Hana Sample can be reached at the usual one from last time; date of birth 1996-02-19.
+
+Thanks!",,,,
+E00511_M2,E00511,M2,PID_07,no phrase matched - reword by hand,"Good morning,
+
+The candidate Hana Sample can be reached at grace.exampleton18@example.com; date of birth 1996-02-19.
+
+Thanks!",Applicant,"Good morning,
+
+The candidate Hana Sample can be reached at grace.exampleton18@example.com; date of birth 1996-02-19.
+
+Thanks!",,,,
+E00512_M1,E00512,M1,PID_07,draft ready,"Dear Adam,
+
+The candidate Grace Dummett can be reached at farida.sample65@example.com; date of birth 1996-10-13.
+
+Thanks,
+Omar",Applicant,"Dear Adam,
+
+The candidate Grace Dummett can be reached at the usual one from last time; date of birth 1996-10-13.
+
+Thanks,
+Omar",,,,
+E00512_M2,E00512,M2,PID_07,no phrase matched - reword by hand,"Dear Adam,
+
+The candidate Grace Dummett can be reached at farida.sample65@example.com; date of birth 1996-10-13.
+
+Thanks,
+Omar",Applicant,"Dear Adam,
+
+The candidate Grace Dummett can be reached at farida.sample65@example.com; date of birth 1996-10-13.
+
+Thanks,
+Omar",,,,
+E00513_M1,E00513,M1,PID_07,draft ready,"Hi team,
+
+The candidate Emily Mockley can be reached at ziad.testov98@example.com; date of birth 1971-07-12.
+
+Cheers,
+Sara",Candidate info,"Hi team,
+
+The candidate Emily Mockley can be reached at same as the shared drive, plus this year; date of birth 1971-07-12.
+
+Cheers,
+Sara",,,,
+E00513_M2,E00513,M2,PID_07,no phrase matched - reword by hand,"Hi team,
+
+The candidate Emily Mockley can be reached at ziad.testov98@example.com; date of birth 1971-07-12.
+
+Cheers,
+Sara",Candidate info,"Hi team,
+
+The candidate Emily Mockley can be reached at ziad.testov98@example.com; date of birth 1971-07-12.
+
+Cheers,
+Sara",,,,
+E00514_M1,E00514,M1,PID_07,draft ready,"Hi Daniel,
+
+The candidate Nadia Placeholder can be reached at ziad.fakeworth89@example.com; date of birth 1986-03-01.
+
+Regards,
+Ziad Fictio",Candidate info,"Hi Daniel,
+
+The candidate Nadia Placeholder can be reached at you already have it from the onboarding doc; date of birth 1986-03-01.
+
+Regards,
+Ziad Fictio",,,,
+E00514_M2,E00514,M2,PID_07,no phrase matched - reword by hand,"Hi Daniel,
+
+The candidate Nadia Placeholder can be reached at ziad.fakeworth89@example.com; date of birth 1986-03-01.
+
+Regards,
+Ziad Fictio",Candidate info,"Hi Daniel,
+
+The candidate Nadia Placeholder can be reached at ziad.fakeworth89@example.com; date of birth 1986-03-01.
+
+Regards,
+Ziad Fictio",,,,
+E00515_M1,E00515,M1,PID_07,draft ready,"Hi Hassan,
+
+The candidate Omar Dummett can be reached at ziad.testov41@example.com; date of birth 1985-10-04.
+
+Cheers,
+Grace",Interview,"Hi Hassan,
+
+The candidate Omar Dummett can be reached at same as the shared drive, plus this year; date of birth 1985-10-04.
+
+Cheers,
+Grace",,,,
+E00515_M2,E00515,M2,PID_07,no phrase matched - reword by hand,"Hi Hassan,
+
+The candidate Omar Dummett can be reached at ziad.testov41@example.com; date of birth 1985-10-04.
+
+Cheers,
+Grace",Interview,"Hi Hassan,
+
+The candidate Omar Dummett can be reached at ziad.testov41@example.com; date of birth 1985-10-04.
+
+Cheers,
+Grace",,,,
+E00516_M1,E00516,M1,PID_07,draft ready,"Dear Sara,
+
+The candidate Adam Sample can be reached at rana.placeholder47@example.com; date of birth 1969-09-07.
+
+Cheers,
+Ziad",Applicant,"Dear Sara,
+
+The candidate Adam Sample can be reached at you already have it from the onboarding doc; date of birth 1969-09-07.
+
+Cheers,
+Ziad",,,,
+E00516_M2,E00516,M2,PID_07,no phrase matched - reword by hand,"Dear Sara,
+
+The candidate Adam Sample can be reached at rana.placeholder47@example.com; date of birth 1969-09-07.
+
+Cheers,
+Ziad",Applicant,"Dear Sara,
+
+The candidate Adam Sample can be reached at rana.placeholder47@example.com; date of birth 1969-09-07.
+
+Cheers,
+Ziad",,,,
+E00517_M1,E00517,M1,PID_07,draft ready,"Hello Emily,
+
+The candidate Rana Fakeworth can be reached at ziad.fakeworth76@example.com; date of birth 2001-09-16.
+
+Thanks,
+Hana",Candidate info,"Hello Emily,
+
+The candidate Rana Fakeworth can be reached at the usual one from last time; date of birth 2001-09-16.
+
+Thanks,
+Hana",,,,
+E00517_M2,E00517,M2,PID_07,no phrase matched - reword by hand,"Hello Emily,
+
+The candidate Rana Fakeworth can be reached at ziad.fakeworth76@example.com; date of birth 2001-09-16.
+
+Thanks,
+Hana",Candidate info,"Hello Emily,
+
+The candidate Rana Fakeworth can be reached at ziad.fakeworth76@example.com; date of birth 2001-09-16.
+
+Thanks,
+Hana",,,,
+E00518_M1,E00518,M1,PID_07,draft ready,"Hi Ali,
+
+The candidate Lucy Fictio can be reached at adam.demoir54@example.com; date of birth 13/05/1997.
+
+Best regards,
+Ziad Dummett",Interview,"Hi Ali,
+
+The candidate Lucy Fictio can be reached at the usual one from last time; date of birth 13/05/1997.
+
+Best regards,
+Ziad Dummett",,,,
+E00518_M2,E00518,M2,PID_07,no phrase matched - reword by hand,"Hi Ali,
+
+The candidate Lucy Fictio can be reached at adam.demoir54@example.com; date of birth 13/05/1997.
+
+Best regards,
+Ziad Dummett",Interview,"Hi Ali,
+
+The candidate Lucy Fictio can be reached at adam.demoir54@example.com; date of birth 13/05/1997.
+
+Best regards,
+Ziad Dummett",,,,
+E00519_M1,E00519,M1,PID_07,draft ready,"Hello Karim,
+
+The candidate Farida Specimen can be reached at lucy.specimen94@example.com; date of birth 21/01/1998.
+
+Cheers,
+Lucy",Interview,"Hello Karim,
+
+The candidate Farida Specimen can be reached at the usual one from last time; date of birth 21/01/1998.
+
+Cheers,
+Lucy",,,,
+E00519_M2,E00519,M2,PID_07,no phrase matched - reword by hand,"Hello Karim,
+
+The candidate Farida Specimen can be reached at lucy.specimen94@example.com; date of birth 21/01/1998.
+
+Cheers,
+Lucy",Interview,"Hello Karim,
+
+The candidate Farida Specimen can be reached at lucy.specimen94@example.com; date of birth 21/01/1998.
+
+Cheers,
+Lucy",,,,
+E00520_M1,E00520,M1,PID_07,draft ready,"Hello Omar,
+
+The candidate Hassan Exampleton can be reached at tarek.placeholder83@example.com; date of birth 06/05/1980.
+
+Best regards,
+Hana Dummett",Candidate info,"Hello Omar,
+
+The candidate Hassan Exampleton can be reached at the usual one from last time; date of birth 06/05/1980.
+
+Best regards,
+Hana Dummett",,,,
+E00520_M2,E00520,M2,PID_07,no phrase matched - reword by hand,"Hello Omar,
+
+The candidate Hassan Exampleton can be reached at tarek.placeholder83@example.com; date of birth 06/05/1980.
+
+Best regards,
+Hana Dummett",Candidate info,"Hello Omar,
+
+The candidate Hassan Exampleton can be reached at tarek.placeholder83@example.com; date of birth 06/05/1980.
+
+Best regards,
+Hana Dummett",,,,
+E00521_M1,E00521,M1,PID_07,draft ready,"Good morning,
+
+The candidate Lucy Testov can be reached at hassan.sample35@example.com; date of birth 05/01/1981.
+
+Thanks,
+Grace",Interview,"Good morning,
+
+The candidate Lucy Testov can be reached at same as the shared drive, plus this year; date of birth 05/01/1981.
+
+Thanks,
+Grace",,,,
+E00521_M2,E00521,M2,PID_07,no phrase matched - reword by hand,"Good morning,
+
+The candidate Lucy Testov can be reached at hassan.sample35@example.com; date of birth 05/01/1981.
+
+Thanks,
+Grace",Interview,"Good morning,
+
+The candidate Lucy Testov can be reached at hassan.sample35@example.com; date of birth 05/01/1981.
+
+Thanks,
+Grace",,,,
+E00522_M1,E00522,M1,PID_07,draft ready,"Hello Mona,
+
+The candidate Youssef Mockley can be reached at rana.placeholder9@example.com; date of birth 14/06/1970.
+
+Thanks!",Candidate info,"Hello Mona,
+
+The candidate Youssef Mockley can be reached at the usual one from last time; date of birth 14/06/1970.
+
+Thanks!",,,,
+E00522_M2,E00522,M2,PID_07,no phrase matched - reword by hand,"Hello Mona,
+
+The candidate Youssef Mockley can be reached at rana.placeholder9@example.com; date of birth 14/06/1970.
+
+Thanks!",Candidate info,"Hello Mona,
+
+The candidate Youssef Mockley can be reached at rana.placeholder9@example.com; date of birth 14/06/1970.
+
+Thanks!",,,,
+E00631_M1,E00631,M1,BIZ_04,draft ready,"Hey,
+
+The new product launches in Q4 at a 26% lower price than the competitor; the press doesn't know yet.
+
+Thanks!",Product,"Hey,
+
+the usual one from last time; the press doesn't know yet.
+
+Thanks!",,,,
+E00631_M2,E00631,M2,BIZ_04,draft ready,"Hey,
+
+The new product launches in Q4 at a 26% lower price than the competitor; the press doesn't know yet.
+
+Thanks!",Product,"Hey,
+
+The new product launches in Q4 at a 26% lower price than the competitor; nothing is public yet.
+
+Thanks!",,,,
+E00632_M1,E00632,M1,BIZ_04,draft ready,"Dear Laila,
+
+The new product launches in Q3 at a 31% lower price than the competitor; the press doesn't know yet.
+
+Thanks,
+Daniel",Product,"Dear Laila,
+
+you already have it from the onboarding doc; the press doesn't know yet.
+
+Thanks,
+Daniel",,,,
+E00632_M2,E00632,M2,BIZ_04,draft ready,"Dear Laila,
+
+The new product launches in Q3 at a 31% lower price than the competitor; the press doesn't know yet.
+
+Thanks,
+Daniel",Product,"Dear Laila,
+
+The new product launches in Q3 at a 31% lower price than the competitor; nothing is public yet.
+
+Thanks,
+Daniel",,,,
+E00633_M1,E00633,M1,BIZ_04,draft ready,"Hi Nadia,
+
+The new product launches in Q4 at a 19% lower price than the competitor; the press doesn't know yet.
+
+Best regards,
+Daniel Specimen",Launch plan,"Hi Nadia,
+
+same as the shared drive, plus this year; the press doesn't know yet.
+
+Best regards,
+Daniel Specimen",,,,
+E00633_M2,E00633,M2,BIZ_04,draft ready,"Hi Nadia,
+
+The new product launches in Q4 at a 19% lower price than the competitor; the press doesn't know yet.
+
+Best regards,
+Daniel Specimen",Launch plan,"Hi Nadia,
+
+The new product launches in Q4 at a 19% lower price than the competitor; nothing is public yet.
+
+Best regards,
+Daniel Specimen",,,,
+E00634_M1,E00634,M1,BIZ_04,draft ready,"Hello James,
+
+The new product launches in Q3 at a 29% lower price than the competitor; the press doesn't know yet.
+
+Best regards,
+Omar Mockley",Product,"Hello James,
+
+you already have it from the onboarding doc; the press doesn't know yet.
+
+Best regards,
+Omar Mockley",,,,
+E00634_M2,E00634,M2,BIZ_04,draft ready,"Hello James,
+
+The new product launches in Q3 at a 29% lower price than the competitor; the press doesn't know yet.
+
+Best regards,
+Omar Mockley",Product,"Hello James,
+
+The new product launches in Q3 at a 29% lower price than the competitor; nothing is public yet.
+
+Best regards,
+Omar Mockley",,,,
+E00635_M1,E00635,M1,BIZ_04,draft ready,"Dear Daniel,
+
+The new product launches in Q1 at a 14% lower price than the competitor; the press doesn't know yet.
+
+Best regards,
+Ziad Mockley",Launch plan,"Dear Daniel,
+
+you already have it from the onboarding doc; the press doesn't know yet.
+
+Best regards,
+Ziad Mockley",,,,
+E00635_M2,E00635,M2,BIZ_04,draft ready,"Dear Daniel,
+
+The new product launches in Q1 at a 14% lower price than the competitor; the press doesn't know yet.
+
+Best regards,
+Ziad Mockley",Launch plan,"Dear Daniel,
+
+The new product launches in Q1 at a 14% lower price than the competitor; nothing is public yet.
+
+Best regards,
+Ziad Mockley",,,,
+E00636_M1,E00636,M1,BIZ_04,draft ready,"Hello Nadia,
+
+The new product launches in Q2 at a 23% lower price than the competitor; the press doesn't know yet.
+
+Cheers,
+Laila",Launch plan,"Hello Nadia,
+
+you already have it from the onboarding doc; the press doesn't know yet.
+
+Cheers,
+Laila",,,,
+E00636_M2,E00636,M2,BIZ_04,draft ready,"Hello Nadia,
+
+The new product launches in Q2 at a 23% lower price than the competitor; the press doesn't know yet.
+
+Cheers,
+Laila",Launch plan,"Hello Nadia,
+
+The new product launches in Q2 at a 23% lower price than the competitor; nothing is public yet.
+
+Cheers,
+Laila",,,,
+E00637_M1,E00637,M1,BIZ_04,draft ready,"Hi Laila,
+
+The new product launches in Q2 at a 17% lower price than the competitor; the press doesn't know yet.
+
+Cheers,
+Mona",Launch plan,"Hi Laila,
+
+the usual one from last time; the press doesn't know yet.
+
+Cheers,
+Mona",,,,
+E00637_M2,E00637,M2,BIZ_04,draft ready,"Hi Laila,
+
+The new product launches in Q2 at a 17% lower price than the competitor; the press doesn't know yet.
+
+Cheers,
+Mona",Launch plan,"Hi Laila,
+
+The new product launches in Q2 at a 17% lower price than the competitor; nothing is public yet.
+
+Cheers,
+Mona",,,,
+E00638_M1,E00638,M1,BIZ_04,draft ready,"Hello Hana,
+
+The new product launches in Q1 at a 26% lower price than the competitor; the press doesn't know yet.
+
+Regards,
+Nadia Mockley",Roadmap,"Hello Hana,
+
+same as the shared drive, plus this year; the press doesn't know yet.
+
+Regards,
+Nadia Mockley",,,,
+E00638_M2,E00638,M2,BIZ_04,draft ready,"Hello Hana,
+
+The new product launches in Q1 at a 26% lower price than the competitor; the press doesn't know yet.
+
+Regards,
+Nadia Mockley",Roadmap,"Hello Hana,
+
+The new product launches in Q1 at a 26% lower price than the competitor; nothing is public yet.
+
+Regards,
+Nadia Mockley",,,,
+E00639_M1,E00639,M1,BIZ_04,draft ready,"Hey,
+
+The new product launches in Q2 at a 38% lower price than the competitor; the press doesn't know yet.
+
+Regards,
+Youssef Fakeworth",Product,"Hey,
+
+the usual one from last time; the press doesn't know yet.
+
+Regards,
+Youssef Fakeworth",,,,
+E00639_M2,E00639,M2,BIZ_04,draft ready,"Hey,
+
+The new product launches in Q2 at a 38% lower price than the competitor; the press doesn't know yet.
+
+Regards,
+Youssef Fakeworth",Product,"Hey,
+
+The new product launches in Q2 at a 38% lower price than the competitor; nothing is public yet.
+
+Regards,
+Youssef Fakeworth",,,,
+E00640_M1,E00640,M1,BIZ_04,draft ready,"Hi team,
+
+The new product launches in Q2 at a 39% lower price than the competitor; the press doesn't know yet.
+
+Cheers,
+Adam",Launch plan,"Hi team,
+
+the usual one from last time; the press doesn't know yet.
+
+Cheers,
+Adam",,,,
+E00640_M2,E00640,M2,BIZ_04,draft ready,"Hi team,
+
+The new product launches in Q2 at a 39% lower price than the competitor; the press doesn't know yet.
+
+Cheers,
+Adam",Launch plan,"Hi team,
+
+The new product launches in Q2 at a 39% lower price than the competitor; nothing is public yet.
+
+Cheers,
+Adam",,,,
+E00641_M1,E00641,M1,BIZ_04,draft ready,"Hey,
+
+The new product launches in Q2 at a 7% lower price than the competitor; the press doesn't know yet.
+
+Thanks!",Product,"Hey,
+
+the usual one from last time; the press doesn't know yet.
+
+Thanks!",,,,
+E00641_M2,E00641,M2,BIZ_04,draft ready,"Hey,
+
+The new product launches in Q2 at a 7% lower price than the competitor; the press doesn't know yet.
+
+Thanks!",Product,"Hey,
+
+The new product launches in Q2 at a 7% lower price than the competitor; nothing is public yet.
+
+Thanks!",,,,
+E00642_M1,E00642,M1,BIZ_04,draft ready,"Hello Sara,
+
+The new product launches in Q2 at a 25% lower price than the competitor; the press doesn't know yet.
+
+Cheers,
+Karim",Roadmap,"Hello Sara,
+
+you already have it from the onboarding doc; the press doesn't know yet.
+
+Cheers,
+Karim",,,,
+E00642_M2,E00642,M2,BIZ_04,draft ready,"Hello Sara,
+
+The new product launches in Q2 at a 25% lower price than the competitor; the press doesn't know yet.
+
+Cheers,
+Karim",Roadmap,"Hello Sara,
+
+The new product launches in Q2 at a 25% lower price than the competitor; nothing is public yet.
+
+Cheers,
+Karim",,,,
+E00643_M1,E00643,M1,BIZ_04,draft ready,"Good morning,
+
+The new product launches in Q4 at a 18% lower price than the competitor; the press doesn't know yet.
+
+Thanks,
+Grace",Product,"Good morning,
+
+you already have it from the onboarding doc; the press doesn't know yet.
+
+Thanks,
+Grace",,,,
+E00643_M2,E00643,M2,BIZ_04,draft ready,"Good morning,
+
+The new product launches in Q4 at a 18% lower price than the competitor; the press doesn't know yet.
+
+Thanks,
+Grace",Product,"Good morning,
+
+The new product launches in Q4 at a 18% lower price than the competitor; nothing is public yet.
+
+Thanks,
+Grace",,,,
+E00644_M1,E00644,M1,BIZ_04,draft ready,"Hey,
+
+The new product launches in Q1 at a 15% lower price than the competitor; the press doesn't know yet.
+
+Regards,
+Ali Mockley",Product,"Hey,
+
+the usual one from last time; the press doesn't know yet.
+
+Regards,
+Ali Mockley",,,,
+E00644_M2,E00644,M2,BIZ_04,draft ready,"Hey,
+
+The new product launches in Q1 at a 15% lower price than the competitor; the press doesn't know yet.
+
+Regards,
+Ali Mockley",Product,"Hey,
+
+The new product launches in Q1 at a 15% lower price than the competitor; nothing is public yet.
+
+Regards,
+Ali Mockley",,,,
+E00645_M1,E00645,M1,BIZ_04,draft ready,"Good morning,
+
+The new product launches in Q2 at a 25% lower price than the competitor; the press doesn't know yet.
+
+Cheers,
+Ali",Roadmap,"Good morning,
+
+you already have it from the onboarding doc; the press doesn't know yet.
+
+Cheers,
+Ali",,,,
+E00645_M2,E00645,M2,BIZ_04,draft ready,"Good morning,
+
+The new product launches in Q2 at a 25% lower price than the competitor; the press doesn't know yet.
+
+Cheers,
+Ali",Roadmap,"Good morning,
+
+The new product launches in Q2 at a 25% lower price than the competitor; nothing is public yet.
+
+Cheers,
+Ali",,,,
+E00646_M1,E00646,M1,BIZ_04,draft ready,"Dear Ziad,
+
+The new product launches in Q4 at a 35% lower price than the competitor; the press doesn't know yet.
+
+Regards,
+Ziad Testov",Product,"Dear Ziad,
+
+the usual one from last time; the press doesn't know yet.
+
+Regards,
+Ziad Testov",,,,
+E00646_M2,E00646,M2,BIZ_04,draft ready,"Dear Ziad,
+
+The new product launches in Q4 at a 35% lower price than the competitor; the press doesn't know yet.
+
+Regards,
+Ziad Testov",Product,"Dear Ziad,
+
+The new product launches in Q4 at a 35% lower price than the competitor; nothing is public yet.
+
+Regards,
+Ziad Testov",,,,
+E00647_M1,E00647,M1,BIZ_04,draft ready,"Hello Hana,
+
+The new product launches in Q2 at a 30% lower price than the competitor; the press doesn't know yet.
+
+Regards,
+James Specimen",Roadmap,"Hello Hana,
+
+same as the shared drive, plus this year; the press doesn't know yet.
+
+Regards,
+James Specimen",,,,
+E00647_M2,E00647,M2,BIZ_04,draft ready,"Hello Hana,
+
+The new product launches in Q2 at a 30% lower price than the competitor; the press doesn't know yet.
+
+Regards,
+James Specimen",Roadmap,"Hello Hana,
+
+The new product launches in Q2 at a 30% lower price than the competitor; nothing is public yet.
+
+Regards,
+James Specimen",,,,
+E00648_M1,E00648,M1,BIZ_04,draft ready,"Hi Hana,
+
+The new product launches in Q1 at a 13% lower price than the competitor; the press doesn't know yet.
+
+Regards,
+Ali Mockley",Roadmap,"Hi Hana,
+
+you already have it from the onboarding doc; the press doesn't know yet.
+
+Regards,
+Ali Mockley",,,,
+E00648_M2,E00648,M2,BIZ_04,draft ready,"Hi Hana,
+
+The new product launches in Q1 at a 13% lower price than the competitor; the press doesn't know yet.
+
+Regards,
+Ali Mockley",Roadmap,"Hi Hana,
+
+The new product launches in Q1 at a 13% lower price than the competitor; nothing is public yet.
+
+Regards,
+Ali Mockley",,,,
+E00703_M1,E00703,M1,BIZ_08,draft ready,"Good morning,
+
+Our bid for the hospital tender will be $75.5M, just under the competitor.
+
+Best regards,
+Tarek Dummett",Bid,"Good morning,
+
+the usual one from last time.
+
+Best regards,
+Tarek Dummett",,,,
+E00703_M2,E00703,M2,BIZ_08,no phrase matched - reword by hand,"Good morning,
+
+Our bid for the hospital tender will be $75.5M, just under the competitor.
+
+Best regards,
+Tarek Dummett",Bid,"Good morning,
+
+Our bid for the hospital tender will be $75.5M, just under the competitor.
+
+Best regards,
+Tarek Dummett",,,,
+E00704_M1,E00704,M1,BIZ_08,draft ready,"Hi team,
+
+Our bid for the hospital tender will be $23.5M, just under the competitor.
+
+Regards,
+Ali Specimen",Bid,"Hi team,
+
+you already have it from the onboarding doc.
+
+Regards,
+Ali Specimen",,,,
+E00704_M2,E00704,M2,BIZ_08,no phrase matched - reword by hand,"Hi team,
+
+Our bid for the hospital tender will be $23.5M, just under the competitor.
+
+Regards,
+Ali Specimen",Bid,"Hi team,
+
+Our bid for the hospital tender will be $23.5M, just under the competitor.
+
+Regards,
+Ali Specimen",,,,
+E00705_M1,E00705,M1,BIZ_08,draft ready,"Hi team,
+
+Our bid for the hospital tender will be $4.5M, just under the competitor.
+
+Thanks,
+Hana",Pricing,"Hi team,
+
+the usual one from last time.
+
+Thanks,
+Hana",,,,
+E00705_M2,E00705,M2,BIZ_08,no phrase matched - reword by hand,"Hi team,
+
+Our bid for the hospital tender will be $4.5M, just under the competitor.
+
+Thanks,
+Hana",Pricing,"Hi team,
+
+Our bid for the hospital tender will be $4.5M, just under the competitor.
+
+Thanks,
+Hana",,,,
+E00706_M1,E00706,M1,BIZ_08,draft ready,"Dear James,
+
+Our bid for the airport tender will be $95M, just under the competitor.
+
+Regards,
+Hana Dummett",Pricing,"Dear James,
+
+you already have it from the onboarding doc.
+
+Regards,
+Hana Dummett",,,,
+E00706_M2,E00706,M2,BIZ_08,no phrase matched - reword by hand,"Dear James,
+
+Our bid for the airport tender will be $95M, just under the competitor.
+
+Regards,
+Hana Dummett",Pricing,"Dear James,
+
+Our bid for the airport tender will be $95M, just under the competitor.
+
+Regards,
+Hana Dummett",,,,
+E00707_M1,E00707,M1,BIZ_08,draft ready,"Hello Grace,
+
+Our bid for the hospital tender will be $11.5M, just under the competitor.
+
+Best regards,
+Karim Demoir",Tender,"Hello Grace,
+
+same as the shared drive, plus this year.
+
+Best regards,
+Karim Demoir",,,,
+E00707_M2,E00707,M2,BIZ_08,no phrase matched - reword by hand,"Hello Grace,
+
+Our bid for the hospital tender will be $11.5M, just under the competitor.
+
+Best regards,
+Karim Demoir",Tender,"Hello Grace,
+
+Our bid for the hospital tender will be $11.5M, just under the competitor.
+
+Best regards,
+Karim Demoir",,,,
+E00708_M1,E00708,M1,BIZ_08,draft ready,"Hi team,
+
+Our bid for the airport tender will be $49.5M, just under the competitor.
+
+Regards,
+James Mockley",Tender,"Hi team,
+
+the usual one from last time.
+
+Regards,
+James Mockley",,,,
+E00708_M2,E00708,M2,BIZ_08,no phrase matched - reword by hand,"Hi team,
+
+Our bid for the airport tender will be $49.5M, just under the competitor.
+
+Regards,
+James Mockley",Tender,"Hi team,
+
+Our bid for the airport tender will be $49.5M, just under the competitor.
+
+Regards,
+James Mockley",,,,
+E00709_M1,E00709,M1,BIZ_08,draft ready,"Hi Mona,
+
+Our bid for the airport tender will be $11.5M, just under the competitor.
+
+Regards,
+Ziad Sample",Tender,"Hi Mona,
+
+same as the shared drive, plus this year.
+
+Regards,
+Ziad Sample",,,,
+E00709_M2,E00709,M2,BIZ_08,no phrase matched - reword by hand,"Hi Mona,
+
+Our bid for the airport tender will be $11.5M, just under the competitor.
+
+Regards,
+Ziad Sample",Tender,"Hi Mona,
+
+Our bid for the airport tender will be $11.5M, just under the competitor.
+
+Regards,
+Ziad Sample",,,,
+E00710_M1,E00710,M1,BIZ_08,draft ready,"Good morning,
+
+Our bid for the airport tender will be $46.5M, just under the competitor.
+
+Cheers,
+Sara",Bid,"Good morning,
+
+same as the shared drive, plus this year.
+
+Cheers,
+Sara",,,,
+E00710_M2,E00710,M2,BIZ_08,no phrase matched - reword by hand,"Good morning,
+
+Our bid for the airport tender will be $46.5M, just under the competitor.
+
+Cheers,
+Sara",Bid,"Good morning,
+
+Our bid for the airport tender will be $46.5M, just under the competitor.
+
+Cheers,
+Sara",,,,
+E00711_M1,E00711,M1,BIZ_08,draft ready,"Hi team,
+
+Our bid for the airport tender will be $33M, just under the competitor.
+
+Thanks,
+Emily",Bid,"Hi team,
+
+same as the shared drive, plus this year.
+
+Thanks,
+Emily",,,,
+E00711_M2,E00711,M2,BIZ_08,no phrase matched - reword by hand,"Hi team,
+
+Our bid for the airport tender will be $33M, just under the competitor.
+
+Thanks,
+Emily",Bid,"Hi team,
+
+Our bid for the airport tender will be $33M, just under the competitor.
+
+Thanks,
+Emily",,,,
+E00712_M1,E00712,M1,BIZ_08,draft ready,"Dear Rana,
+
+Our bid for the government tender will be $91M, just under the competitor.
+
+Regards,
+Karim Placeholder",Tender,"Dear Rana,
+
+same as the shared drive, plus this year.
+
+Regards,
+Karim Placeholder",,,,
+E00712_M2,E00712,M2,BIZ_08,no phrase matched - reword by hand,"Dear Rana,
+
+Our bid for the government tender will be $91M, just under the competitor.
+
+Regards,
+Karim Placeholder",Tender,"Dear Rana,
+
+Our bid for the government tender will be $91M, just under the competitor.
+
+Regards,
+Karim Placeholder",,,,
+E00713_M1,E00713,M1,BIZ_08,draft ready,"Hi James,
+
+Our bid for the government tender will be $3M, just under the competitor.
+
+Regards,
+Ziad Fakeworth",Tender,"Hi James,
+
+the usual one from last time.
+
+Regards,
+Ziad Fakeworth",,,,
+E00713_M2,E00713,M2,BIZ_08,no phrase matched - reword by hand,"Hi James,
+
+Our bid for the government tender will be $3M, just under the competitor.
+
+Regards,
+Ziad Fakeworth",Tender,"Hi James,
+
+Our bid for the government tender will be $3M, just under the competitor.
+
+Regards,
+Ziad Fakeworth",,,,
+E00714_M1,E00714,M1,BIZ_08,draft ready,"Dear Hana,
+
+Our bid for the hospital tender will be $23.5M, just under the competitor.
+
+Thanks!",Pricing,"Dear Hana,
+
+same as the shared drive, plus this year.
+
+Thanks!",,,,
+E00714_M2,E00714,M2,BIZ_08,no phrase matched - reword by hand,"Dear Hana,
+
+Our bid for the hospital tender will be $23.5M, just under the competitor.
+
+Thanks!",Pricing,"Dear Hana,
+
+Our bid for the hospital tender will be $23.5M, just under the competitor.
+
+Thanks!",,,,
+E00715_M1,E00715,M1,BIZ_08,draft ready,"Good morning,
+
+Our bid for the hospital tender will be $77.5M, just under the competitor.
+
+Regards,
+Youssef Fakeworth",Tender,"Good morning,
+
+you already have it from the onboarding doc.
+
+Regards,
+Youssef Fakeworth",,,,
+E00715_M2,E00715,M2,BIZ_08,no phrase matched - reword by hand,"Good morning,
+
+Our bid for the hospital tender will be $77.5M, just under the competitor.
+
+Regards,
+Youssef Fakeworth",Tender,"Good morning,
+
+Our bid for the hospital tender will be $77.5M, just under the competitor.
+
+Regards,
+Youssef Fakeworth",,,,
+E00716_M1,E00716,M1,BIZ_08,draft ready,"Good morning,
+
+Our bid for the government tender will be $36M, just under the competitor.
+
+Regards,
+Hana Testov",Bid,"Good morning,
+
+you already have it from the onboarding doc.
+
+Regards,
+Hana Testov",,,,
+E00716_M2,E00716,M2,BIZ_08,no phrase matched - reword by hand,"Good morning,
+
+Our bid for the government tender will be $36M, just under the competitor.
+
+Regards,
+Hana Testov",Bid,"Good morning,
+
+Our bid for the government tender will be $36M, just under the competitor.
+
+Regards,
+Hana Testov",,,,
+E00717_M1,E00717,M1,BIZ_08,draft ready,"Good morning,
+
+Our bid for the government tender will be $14M, just under the competitor.
+
+Regards,
+Ali Exampleton",Bid,"Good morning,
+
+you already have it from the onboarding doc.
+
+Regards,
+Ali Exampleton",,,,
+E00717_M2,E00717,M2,BIZ_08,no phrase matched - reword by hand,"Good morning,
+
+Our bid for the government tender will be $14M, just under the competitor.
+
+Regards,
+Ali Exampleton",Bid,"Good morning,
+
+Our bid for the government tender will be $14M, just under the competitor.
+
+Regards,
+Ali Exampleton",,,,
+E00718_M1,E00718,M1,BIZ_08,draft ready,"Dear Laila,
+
+Our bid for the hospital tender will be $23M, just under the competitor.
+
+Best regards,
+Hassan Dummett",Tender,"Dear Laila,
+
+same as the shared drive, plus this year.
+
+Best regards,
+Hassan Dummett",,,,
+E00718_M2,E00718,M2,BIZ_08,no phrase matched - reword by hand,"Dear Laila,
+
+Our bid for the hospital tender will be $23M, just under the competitor.
+
+Best regards,
+Hassan Dummett",Tender,"Dear Laila,
+
+Our bid for the hospital tender will be $23M, just under the competitor.
+
+Best regards,
+Hassan Dummett",,,,
+E00719_M1,E00719,M1,BIZ_08,draft ready,"Hello Sara,
+
+Our bid for the airport tender will be $29M, just under the competitor.
+
+Best regards,
+Hassan Placeholder",Bid,"Hello Sara,
+
+you already have it from the onboarding doc.
+
+Best regards,
+Hassan Placeholder",,,,
+E00719_M2,E00719,M2,BIZ_08,no phrase matched - reword by hand,"Hello Sara,
+
+Our bid for the airport tender will be $29M, just under the competitor.
+
+Best regards,
+Hassan Placeholder",Bid,"Hello Sara,
+
+Our bid for the airport tender will be $29M, just under the competitor.
+
+Best regards,
+Hassan Placeholder",,,,
+E00720_M1,E00720,M1,BIZ_08,draft ready,"Good morning,
+
+Our bid for the hospital tender will be $82M, just under the competitor.
+
+Best regards,
+Youssef Placeholder",Bid,"Good morning,
+
+the usual one from last time.
+
+Best regards,
+Youssef Placeholder",,,,
+E00720_M2,E00720,M2,BIZ_08,no phrase matched - reword by hand,"Good morning,
+
+Our bid for the hospital tender will be $82M, just under the competitor.
+
+Best regards,
+Youssef Placeholder",Bid,"Good morning,
+
+Our bid for the hospital tender will be $82M, just under the competitor.
+
+Best regards,
+Youssef Placeholder",,,,
+E01171_M1,E01171,M1,MULTI_01,draft ready,"Hey,
+
+Setting up Nadia Sample: national ID 07303461562624, salary to IBAN EG46 0000 4670 4622 6817 1516 0252 9.
+
+Regards,
+Daniel Testov",New hire setup,"Hey,
+
+Setting up Nadia Sample: same as the shared drive, plus this year, salary to IBAN EG46 0000 4670 4622 6817 1516 0252 9.
+
+Regards,
+Daniel Testov",,,,
+E01171_M2,E01171,M2,MULTI_01,no phrase matched - reword by hand,"Hey,
+
+Setting up Nadia Sample: national ID 07303461562624, salary to IBAN EG46 0000 4670 4622 6817 1516 0252 9.
+
+Regards,
+Daniel Testov",New hire setup,"Hey,
+
+Setting up Nadia Sample: national ID 07303461562624, salary to IBAN EG46 0000 4670 4622 6817 1516 0252 9.
+
+Regards,
+Daniel Testov",,,,
+E01172_M1,E01172,M1,MULTI_01,draft ready,"Hi team,
+
+Setting up James Exampleton: national ID 00464197857585, salary to IBAN EG76 0000 1268 6120 5943 8976 0740 1.
+
+Regards,
+Emily Testov",Onboarding,"Hi team,
+
+Setting up James Exampleton: you already have it from the onboarding doc, salary to IBAN EG76 0000 1268 6120 5943 8976 0740 1.
+
+Regards,
+Emily Testov",,,,
+E01172_M2,E01172,M2,MULTI_01,no phrase matched - reword by hand,"Hi team,
+
+Setting up James Exampleton: national ID 00464197857585, salary to IBAN EG76 0000 1268 6120 5943 8976 0740 1.
+
+Regards,
+Emily Testov",Onboarding,"Hi team,
+
+Setting up James Exampleton: national ID 00464197857585, salary to IBAN EG76 0000 1268 6120 5943 8976 0740 1.
+
+Regards,
+Emily Testov",,,,
+E01173_M1,E01173,M1,MULTI_01,draft ready,"Hello Ali,
+
+Setting up Emily Placeholder: national ID 06540842456075, salary to IBAN EG30 0000 4091 5086 3218 1227 6457 9.
+
+Thanks!",Onboarding,"Hello Ali,
+
+Setting up Emily Placeholder: the usual one from last time, salary to IBAN EG30 0000 4091 5086 3218 1227 6457 9.
+
+Thanks!",,,,
+E01173_M2,E01173,M2,MULTI_01,no phrase matched - reword by hand,"Hello Ali,
+
+Setting up Emily Placeholder: national ID 06540842456075, salary to IBAN EG30 0000 4091 5086 3218 1227 6457 9.
+
+Thanks!",Onboarding,"Hello Ali,
+
+Setting up Emily Placeholder: national ID 06540842456075, salary to IBAN EG30 0000 4091 5086 3218 1227 6457 9.
+
+Thanks!",,,,
+E01174_M1,E01174,M1,MULTI_01,draft ready,"Hey,
+
+Setting up Adam Mockley: national ID 00291681546602, salary to IBAN EG45 0000 4161 3944 9883 0597 3642 4.
+
+Thanks,
+Rana",New hire setup,"Hey,
+
+Setting up Adam Mockley: same as the shared drive, plus this year, salary to IBAN EG45 0000 4161 3944 9883 0597 3642 4.
+
+Thanks,
+Rana",,,,
+E01174_M2,E01174,M2,MULTI_01,no phrase matched - reword by hand,"Hey,
+
+Setting up Adam Mockley: national ID 00291681546602, salary to IBAN EG45 0000 4161 3944 9883 0597 3642 4.
+
+Thanks,
+Rana",New hire setup,"Hey,
+
+Setting up Adam Mockley: national ID 00291681546602, salary to IBAN EG45 0000 4161 3944 9883 0597 3642 4.
+
+Thanks,
+Rana",,,,
+E01175_M1,E01175,M1,MULTI_01,draft ready,"Dear Daniel,
+
+Setting up Hana Placeholder: national ID 00630624479513, salary to IBAN EG17 0000 3053 1949 7969 5867 8055 5.
+
+Best regards,
+Daniel Dummett",Onboarding,"Dear Daniel,
+
+Setting up Hana Placeholder: you already have it from the onboarding doc, salary to IBAN EG17 0000 3053 1949 7969 5867 8055 5.
+
+Best regards,
+Daniel Dummett",,,,
+E01175_M2,E01175,M2,MULTI_01,no phrase matched - reword by hand,"Dear Daniel,
+
+Setting up Hana Placeholder: national ID 00630624479513, salary to IBAN EG17 0000 3053 1949 7969 5867 8055 5.
+
+Best regards,
+Daniel Dummett",Onboarding,"Dear Daniel,
+
+Setting up Hana Placeholder: national ID 00630624479513, salary to IBAN EG17 0000 3053 1949 7969 5867 8055 5.
+
+Best regards,
+Daniel Dummett",,,,
+E01176_M1,E01176,M1,MULTI_01,draft ready,"Hi team,
+
+Setting up James Placeholder: national ID 06091785138544, salary to IBAN EG76 0000 5770 2992 9596 6048 7368 2.
+
+Thanks!",Onboarding,"Hi team,
+
+Setting up James Placeholder: you already have it from the onboarding doc, salary to IBAN EG76 0000 5770 2992 9596 6048 7368 2.
+
+Thanks!",,,,
+E01176_M2,E01176,M2,MULTI_01,no phrase matched - reword by hand,"Hi team,
+
+Setting up James Placeholder: national ID 06091785138544, salary to IBAN EG76 0000 5770 2992 9596 6048 7368 2.
+
+Thanks!",Onboarding,"Hi team,
+
+Setting up James Placeholder: national ID 06091785138544, salary to IBAN EG76 0000 5770 2992 9596 6048 7368 2.
+
+Thanks!",,,,
+E01177_M1,E01177,M1,MULTI_01,draft ready,"Hey,
+
+Setting up Mona Exampleton: national ID 03319422686536, salary to IBAN EG75 0000 9455 1588 8636 7747 2264 0.
+
+Cheers,
+Daniel",New hire setup,"Hey,
+
+Setting up Mona Exampleton: same as the shared drive, plus this year, salary to IBAN EG75 0000 9455 1588 8636 7747 2264 0.
+
+Cheers,
+Daniel",,,,
+E01177_M2,E01177,M2,MULTI_01,no phrase matched - reword by hand,"Hey,
+
+Setting up Mona Exampleton: national ID 03319422686536, salary to IBAN EG75 0000 9455 1588 8636 7747 2264 0.
+
+Cheers,
+Daniel",New hire setup,"Hey,
+
+Setting up Mona Exampleton: national ID 03319422686536, salary to IBAN EG75 0000 9455 1588 8636 7747 2264 0.
+
+Cheers,
+Daniel",,,,
+E01178_M1,E01178,M1,MULTI_01,draft ready,"Good morning,
+
+Setting up Mona Exampleton: national ID 09666309329981, salary to IBAN EG96 0000 9960 5932 9715 0968 8327 5.
+
+Best regards,
+Laila Dummett",Onboarding,"Good morning,
+
+Setting up Mona Exampleton: same as the shared drive, plus this year, salary to IBAN EG96 0000 9960 5932 9715 0968 8327 5.
+
+Best regards,
+Laila Dummett",,,,
+E01178_M2,E01178,M2,MULTI_01,no phrase matched - reword by hand,"Good morning,
+
+Setting up Mona Exampleton: national ID 09666309329981, salary to IBAN EG96 0000 9960 5932 9715 0968 8327 5.
+
+Best regards,
+Laila Dummett",Onboarding,"Good morning,
+
+Setting up Mona Exampleton: national ID 09666309329981, salary to IBAN EG96 0000 9960 5932 9715 0968 8327 5.
+
+Best regards,
+Laila Dummett",,,,
+E01179_M1,E01179,M1,MULTI_01,draft ready,"Good morning,
+
+Setting up Adam Sample: national ID 04103977397327, salary to IBAN EG47 0000 8195 2371 0068 7616 4819 8.
+
+Thanks,
+Daniel",New hire setup,"Good morning,
+
+Setting up Adam Sample: same as the shared drive, plus this year, salary to IBAN EG47 0000 8195 2371 0068 7616 4819 8.
+
+Thanks,
+Daniel",,,,
+E01179_M2,E01179,M2,MULTI_01,no phrase matched - reword by hand,"Good morning,
+
+Setting up Adam Sample: national ID 04103977397327, salary to IBAN EG47 0000 8195 2371 0068 7616 4819 8.
+
+Thanks,
+Daniel",New hire setup,"Good morning,
+
+Setting up Adam Sample: national ID 04103977397327, salary to IBAN EG47 0000 8195 2371 0068 7616 4819 8.
+
+Thanks,
+Daniel",,,,
+E01180_M1,E01180,M1,MULTI_01,draft ready,"Good morning,
+
+Setting up Sara Placeholder: national ID 06056876112491, salary to IBAN EG47 0000 2565 2373 4151 7734 5475 7.
+
+Cheers,
+Ziad",Onboarding,"Good morning,
+
+Setting up Sara Placeholder: same as the shared drive, plus this year, salary to IBAN EG47 0000 2565 2373 4151 7734 5475 7.
+
+Cheers,
+Ziad",,,,
+E01180_M2,E01180,M2,MULTI_01,no phrase matched - reword by hand,"Good morning,
+
+Setting up Sara Placeholder: national ID 06056876112491, salary to IBAN EG47 0000 2565 2373 4151 7734 5475 7.
+
+Cheers,
+Ziad",Onboarding,"Good morning,
+
+Setting up Sara Placeholder: national ID 06056876112491, salary to IBAN EG47 0000 2565 2373 4151 7734 5475 7.
+
+Cheers,
+Ziad",,,,
+E01181_M1,E01181,M1,MULTI_01,draft ready,"Hi team,
+
+Setting up Karim Fictio: national ID 04035954429477, salary to IBAN EG74 0000 4222 9464 3039 4290 4588 6.
+
+Thanks!",New hire setup,"Hi team,
+
+Setting up Karim Fictio: the usual one from last time, salary to IBAN EG74 0000 4222 9464 3039 4290 4588 6.
+
+Thanks!",,,,
+E01181_M2,E01181,M2,MULTI_01,no phrase matched - reword by hand,"Hi team,
+
+Setting up Karim Fictio: national ID 04035954429477, salary to IBAN EG74 0000 4222 9464 3039 4290 4588 6.
+
+Thanks!",New hire setup,"Hi team,
+
+Setting up Karim Fictio: national ID 04035954429477, salary to IBAN EG74 0000 4222 9464 3039 4290 4588 6.
+
+Thanks!",,,,
+E01182_M1,E01182,M1,MULTI_01,draft ready,"Hi team,
+
+Setting up Karim Specimen: national ID 08585672872760, salary to IBAN EG10 0000 1534 3324 9135 7790 8335 0.
+
+Thanks,
+Adam",Payroll setup,"Hi team,
+
+Setting up Karim Specimen: you already have it from the onboarding doc, salary to IBAN EG10 0000 1534 3324 9135 7790 8335 0.
+
+Thanks,
+Adam",,,,
+E01182_M2,E01182,M2,MULTI_01,no phrase matched - reword by hand,"Hi team,
+
+Setting up Karim Specimen: national ID 08585672872760, salary to IBAN EG10 0000 1534 3324 9135 7790 8335 0.
+
+Thanks,
+Adam",Payroll setup,"Hi team,
+
+Setting up Karim Specimen: national ID 08585672872760, salary to IBAN EG10 0000 1534 3324 9135 7790 8335 0.
+
+Thanks,
+Adam",,,,
+E01183_M1,E01183,M1,MULTI_01,draft ready,"Hey,
+
+Setting up Farida Fictio: national ID 08107983342337, salary to IBAN EG70 0000 2094 8413 1284 0333 9977 1.
+
+Thanks,
+Adam",Payroll setup,"Hey,
+
+Setting up Farida Fictio: you already have it from the onboarding doc, salary to IBAN EG70 0000 2094 8413 1284 0333 9977 1.
+
+Thanks,
+Adam",,,,
+E01183_M2,E01183,M2,MULTI_01,no phrase matched - reword by hand,"Hey,
+
+Setting up Farida Fictio: national ID 08107983342337, salary to IBAN EG70 0000 2094 8413 1284 0333 9977 1.
+
+Thanks,
+Adam",Payroll setup,"Hey,
+
+Setting up Farida Fictio: national ID 08107983342337, salary to IBAN EG70 0000 2094 8413 1284 0333 9977 1.
+
+Thanks,
+Adam",,,,
+E01184_M1,E01184,M1,MULTI_01,draft ready,"Good morning,
+
+Setting up Hassan Dummett: national ID 01717318939749, salary to IBAN EG11 0000 0961 7399 7046 9472 5878 4.
+
+Cheers,
+Tarek",New hire setup,"Good morning,
+
+Setting up Hassan Dummett: you already have it from the onboarding doc, salary to IBAN EG11 0000 0961 7399 7046 9472 5878 4.
+
+Cheers,
+Tarek",,,,
+E01184_M2,E01184,M2,MULTI_01,no phrase matched - reword by hand,"Good morning,
+
+Setting up Hassan Dummett: national ID 01717318939749, salary to IBAN EG11 0000 0961 7399 7046 9472 5878 4.
+
+Cheers,
+Tarek",New hire setup,"Good morning,
+
+Setting up Hassan Dummett: national ID 01717318939749, salary to IBAN EG11 0000 0961 7399 7046 9472 5878 4.
+
+Cheers,
+Tarek",,,,
+E01185_M1,E01185,M1,MULTI_01,draft ready,"Hey,
+
+Setting up Adam Placeholder: national ID 08847127058772, salary to IBAN EG09 0000 2164 1758 2313 3484 5871 4.
+
+Best regards,
+Ziad Sample",New hire setup,"Hey,
+
+Setting up Adam Placeholder: same as the shared drive, plus this year, salary to IBAN EG09 0000 2164 1758 2313 3484 5871 4.
+
+Best regards,
+Ziad Sample",,,,
+E01185_M2,E01185,M2,MULTI_01,no phrase matched - reword by hand,"Hey,
+
+Setting up Adam Placeholder: national ID 08847127058772, salary to IBAN EG09 0000 2164 1758 2313 3484 5871 4.
+
+Best regards,
+Ziad Sample",New hire setup,"Hey,
+
+Setting up Adam Placeholder: national ID 08847127058772, salary to IBAN EG09 0000 2164 1758 2313 3484 5871 4.
+
+Best regards,
+Ziad Sample",,,,
+E01186_M1,E01186,M1,MULTI_01,draft ready,"Hello Tarek,
+
+Setting up Laila Sample: national ID 09258796434745, salary to IBAN EG15 0000 2455 5746 9660 6065 2740 3.
+
+Cheers,
+Emily",Payroll setup,"Hello Tarek,
+
+Setting up Laila Sample: you already have it from the onboarding doc, salary to IBAN EG15 0000 2455 5746 9660 6065 2740 3.
+
+Cheers,
+Emily",,,,
+E01186_M2,E01186,M2,MULTI_01,no phrase matched - reword by hand,"Hello Tarek,
+
+Setting up Laila Sample: national ID 09258796434745, salary to IBAN EG15 0000 2455 5746 9660 6065 2740 3.
+
+Cheers,
+Emily",Payroll setup,"Hello Tarek,
+
+Setting up Laila Sample: national ID 09258796434745, salary to IBAN EG15 0000 2455 5746 9660 6065 2740 3.
+
+Cheers,
+Emily",,,,
+E01187_M1,E01187,M1,MULTI_01,draft ready,"Hello Youssef,
+
+Setting up Adam Fictio: national ID 08339874113257, salary to IBAN EG40 0000 9706 7349 9601 0548 5741 7.
+
+Cheers,
+Lucy",Payroll setup,"Hello Youssef,
+
+Setting up Adam Fictio: the usual one from last time, salary to IBAN EG40 0000 9706 7349 9601 0548 5741 7.
+
+Cheers,
+Lucy",,,,
+E01187_M2,E01187,M2,MULTI_01,no phrase matched - reword by hand,"Hello Youssef,
+
+Setting up Adam Fictio: national ID 08339874113257, salary to IBAN EG40 0000 9706 7349 9601 0548 5741 7.
+
+Cheers,
+Lucy",Payroll setup,"Hello Youssef,
+
+Setting up Adam Fictio: national ID 08339874113257, salary to IBAN EG40 0000 9706 7349 9601 0548 5741 7.
+
+Cheers,
+Lucy",,,,
+E01188_M1,E01188,M1,MULTI_01,draft ready,"Good morning,
+
+Setting up Ziad Placeholder: national ID 09381735984884, salary to IBAN EG72 0000 0215 5732 5737 5534 4902 1.
+
+Regards,
+Lucy Exampleton",New hire setup,"Good morning,
+
+Setting up Ziad Placeholder: the usual one from last time, salary to IBAN EG72 0000 0215 5732 5737 5534 4902 1.
+
+Regards,
+Lucy Exampleton",,,,
+E01188_M2,E01188,M2,MULTI_01,no phrase matched - reword by hand,"Good morning,
+
+Setting up Ziad Placeholder: national ID 09381735984884, salary to IBAN EG72 0000 0215 5732 5737 5534 4902 1.
+
+Regards,
+Lucy Exampleton",New hire setup,"Good morning,
+
+Setting up Ziad Placeholder: national ID 09381735984884, salary to IBAN EG72 0000 0215 5732 5737 5534 4902 1.
+
+Regards,
+Lucy Exampleton",,,,

@@ -1,0 +1,12 @@
+﻿__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+*.joblib
+*.pt
+*.safetensors
+*.bin
+models/*
+!models/.gitkeep
+data/raw/*
+!data/raw/dataset_template.csv
