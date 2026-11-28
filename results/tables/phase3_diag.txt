@@ -1,0 +1,78 @@
+## RoBERTa tagger FALSE ALARMS 18/90 by template: {'NON_07': np.int64(18)}
+  NON_07|Warn|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q1 results were published on the website' ;; BUSINESS_CONFIDENTIAL:'release'
+  NON_07|Mask|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q3 results were published on the website today' ;; BUSINESS_CONFIDENTIAL:'press release'
+  NON_07|Warn|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q4 results were published on the website' ;; BUSINESS_CONFIDENTIAL:'release'
+  NON_07|Warn|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q4 results were published on the website today' ;; BUSINESS_CONFIDENTIAL:'press release'
+  NON_07|Warn|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q4 results were published on the website today' ;; BUSINESS_CONFIDENTIAL:'press release'
+  NON_07|Mask|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q1 results were published on the website today' ;; BUSINESS_CONFIDENTIAL:'press release'
+  NON_07|Warn|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q4 results were published on the website today'
+  NON_07|Warn|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q1 results were published on the website today' ;; BUSINESS_CONFIDENTIAL:'press release'
+  NON_07|Warn|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q4 results were published on the website today'
+  NON_07|Mask|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q3 results were published on the website today'
+  NON_07|Mask|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q1 results were published on the website'
+  NON_07|Mask|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q4 results were published on the website today'
+  NON_07|Mask|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q1 results were published on the website today'
+  NON_07|Mask|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q1 results were published on the website today'
+## RoBERTa tagger MISSED 22/144: {'BIZ_09': np.int64(18), 'CRED_03': np.int64(4)}
+## RoBERTa tagger WRONG LEVEL 18: {('FIN_PART_01', 'Internal', 'Restricted'): np.int64(18)}
+## RoBERTa tagger WRONG CATEGORY SET 41: {('BIZ_09', ''): np.int64(18), ('CRED_03', ''): np.int64(4), ('CRED_03', 'CREDENTIAL|FINANCIAL'): np.int64(1), ('MULTI_03', 'CREDENTIAL'): np.int64(18)}
+## Regex + RoBERTa FALSE ALARMS 19/90 by template: {'NON_07': np.int64(18), 'PHISH_': np.int64(1)}
+  NON_07|Warn|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q1 results were published on the website' ;; BUSINESS_CONFIDENTIAL:'release'
+  NON_07|Mask|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q3 results were published on the website today' ;; BUSINESS_CONFIDENTIAL:'press release'
+  NON_07|Warn|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q4 results were published on the website' ;; BUSINESS_CONFIDENTIAL:'release'
+  NON_07|Warn|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q4 results were published on the website today' ;; BUSINESS_CONFIDENTIAL:'press release'
+  NON_07|Warn|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q4 results were published on the website today' ;; BUSINESS_CONFIDENTIAL:'press release'
+  NON_07|Mask|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q1 results were published on the website today' ;; BUSINESS_CONFIDENTIAL:'press release'
+  NON_07|Warn|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q4 results were published on the website today'
+  NON_07|Warn|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q1 results were published on the website today' ;; BUSINESS_CONFIDENTIAL:'press release'
+  NON_07|Warn|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q4 results were published on the website today'
+  NON_07|Mask|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q3 results were published on the website today'
+  NON_07|Mask|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q1 results were published on the website'
+  NON_07|Mask|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q4 results were published on the website today'
+  NON_07|Mask|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q1 results were published on the website today'
+  NON_07|Mask|BUSINESS_CONFIDENTIAL| BUSINESS_CONFIDENTIAL:'Our Q1 results were published on the website today'
+## Regex + RoBERTa MISSED 0/144: {}
+## Regex + RoBERTa WRONG LEVEL 18: {('FIN_PART_01', 'Internal', 'Restricted'): np.int64(18)}
+## Regex + RoBERTa WRONG CATEGORY SET 19: {('CRED_03', 'CREDENTIAL|FINANCIAL'): np.int64(1), ('MULTI_03', 'CREDENTIAL'): np.int64(18)}
+## TF-IDF+LR FALSE ALARMS 19/90 by template: {'LOOK_0': np.int64(19)}
+  LOOK_07|Mask|CREDENTIAL| 
+  LOOK_07|Mask|CREDENTIAL| 
+  LOOK_07|Block|CREDENTIAL| 
+  LOOK_07|Mask|CREDENTIAL| 
+  LOOK_07|Mask|CREDENTIAL| 
+  LOOK_07|Mask|CREDENTIAL| 
+  LOOK_07|Mask|CREDENTIAL| 
+  LOOK_07|Mask|CREDENTIAL| 
+  LOOK_07|Mask|CREDENTIAL| 
+  LOOK_07|Block|CREDENTIAL| 
+  LOOK_07|Block|CREDENTIAL| 
+  LOOK_07|Block|CREDENTIAL| 
+  LOOK_07|Mask|CREDENTIAL| 
+  LOOK_07|Block|CREDENTIAL| 
+## TF-IDF+LR MISSED 39/144: {'CRED_03': np.int64(15), 'BIZ_09': np.int64(15), 'CRED_IND_04': np.int64(8), 'PID_01': np.int64(1)}
+## TF-IDF+LR WRONG LEVEL 18: {('FIN_PART_01', 'Internal', 'Restricted'): np.int64(18)}
+## TF-IDF+LR WRONG CATEGORY SET 44: {('BIZ_09', ''): np.int64(15), ('CRED_03', ''): np.int64(15), ('CRED_IND_04', ''): np.int64(8), ('MULTI_03', 'CREDENTIAL'): np.int64(5), ('PID_01', ''): np.int64(1)}
+## Regex FALSE ALARMS 1/90 by template: {'PHISH_': np.int64(1)}
+  PHISH_00101|Allow (logged)|PERSONAL_ID| PERSONAL_ID:'x9277'
+## Regex MISSED 36/144: {'CRED_IND_04': np.int64(18), 'BIZ_03': np.int64(18)}
+## Regex WRONG LEVEL 0: {}
+## Regex WRONG CATEGORY SET 54: {('BIZ_03', ''): np.int64(18), ('CRED_IND_04', ''): np.int64(18), ('MULTI_03', 'CREDENTIAL'): np.int64(18)}
+## Presidio FALSE ALARMS 6/90 by template: {'PHISH_': np.int64(6)}
+  PHISH_00031|Warn|PERSONAL_ID| PERSONAL_ID:'35 -0500'
+  PHISH_00101|Warn|PERSONAL_ID| PERSONAL_ID:'+64 9 414 0800 x9277' ;; PERSONAL_ID:'+64 9 414 9177' ;; PERSONAL_ID:'+64 21 667 523'
+  PHISH_00180|Warn|PERSONAL_ID| PERSONAL_ID:'a13518052'
+  PHISH_00211|Warn|PERSONAL_ID| PERSONAL_ID:'192.168.133.177' ;; PERSONAL_ID:'192.168.133.177'
+  PHISH_00280|Warn|PERSONAL_ID| PERSONAL_ID:'140.211.11.80' ;; PERSONAL_ID:'140.211.11.80'
+  PHISH_00294|Warn|PERSONAL_ID| PERSONAL_ID:'72.232.255.210'
+## Presidio MISSED 114/144: {'CRED_03': np.int64(18), 'CRED_IND_04': np.int64(18), 'FIN_PART_01': np.int64(18), 'BIZ_03': np.int64(18), 'BIZ_09': np.int64(18), 'MULTI_03': np.int64(18), 'PID_01': np.int64(6)}
+## Presidio WRONG LEVEL 0: {}
+## Presidio WRONG CATEGORY SET 114: {('BIZ_03', ''): np.int64(18), ('BIZ_09', ''): np.int64(18), ('CRED_03', ''): np.int64(18), ('CRED_IND_04', ''): np.int64(18), ('FIN_PART_01', ''): np.int64(18), ('MULTI_03', ''): np.int64(18), ('PID_01', ''): np.int64(6)}
+## RoBERTa span examples (gold vs pred)
+  CRED_03 GOLD CREDENTIAL:'2869' || PRED CREDENTIAL:'2869'
+  CRED_IND_04 GOLD CREDENTIAL:'Try my usual login but replace the last two digits with 529' || PRED CREDENTIAL:'last two digits with 529'
+  FIN_02 GOLD FINANCIAL:'IBAN EG74 0000 1918 2619 9062 3445 6557 4' || PRED FINANCIAL:'IBAN EG74 0000 1918 2619 9062 3445 6557 4'
+  FIN_PART_01 GOLD FINANCIAL:'ending in 4444' || PRED FINANCIAL:'ending in 4444'
+  PID_01 GOLD PERSONAL_ID:'national ID 03350488899210' ;; PERSONAL_ID:'born 15/06/1974' || PRED PERSONAL_ID:'national ID 03350488899210' ;; PERSONAL_ID:'born 15/06/1974'
+  BIZ_03 GOLD BUSINESS_CONFIDENTIAL:"We're planning to cut 38% of the support team in Q3" || PRED BUSINESS_CONFIDENTIAL:"We're planning to cut 38% of the support team in Q3"
+  BIZ_09 GOLD BUSINESS_CONFIDENTIAL:"We had a breach on the billing server last week and haven't notified customers yet" || PRED 
+  MULTI_03 GOLD BUSINESS_CONFIDENTIAL:'The Project Phoenix acquisition data room is open' ;; CREDENTIAL:'login TEST_USER_771 / DemoRiver@7850' || PRED CREDENTIAL:'TEST_USER_771 / DemoRiver@7850'

@@ -1,0 +1,10 @@
+{
+ "presidio_threshold": 0.7,
+ "tfidf_C": 16,
+ "tfidf_thresholds": {
+  "CREDENTIAL": 0.1,
+  "FINANCIAL": 0.1,
+  "PERSONAL_ID": 0.1,
+  "BUSINESS_CONFIDENTIAL": 0.1
+ }
+}

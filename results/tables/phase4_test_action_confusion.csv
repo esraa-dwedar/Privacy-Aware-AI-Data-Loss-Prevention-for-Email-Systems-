@@ -1,0 +1,6 @@
+expected_action,Allow,Allow (logged),Warn,Mask,Block
+Allow,101,0,2,15,5
+Allow (logged),0,11,0,2,0
+Warn,0,0,35,0,2
+Mask,4,0,0,65,0
+Block,2,0,0,0,23

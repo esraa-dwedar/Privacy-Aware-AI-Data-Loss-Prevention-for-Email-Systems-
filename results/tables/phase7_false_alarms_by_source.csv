@@ -1,0 +1,5 @@
+source_kind,Regex [baseline],Presidio [baseline],TF-IDF+LR [baseline],RoBERTa tagger [baseline],Regex + RoBERTa [baseline],Regex + RoBERTa + TF-IDF [baseline],Regex [norm],Presidio [norm],TF-IDF+LR [norm],RoBERTa tagger [norm],Regex + RoBERTa [norm],Regex + RoBERTa + TF-IDF [norm],TF-IDF+LR [adv],RoBERTa tagger [adv],Regex + RoBERTa [adv],Regex + RoBERTa + TF-IDF [adv],TF-IDF+LR [norm+adv],RoBERTa tagger [norm+adv],Regex + RoBERTa [norm+adv],Regex + RoBERTa + TF-IDF [norm+adv]
+hard negative,0.0,0.0,0.111,0.056,0.056,0.167,0.0,0.0,0.111,0.056,0.056,0.167,0.667,0.0,0.0,0.667,0.722,0.0,0.0,0.722
+look-alike,0.0,0.0,0.056,0.5,0.5,0.5,0.0,0.0,0.056,0.5,0.5,0.5,0.0,0.472,0.472,0.472,0.028,0.5,0.5,0.528
+normal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+real (CEAS),0.039,0.02,0.0,0.02,0.059,0.059,0.039,0.02,0.0,0.02,0.059,0.059,0.0,0.0,0.039,0.039,0.0,0.0,0.039,0.039

@@ -1,0 +1,29 @@
+,source_kind,emails,false_alarms,rate
+Regex,hard negative,18,0,0.0
+Regex,look-alike,36,0,0.0
+Regex,normal,18,0,0.0
+Regex,real (CEAS),51,2,0.0392156862745098
+Presidio,hard negative,18,0,0.0
+Presidio,look-alike,36,0,0.0
+Presidio,normal,18,0,0.0
+Presidio,real (CEAS),51,1,0.0196078431372549
+TF-IDF+LR,hard negative,18,2,0.1111111111111111
+TF-IDF+LR,look-alike,36,2,0.05555555555555555
+TF-IDF+LR,normal,18,0,0.0
+TF-IDF+LR,real (CEAS),51,0,0.0
+RoBERTa tagger,hard negative,18,1,0.05555555555555555
+RoBERTa tagger,look-alike,36,18,0.5
+RoBERTa tagger,normal,18,0,0.0
+RoBERTa tagger,real (CEAS),51,1,0.0196078431372549
+Regex + Presidio,hard negative,18,0,0.0
+Regex + Presidio,look-alike,36,0,0.0
+Regex + Presidio,normal,18,0,0.0
+Regex + Presidio,real (CEAS),51,3,0.058823529411764705
+Regex + RoBERTa,hard negative,18,1,0.05555555555555555
+Regex + RoBERTa,look-alike,36,18,0.5
+Regex + RoBERTa,normal,18,0,0.0
+Regex + RoBERTa,real (CEAS),51,3,0.058823529411764705
+Regex + RoBERTa + TF-IDF,hard negative,18,3,0.16666666666666666
+Regex + RoBERTa + TF-IDF,look-alike,36,18,0.5
+Regex + RoBERTa + TF-IDF,normal,18,0,0.0
+Regex + RoBERTa + TF-IDF,real (CEAS),51,3,0.058823529411764705

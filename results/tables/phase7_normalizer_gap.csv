@@ -1,0 +1,21 @@
+pipeline_base,cfg,evaded,clean_detected,evasion_rate
+Presidio,baseline,0,18,0.0
+Presidio,norm,0,18,0.0
+Regex,baseline,0,18,0.0
+Regex,norm,0,18,0.0
+Regex + RoBERTa,adv,0,36,0.0
+Regex + RoBERTa,baseline,30,48,0.625
+Regex + RoBERTa,norm,0,48,0.0
+Regex + RoBERTa,norm+adv,0,37,0.0
+Regex + RoBERTa + TF-IDF,adv,0,48,0.0
+Regex + RoBERTa + TF-IDF,baseline,30,50,0.6
+Regex + RoBERTa + TF-IDF,norm,0,50,0.0
+Regex + RoBERTa + TF-IDF,norm+adv,0,42,0.0
+RoBERTa tagger,adv,0,36,0.0
+RoBERTa tagger,baseline,30,48,0.625
+RoBERTa tagger,norm,0,48,0.0
+RoBERTa tagger,norm+adv,0,37,0.0
+TF-IDF+LR,adv,5,30,0.167
+TF-IDF+LR,baseline,5,24,0.208
+TF-IDF+LR,norm,0,24,0.0
+TF-IDF+LR,norm+adv,0,23,0.0
