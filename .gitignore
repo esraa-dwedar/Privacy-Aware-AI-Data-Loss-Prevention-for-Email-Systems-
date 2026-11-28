@@ -10,3 +10,7 @@ models/*
 !models/.gitkeep
 data/raw/*
 !data/raw/dataset_template.csv
+
+.cache/
+*.bak
+*.log

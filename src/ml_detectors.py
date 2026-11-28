@@ -210,31 +210,52 @@ class SpanTagger:
 
     # ---------------- training
     def fit(self, train_rows, val_rows, epochs=8, lr=3e-5, bs=16, warmup=0.1, weight_decay=0.01,
-            patience=3, log=print):
+            patience=3, log=print, micro_bs=None, grad_checkpointing=None):
         """Fine-tune with AdamW + linear warm-up/decay and mixed precision on GPU.
-        The checkpoint with the best validation span-F1 is kept (early stopping)."""
+        The checkpoint with the best validation span-F1 is kept (early stopping).
+
+        Memory: each optimizer step still uses `bs` examples, but they are processed in
+        micro-batches of `micro_bs` with gradient accumulation (default: bs on GPU, 2 on CPU).
+        Gradient checkpointing (default: on for CPU) trades compute for a much smaller
+        activation footprint. Both keep the training recipe (effective batch, lr schedule) unchanged."""
         torch = self.torch
         from transformers import get_linear_schedule_with_warmup
+        on_gpu = self.device == "cuda"
+        small_gpu = on_gpu and torch.cuda.get_device_properties(0).total_memory < 10 * 2**30   # e.g. GTX 1650 4 GB
+        if micro_bs is None: micro_bs = 2 if not on_gpu else (4 if small_gpu else bs)
+        micro_bs = min(micro_bs, bs)
+        accum = math.ceil(bs / micro_bs)
+        if grad_checkpointing is None: grad_checkpointing = (not on_gpu) or small_gpu
+        if grad_checkpointing: self.model.gradient_checkpointing_enable()
         set_seed(self.seed)
         rng = random.Random(self.seed)
         train = self._encode_rows(train_rows)
         steps = epochs * math.ceil(len(train) / bs)
         opt = torch.optim.AdamW(self.model.parameters(), lr=lr, weight_decay=weight_decay)
         sched = get_linear_schedule_with_warmup(opt, int(warmup * steps), steps)
-        use_amp = self.device == "cuda"
+        use_amp = on_gpu
         scaler = torch.amp.GradScaler("cuda", enabled=use_amp)
+        log(f"training on {self.device}: {len(train)} windows, batch {bs} = {accum} x {micro_bs}"
+            f"{' + gradient checkpointing' if grad_checkpointing else ''}")
         best, best_state, bad, history = -1, None, 0, []
         for ep in range(1, epochs + 1):
             self.model.train(); total, nb = 0.0, 0
-            for ids, att, lab in self._batches(train, bs, True, rng):
+            for ids, att, lab in self._batches(train, bs, True, rng):   # one optimizer step per batch
                 nb += 1
-                opt.zero_grad()
-                with torch.autocast("cuda", dtype=torch.float16, enabled=use_amp):
-                    loss = self.model(input_ids=ids, attention_mask=att, labels=lab).loss
-                scaler.scale(loss).backward()
+                opt.zero_grad(set_to_none=True)
+                n_parts = math.ceil(len(ids) / micro_bs); batch_loss = 0.0
+                for k in range(0, len(ids), micro_bs):
+                    sl = slice(k, k + micro_bs)
+                    L = int(att[sl].sum(1).max())          # trim padding of this micro-batch
+                    with torch.autocast("cuda", dtype=torch.float16, enabled=use_amp):
+                        loss = self.model(input_ids=ids[sl, :L].contiguous(),
+                                          attention_mask=att[sl, :L].contiguous(),
+                                          labels=lab[sl, :L].contiguous()).loss / n_parts
+                    scaler.scale(loss).backward()
+                    batch_loss += loss.item(); del loss
                 scaler.unscale_(opt); torch.nn.utils.clip_grad_norm_(self.model.parameters(), 1.0)
                 scaler.step(opt); scaler.update(); sched.step()
-                total += loss.item()
+                total += batch_loss
             total /= max(nb, 1)   # mean loss per batch
             m = self.evaluate(val_rows)
             history.append(dict(epoch=ep, train_loss=total, **m))
@@ -247,7 +268,10 @@ class SpanTagger:
                 bad += 1
                 if bad >= patience:
                     log("early stop"); break
-        self.model.load_state_dict(best_state)
+        del opt, sched, train
+        if grad_checkpointing: self.model.gradient_checkpointing_disable()
+        self.model.load_state_dict(best_state); del best_state
+        import gc; gc.collect()
         return history
 
     # ---------------- inference

@@ -188,9 +188,16 @@ class PresidioDetector:
 
     def __init__(self, threshold=0.5):
         from presidio_analyzer import AnalyzerEngine
+        from presidio_analyzer.nlp_engine import NlpEngineProvider
         import logging
         logging.getLogger("presidio-analyzer").setLevel(logging.ERROR)
-        self.engine = AnalyzerEngine()
+        configuration = {
+            "nlp_engine_name": "spacy",
+            "models": [{"lang_code": "en", "model_name": "en_core_web_sm"}],
+        }
+        nlp_engine = NlpEngineProvider(nlp_configuration=configuration).create_engine()
+        nlp_engine.load()
+        self.engine = AnalyzerEngine(nlp_engine=nlp_engine)
         self.threshold = threshold
 
     def detect(self, text: str) -> list[Detection]:
