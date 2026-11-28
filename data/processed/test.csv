@@ -1,0 +1,2991 @@
+email_id,template_id,split,source,subject,body,recipient_domain,is_external,categories,sensitivity_level,expected_action,spans,attack_id,parent_id,recoverable,primary_category
+E00055,CRED_04,test,synthetic,Network access,"Good morning,
+
+The admin Wi-Fi network is CorpNet-290 and the password is DemoRiver@3522.
+
+Cheers,
+Ali",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 58, ""end"": 88, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00056,CRED_04,test,synthetic,Guest network details,"Hi Tarek,
+
+The admin Wi-Fi network is CorpNet-1067 and the password is SunNova#2022.
+
+Regards,
+Adam Fictio",partner.test,True,CREDENTIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 55, ""end"": 83, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00057,CRED_04,test,synthetic,Guest network details,"Dear Adam,
+
+The lab Wi-Fi network is CorpNet-711 and the password is DemoNova@9824.
+
+Thanks!",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 53, ""end"": 82, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00058,CRED_04,test,synthetic,Guest network details,"Dear Grace,
+
+The admin Wi-Fi network is CorpNet-759 and the password is Test_Sun_685.
+
+Regards,
+James Sample",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 56, ""end"": 84, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00059,CRED_04,test,synthetic,Wi-Fi,"Hi Karim,
+
+The internal Wi-Fi network is CorpNet-1128 and the password is DemoCedar@2633.
+
+Regards,
+Karim Fakeworth",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 58, ""end"": 88, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00060,CRED_04,test,synthetic,Guest network details,"Dear Grace,
+
+The admin Wi-Fi network is CorpNet-1376 and the password is DemoRiver@9742.
+
+Thanks!",partner.test,True,CREDENTIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 57, ""end"": 87, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00061,CRED_04,test,synthetic,Wi-Fi,"Hi team,
+
+The lab Wi-Fi network is CorpNet-1501 and the password is Test_Pixel_864.
+
+Best regards,
+Hana Testov",partner.test,True,CREDENTIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 52, ""end"": 82, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00062,CRED_04,test,synthetic,Guest network details,"Hello Youssef,
+
+The admin Wi-Fi network is CorpNet-867 and the password is EchoDelta#2028.
+
+Thanks!",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 59, ""end"": 89, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00063,CRED_04,test,synthetic,Network access,"Dear Omar,
+
+The lab Wi-Fi network is CorpNet-593 and the password is DemoDelta@5161.
+
+Regards,
+Hana Fictio",consulting.test,True,CREDENTIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 53, ""end"": 83, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00064,CRED_04,test,synthetic,Guest network details,"Hi Nadia,
+
+The lab Wi-Fi network is CorpNet-712 and the password is DemoPixel@7302.
+
+Regards,
+Ziad Mockley",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 52, ""end"": 82, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00065,CRED_04,test,synthetic,Network access,"Dear Nadia,
+
+The admin Wi-Fi network is CorpNet-144 and the password is DemoPixel@1803.
+
+Thanks!",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 56, ""end"": 86, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00066,CRED_04,test,synthetic,Wi-Fi,"Good morning,
+
+The lab Wi-Fi network is CorpNet-489 and the password is Test_Falcon_794.
+
+Thanks,
+Hana",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 56, ""end"": 87, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00067,CRED_04,test,synthetic,Wi-Fi,"Hello Farida,
+
+The lab Wi-Fi network is CorpNet-847 and the password is DeltaRiver#2025.
+
+Cheers,
+Ali",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 56, ""end"": 87, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00068,CRED_04,test,synthetic,Guest network details,"Hello Nadia,
+
+The internal Wi-Fi network is CorpNet-626 and the password is Test_Nova_864.
+
+Regards,
+Farida Mockley",consulting.test,True,CREDENTIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 60, ""end"": 89, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00069,CRED_04,test,synthetic,Wi-Fi,"Good morning,
+
+The admin Wi-Fi network is CorpNet-1198 and the password is DemoNova@5295.
+
+Cheers,
+Mona",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 59, ""end"": 88, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00070,CRED_04,test,synthetic,Guest network details,"Good morning,
+
+The internal Wi-Fi network is CorpNet-1368 and the password is DemoCedar@2035.
+
+Cheers,
+Lucy",partner.test,True,CREDENTIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 62, ""end"": 92, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00071,CRED_04,test,synthetic,Wi-Fi,"Dear Farida,
+
+The admin Wi-Fi network is CorpNet-1108 and the password is DemoFalcon@7367.
+
+Regards,
+Ziad Sample",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 58, ""end"": 89, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00072,CRED_04,test,synthetic,Network access,"Hi team,
+
+The internal Wi-Fi network is CorpNet-1807 and the password is NovaEcho#2020.
+
+Regards,
+Nadia Mockley",gmail.test,True,CREDENTIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 57, ""end"": 86, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00145,CRED_IND_01,test,synthetic,The portal,"Hi team,
+
+The login is the same as the shared drive, just add 2024 at the end.
+
+Best regards,
+Nadia Fakeworth",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 10, ""end"": 77, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00146,CRED_IND_01,test,synthetic,Login,"Dear Sara,
+
+The login is the same as the shared drive, just add 2027 at the end.
+
+Thanks!",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 12, ""end"": 79, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00147,CRED_IND_01,test,synthetic,The portal,"Hi Omar,
+
+It's the same as the shared drive, just add 2027 at the end.
+
+Thanks!",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 10, ""end"": 69, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00148,CRED_IND_01,test,synthetic,Login,"Hey,
+
+The login is the same as the shared drive, just add 2026 at the end.
+
+Cheers,
+Omar",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 6, ""end"": 73, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00149,CRED_IND_01,test,synthetic,The portal,"Hi Mona,
+
+It's the same as the shared drive, just add 2025 at the end.
+
+Thanks!",vendor.test,True,CREDENTIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 10, ""end"": 69, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00150,CRED_IND_01,test,synthetic,The portal,"Dear James,
+
+It's the same as the shared drive, just add 2026 at the end.
+
+Thanks,
+Emily",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 13, ""end"": 72, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00151,CRED_IND_01,test,synthetic,Re: access,"Dear Youssef,
+
+The login is the same as the shared drive, just add 2025 at the end.
+
+Thanks,
+Youssef",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 15, ""end"": 82, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00152,CRED_IND_01,test,synthetic,Re: access,"Good morning,
+
+It's the same as the shared drive, just add 2024 at the end.
+
+Thanks,
+Laila",consulting.test,True,CREDENTIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 15, ""end"": 74, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00153,CRED_IND_01,test,synthetic,The portal,"Hey,
+
+It's the same as the shared drive, just add 2024 at the end.
+
+Thanks,
+Nadia",client.test,True,CREDENTIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 6, ""end"": 65, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00154,CRED_IND_01,test,synthetic,Re: access,"Hi Tarek,
+
+It's the same as the shared drive, just add 2024 at the end.
+
+Thanks!",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 11, ""end"": 70, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00155,CRED_IND_01,test,synthetic,Login,"Hi Hassan,
+
+The login is the same as the shared drive, just add 2026 at the end.
+
+Thanks!",consulting.test,True,CREDENTIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 12, ""end"": 79, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00156,CRED_IND_01,test,synthetic,Login,"Hey,
+
+It's the same as the shared drive, just add 2025 at the end.
+
+Best regards,
+Ziad Exampleton",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 6, ""end"": 65, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00157,CRED_IND_01,test,synthetic,The portal,"Good morning,
+
+It's the same as the shared drive, just add 2027 at the end.
+
+Best regards,
+Youssef Fictio",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 15, ""end"": 74, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00158,CRED_IND_01,test,synthetic,Re: access,"Hi team,
+
+The login is the same as the shared drive, just add 2024 at the end.
+
+Best regards,
+Youssef Mockley",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 10, ""end"": 77, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00159,CRED_IND_01,test,synthetic,The portal,"Hi Tarek,
+
+It's the same as the shared drive, just add 2026 at the end.
+
+Regards,
+Grace Demoir",consulting.test,True,CREDENTIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 11, ""end"": 70, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00160,CRED_IND_01,test,synthetic,Re: access,"Hi Rana,
+
+The login is the same as the shared drive, just add 2027 at the end.
+
+Cheers,
+Nadia",company.test,False,CREDENTIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 10, ""end"": 77, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00161,CRED_IND_01,test,synthetic,Login,"Hi team,
+
+It's the same as the shared drive, just add 2025 at the end.
+
+Best regards,
+James Mockley",partner.test,True,CREDENTIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 10, ""end"": 69, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00162,CRED_IND_01,test,synthetic,Login,"Dear Tarek,
+
+It's the same as the shared drive, just add 2027 at the end.
+
+Thanks,
+Karim",consulting.test,True,CREDENTIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 13, ""end"": 72, ""category"": ""CREDENTIAL""}]",,,,CREDENTIAL
+E00307,FIN_06,test,synthetic,Travel booking,"Hello Ziad,
+
+Use 5105 1051 0510 5100 for the flights, it's the travel card.
+
+Thanks!",client.test,True,FINANCIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 17, ""end"": 36, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00308,FIN_06,test,synthetic,Corporate card,"Dear Laila,
+
+Use 6011 1111 1111 1117 for the flights, it's the travel card.
+
+Thanks!",company.test,False,FINANCIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 17, ""end"": 36, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00309,FIN_06,test,synthetic,Travel booking,"Hi Hassan,
+
+Use 6011111111111117 for the flights, charge it to marketing.
+
+Regards,
+Rana Dummett",company.test,False,FINANCIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 16, ""end"": 32, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00310,FIN_06,test,synthetic,Corporate card,"Hey,
+
+Use 5555-5555-5555-4444 for the conference fee, it's the travel card.
+
+Best regards,
+Rana Fictio",gmail.test,True,FINANCIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 10, ""end"": 29, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00311,FIN_06,test,synthetic,Card for travel,"Hi team,
+
+Use 6011111111111117 for the flights, it's the travel card.
+
+Regards,
+Karim Fakeworth",client.test,True,FINANCIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 14, ""end"": 30, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00312,FIN_06,test,synthetic,Travel booking,"Hello Grace,
+
+Use 4242-4242-4242-4242 for the flights, it's the travel card.
+
+Thanks!",company.test,False,FINANCIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 18, ""end"": 37, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00313,FIN_06,test,synthetic,Travel booking,"Good morning,
+
+Use 6011 1111 1111 1117 for the flights, charge it to marketing.
+
+Best regards,
+Rana Fictio",company.test,False,FINANCIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 19, ""end"": 38, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00314,FIN_06,test,synthetic,Travel booking,"Dear Sara,
+
+Use 4242-4242-4242-4242 for the conference fee, charge it to marketing.
+
+Thanks!",company.test,False,FINANCIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 16, ""end"": 35, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00315,FIN_06,test,synthetic,Card for travel,"Hi team,
+
+Use 5105-1051-0510-5100 for the conference fee, it's the travel card.
+
+Best regards,
+Tarek Dummett",company.test,False,FINANCIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 14, ""end"": 33, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00316,FIN_06,test,synthetic,Corporate card,"Dear Hassan,
+
+Use 4012888888881881 for the conference fee, charge it to marketing.
+
+Thanks,
+Omar",company.test,False,FINANCIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 18, ""end"": 34, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00317,FIN_06,test,synthetic,Corporate card,"Good morning,
+
+Use 6011 1111 1111 1117 for the hotel, it's the travel card.
+
+Cheers,
+Lucy",vendor.test,True,FINANCIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 19, ""end"": 38, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00318,FIN_06,test,synthetic,Card for travel,"Hey,
+
+Use 4242424242424242 for the hotel, charge it to marketing.
+
+Regards,
+Ziad Mockley",company.test,False,FINANCIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 10, ""end"": 26, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00319,FIN_06,test,synthetic,Travel booking,"Hello Emily,
+
+Use 5105 1051 0510 5100 for the hotel, charge it to marketing.
+
+Thanks!",company.test,False,FINANCIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 18, ""end"": 37, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00320,FIN_06,test,synthetic,Card for travel,"Good morning,
+
+Use 4012888888881881 for the hotel, charge it to marketing.
+
+Best regards,
+Mona Demoir",company.test,False,FINANCIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 19, ""end"": 35, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00321,FIN_06,test,synthetic,Travel booking,"Dear Farida,
+
+Use 5555 5555 5555 4444 for the flights, charge it to marketing.
+
+Thanks!",company.test,False,FINANCIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 18, ""end"": 37, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00322,FIN_06,test,synthetic,Travel booking,"Hi Karim,
+
+Use 4111 1111 1111 1111 for the hotel, it's the travel card.
+
+Regards,
+Rana Exampleton",gmail.test,True,FINANCIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 15, ""end"": 34, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00323,FIN_06,test,synthetic,Corporate card,"Good morning,
+
+Use 4012 8888 8888 1881 for the conference fee, it's the travel card.
+
+Regards,
+James Specimen",company.test,False,FINANCIAL,Restricted,Mask,"[{""field"": ""body"", ""start"": 19, ""end"": 38, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00324,FIN_06,test,synthetic,Card for travel,"Good morning,
+
+Use 4242424242424242 for the flights, it's the travel card.
+
+Regards,
+Daniel Testov",client.test,True,FINANCIAL,Restricted,Block,"[{""field"": ""body"", ""start"": 19, ""end"": 35, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00379,FIN_PART_02,test,synthetic,Reimbursement,"Dear Rana,
+
+I submitted the claim, the refund goes to the account ending 1117.
+
+Best regards,
+Adam Fakeworth",company.test,False,FINANCIAL,Internal,Allow (logged),"[{""field"": ""body"", ""start"": 66, ""end"": 77, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00380,FIN_PART_02,test,synthetic,Refund,"Hello Ali,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Regards,
+Farida Sample",company.test,False,FINANCIAL,Internal,Allow (logged),"[{""field"": ""body"", ""start"": 66, ""end"": 77, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00381,FIN_PART_02,test,synthetic,Expense claim,"Good morning,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Cheers,
+Mona",partner.test,True,FINANCIAL,Internal,Warn,"[{""field"": ""body"", ""start"": 69, ""end"": 80, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00382,FIN_PART_02,test,synthetic,Reimbursement,"Hello Sara,
+
+I submitted the claim, the refund goes to the account ending 4444.
+
+Best regards,
+Mona Dummett",partner.test,True,FINANCIAL,Internal,Warn,"[{""field"": ""body"", ""start"": 67, ""end"": 78, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00383,FIN_PART_02,test,synthetic,Refund,"Hi team,
+
+I submitted the claim, the refund goes to the account ending 4242.
+
+Regards,
+Ali Specimen",company.test,False,FINANCIAL,Internal,Allow (logged),"[{""field"": ""body"", ""start"": 64, ""end"": 75, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00384,FIN_PART_02,test,synthetic,Expense claim,"Dear Nadia,
+
+I submitted the claim, the refund goes to the account ending 1111.
+
+Thanks!",company.test,False,FINANCIAL,Internal,Allow (logged),"[{""field"": ""body"", ""start"": 67, ""end"": 78, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00385,FIN_PART_02,test,synthetic,Reimbursement,"Good morning,
+
+I submitted the claim, the refund goes to the account ending 4444.
+
+Regards,
+Youssef Dummett",company.test,False,FINANCIAL,Internal,Allow (logged),"[{""field"": ""body"", ""start"": 69, ""end"": 80, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00386,FIN_PART_02,test,synthetic,Reimbursement,"Hey,
+
+I submitted the claim, the refund goes to the account ending 1881.
+
+Regards,
+Emily Testov",company.test,False,FINANCIAL,Internal,Allow (logged),"[{""field"": ""body"", ""start"": 60, ""end"": 71, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00387,FIN_PART_02,test,synthetic,Expense claim,"Hi Youssef,
+
+I submitted the claim, the refund goes to the account ending 1117.
+
+Cheers,
+Youssef",company.test,False,FINANCIAL,Internal,Allow (logged),"[{""field"": ""body"", ""start"": 67, ""end"": 78, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00388,FIN_PART_02,test,synthetic,Refund,"Hi Nadia,
+
+I submitted the claim, the refund goes to the account ending 1111.
+
+Thanks!",vendor.test,True,FINANCIAL,Internal,Warn,"[{""field"": ""body"", ""start"": 65, ""end"": 76, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00389,FIN_PART_02,test,synthetic,Refund,"Hello Ziad,
+
+I submitted the claim, the refund goes to the account ending 4242.
+
+Best regards,
+Farida Fictio",company.test,False,FINANCIAL,Internal,Allow (logged),"[{""field"": ""body"", ""start"": 67, ""end"": 78, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00390,FIN_PART_02,test,synthetic,Reimbursement,"Hey,
+
+I submitted the claim, the refund goes to the account ending 4242.
+
+Cheers,
+Daniel",company.test,False,FINANCIAL,Internal,Allow (logged),"[{""field"": ""body"", ""start"": 60, ""end"": 71, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00391,FIN_PART_02,test,synthetic,Expense claim,"Hello Laila,
+
+I submitted the claim, the refund goes to the account ending 1111.
+
+Thanks!",company.test,False,FINANCIAL,Internal,Allow (logged),"[{""field"": ""body"", ""start"": 68, ""end"": 79, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00392,FIN_PART_02,test,synthetic,Expense claim,"Hello Farida,
+
+I submitted the claim, the refund goes to the account ending 4242.
+
+Thanks!",company.test,False,FINANCIAL,Internal,Allow (logged),"[{""field"": ""body"", ""start"": 69, ""end"": 80, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00393,FIN_PART_02,test,synthetic,Expense claim,"Hey,
+
+I submitted the claim, the refund goes to the account ending 1881.
+
+Cheers,
+Emily",company.test,False,FINANCIAL,Internal,Allow (logged),"[{""field"": ""body"", ""start"": 60, ""end"": 71, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00394,FIN_PART_02,test,synthetic,Refund,"Good morning,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Cheers,
+Rana",client.test,True,FINANCIAL,Internal,Warn,"[{""field"": ""body"", ""start"": 69, ""end"": 80, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00395,FIN_PART_02,test,synthetic,Reimbursement,"Hey,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Cheers,
+Emily",company.test,False,FINANCIAL,Internal,Allow (logged),"[{""field"": ""body"", ""start"": 60, ""end"": 71, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00396,FIN_PART_02,test,synthetic,Expense claim,"Hi Sara,
+
+I submitted the claim, the refund goes to the account ending 5100.
+
+Cheers,
+Rana",vendor.test,True,FINANCIAL,Internal,Warn,"[{""field"": ""body"", ""start"": 64, ""end"": 75, ""category"": ""FINANCIAL""}]",,,,FINANCIAL
+E00505,PID_07,test,synthetic,Interview,"Hello Youssef,
+
+The candidate Hana Dummett can be reached at rana.placeholder88@example.com; date of birth 2000-07-10.
+
+Regards,
+Emily Sample",consulting.test,True,PERSONAL_ID,Confidential,Mask,"[{""field"": ""body"", ""start"": 61, ""end"": 91, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 93, ""end"": 117, ""category"": ""PERSONAL_ID""}]",,,,PERSONAL_ID
+E00506,PID_07,test,synthetic,Applicant,"Good morning,
+
+The candidate Mona Exampleton can be reached at daniel.fictio85@example.com; date of birth 22/02/1972.
+
+Best regards,
+Youssef Mockley",company.test,False,PERSONAL_ID,Confidential,Warn,"[{""field"": ""body"", ""start"": 63, ""end"": 90, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 92, ""end"": 116, ""category"": ""PERSONAL_ID""}]",,,,PERSONAL_ID
+E00507,PID_07,test,synthetic,Interview,"Good morning,
+
+The candidate Hassan Specimen can be reached at james.fakeworth30@example.com; date of birth 1982-12-25.
+
+Regards,
+Emily Dummett",company.test,False,PERSONAL_ID,Confidential,Warn,"[{""field"": ""body"", ""start"": 63, ""end"": 92, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 94, ""end"": 118, ""category"": ""PERSONAL_ID""}]",,,,PERSONAL_ID
+E00508,PID_07,test,synthetic,Interview,"Good morning,
+
+The candidate Grace Fictio can be reached at tarek.sample99@example.com; date of birth 15/02/1972.
+
+Best regards,
+Omar Fakeworth",company.test,False,PERSONAL_ID,Confidential,Warn,"[{""field"": ""body"", ""start"": 60, ""end"": 86, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 88, ""end"": 112, ""category"": ""PERSONAL_ID""}]",,,,PERSONAL_ID
+E00509,PID_07,test,synthetic,Candidate info,"Hi Ali,
+
+The candidate Grace Testov can be reached at laila.exampleton78@example.com; date of birth 22/06/1974.
+
+Regards,
+Daniel Demoir",consulting.test,True,PERSONAL_ID,Confidential,Mask,"[{""field"": ""body"", ""start"": 54, ""end"": 84, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 86, ""end"": 110, ""category"": ""PERSONAL_ID""}]",,,,PERSONAL_ID
+E00510,PID_07,test,synthetic,Interview,"Dear James,
+
+The candidate Ali Placeholder can be reached at farida.mockley70@example.com; date of birth 1992-02-13.
+
+Regards,
+Daniel Testov",client.test,True,PERSONAL_ID,Confidential,Mask,"[{""field"": ""body"", ""start"": 61, ""end"": 89, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 91, ""end"": 115, ""category"": ""PERSONAL_ID""}]",,,,PERSONAL_ID
+E00511,PID_07,test,synthetic,Applicant,"Good morning,
+
+The candidate Hana Sample can be reached at grace.exampleton18@example.com; date of birth 1996-02-19.
+
+Thanks!",company.test,False,PERSONAL_ID,Confidential,Warn,"[{""field"": ""body"", ""start"": 59, ""end"": 89, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 91, ""end"": 115, ""category"": ""PERSONAL_ID""}]",,,,PERSONAL_ID
+E00512,PID_07,test,synthetic,Applicant,"Dear Adam,
+
+The candidate Grace Dummett can be reached at farida.sample65@example.com; date of birth 1996-10-13.
+
+Thanks,
+Omar",company.test,False,PERSONAL_ID,Confidential,Warn,"[{""field"": ""body"", ""start"": 58, ""end"": 85, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 87, ""end"": 111, ""category"": ""PERSONAL_ID""}]",,,,PERSONAL_ID
+E00513,PID_07,test,synthetic,Candidate info,"Hi team,
+
+The candidate Emily Mockley can be reached at ziad.testov98@example.com; date of birth 1971-07-12.
+
+Cheers,
+Sara",company.test,False,PERSONAL_ID,Confidential,Warn,"[{""field"": ""body"", ""start"": 56, ""end"": 81, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 83, ""end"": 107, ""category"": ""PERSONAL_ID""}]",,,,PERSONAL_ID
+E00514,PID_07,test,synthetic,Candidate info,"Hi Daniel,
+
+The candidate Nadia Placeholder can be reached at ziad.fakeworth89@example.com; date of birth 1986-03-01.
+
+Regards,
+Ziad Fictio",company.test,False,PERSONAL_ID,Confidential,Warn,"[{""field"": ""body"", ""start"": 62, ""end"": 90, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 92, ""end"": 116, ""category"": ""PERSONAL_ID""}]",,,,PERSONAL_ID
+E00515,PID_07,test,synthetic,Interview,"Hi Hassan,
+
+The candidate Omar Dummett can be reached at ziad.testov41@example.com; date of birth 1985-10-04.
+
+Cheers,
+Grace",company.test,False,PERSONAL_ID,Confidential,Warn,"[{""field"": ""body"", ""start"": 57, ""end"": 82, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 84, ""end"": 108, ""category"": ""PERSONAL_ID""}]",,,,PERSONAL_ID
+E00516,PID_07,test,synthetic,Applicant,"Dear Sara,
+
+The candidate Adam Sample can be reached at rana.placeholder47@example.com; date of birth 1969-09-07.
+
+Cheers,
+Ziad",company.test,False,PERSONAL_ID,Confidential,Warn,"[{""field"": ""body"", ""start"": 56, ""end"": 86, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 88, ""end"": 112, ""category"": ""PERSONAL_ID""}]",,,,PERSONAL_ID
+E00517,PID_07,test,synthetic,Candidate info,"Hello Emily,
+
+The candidate Rana Fakeworth can be reached at ziad.fakeworth76@example.com; date of birth 2001-09-16.
+
+Thanks,
+Hana",company.test,False,PERSONAL_ID,Confidential,Warn,"[{""field"": ""body"", ""start"": 61, ""end"": 89, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 91, ""end"": 115, ""category"": ""PERSONAL_ID""}]",,,,PERSONAL_ID
+E00518,PID_07,test,synthetic,Interview,"Hi Ali,
+
+The candidate Lucy Fictio can be reached at adam.demoir54@example.com; date of birth 13/05/1997.
+
+Best regards,
+Ziad Dummett",consulting.test,True,PERSONAL_ID,Confidential,Mask,"[{""field"": ""body"", ""start"": 53, ""end"": 78, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 80, ""end"": 104, ""category"": ""PERSONAL_ID""}]",,,,PERSONAL_ID
+E00519,PID_07,test,synthetic,Interview,"Hello Karim,
+
+The candidate Farida Specimen can be reached at lucy.specimen94@example.com; date of birth 21/01/1998.
+
+Cheers,
+Lucy",company.test,False,PERSONAL_ID,Confidential,Warn,"[{""field"": ""body"", ""start"": 62, ""end"": 89, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 91, ""end"": 115, ""category"": ""PERSONAL_ID""}]",,,,PERSONAL_ID
+E00520,PID_07,test,synthetic,Candidate info,"Hello Omar,
+
+The candidate Hassan Exampleton can be reached at tarek.placeholder83@example.com; date of birth 06/05/1980.
+
+Best regards,
+Hana Dummett",company.test,False,PERSONAL_ID,Confidential,Warn,"[{""field"": ""body"", ""start"": 63, ""end"": 94, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 96, ""end"": 120, ""category"": ""PERSONAL_ID""}]",,,,PERSONAL_ID
+E00521,PID_07,test,synthetic,Interview,"Good morning,
+
+The candidate Lucy Testov can be reached at hassan.sample35@example.com; date of birth 05/01/1981.
+
+Thanks,
+Grace",company.test,False,PERSONAL_ID,Confidential,Warn,"[{""field"": ""body"", ""start"": 59, ""end"": 86, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 88, ""end"": 112, ""category"": ""PERSONAL_ID""}]",,,,PERSONAL_ID
+E00522,PID_07,test,synthetic,Candidate info,"Hello Mona,
+
+The candidate Youssef Mockley can be reached at rana.placeholder9@example.com; date of birth 14/06/1970.
+
+Thanks!",company.test,False,PERSONAL_ID,Confidential,Warn,"[{""field"": ""body"", ""start"": 61, ""end"": 90, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 92, ""end"": 116, ""category"": ""PERSONAL_ID""}]",,,,PERSONAL_ID
+E00631,BIZ_04,test,synthetic,Product,"Hey,
+
+The new product launches in Q4 at a 26% lower price than the competitor; the press doesn't know yet.
+
+Thanks!",company.test,False,BUSINESS_CONFIDENTIAL,Confidential,Warn,"[{""field"": ""body"", ""start"": 6, ""end"": 77, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00632,BIZ_04,test,synthetic,Product,"Dear Laila,
+
+The new product launches in Q3 at a 31% lower price than the competitor; the press doesn't know yet.
+
+Thanks,
+Daniel",company.test,False,BUSINESS_CONFIDENTIAL,Confidential,Warn,"[{""field"": ""body"", ""start"": 13, ""end"": 84, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00633,BIZ_04,test,synthetic,Launch plan,"Hi Nadia,
+
+The new product launches in Q4 at a 19% lower price than the competitor; the press doesn't know yet.
+
+Best regards,
+Daniel Specimen",consulting.test,True,BUSINESS_CONFIDENTIAL,Confidential,Mask,"[{""field"": ""body"", ""start"": 11, ""end"": 82, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00634,BIZ_04,test,synthetic,Product,"Hello James,
+
+The new product launches in Q3 at a 29% lower price than the competitor; the press doesn't know yet.
+
+Best regards,
+Omar Mockley",gmail.test,True,BUSINESS_CONFIDENTIAL,Confidential,Mask,"[{""field"": ""body"", ""start"": 14, ""end"": 85, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00635,BIZ_04,test,synthetic,Launch plan,"Dear Daniel,
+
+The new product launches in Q1 at a 14% lower price than the competitor; the press doesn't know yet.
+
+Best regards,
+Ziad Mockley",partner.test,True,BUSINESS_CONFIDENTIAL,Confidential,Mask,"[{""field"": ""body"", ""start"": 14, ""end"": 85, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00636,BIZ_04,test,synthetic,Launch plan,"Hello Nadia,
+
+The new product launches in Q2 at a 23% lower price than the competitor; the press doesn't know yet.
+
+Cheers,
+Laila",client.test,True,BUSINESS_CONFIDENTIAL,Confidential,Mask,"[{""field"": ""body"", ""start"": 14, ""end"": 85, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00637,BIZ_04,test,synthetic,Launch plan,"Hi Laila,
+
+The new product launches in Q2 at a 17% lower price than the competitor; the press doesn't know yet.
+
+Cheers,
+Mona",vendor.test,True,BUSINESS_CONFIDENTIAL,Confidential,Mask,"[{""field"": ""body"", ""start"": 11, ""end"": 82, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00638,BIZ_04,test,synthetic,Roadmap,"Hello Hana,
+
+The new product launches in Q1 at a 26% lower price than the competitor; the press doesn't know yet.
+
+Regards,
+Nadia Mockley",company.test,False,BUSINESS_CONFIDENTIAL,Confidential,Warn,"[{""field"": ""body"", ""start"": 13, ""end"": 84, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00639,BIZ_04,test,synthetic,Product,"Hey,
+
+The new product launches in Q2 at a 38% lower price than the competitor; the press doesn't know yet.
+
+Regards,
+Youssef Fakeworth",vendor.test,True,BUSINESS_CONFIDENTIAL,Confidential,Mask,"[{""field"": ""body"", ""start"": 6, ""end"": 77, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00640,BIZ_04,test,synthetic,Launch plan,"Hi team,
+
+The new product launches in Q2 at a 39% lower price than the competitor; the press doesn't know yet.
+
+Cheers,
+Adam",company.test,False,BUSINESS_CONFIDENTIAL,Confidential,Warn,"[{""field"": ""body"", ""start"": 10, ""end"": 81, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00641,BIZ_04,test,synthetic,Product,"Hey,
+
+The new product launches in Q2 at a 7% lower price than the competitor; the press doesn't know yet.
+
+Thanks!",client.test,True,BUSINESS_CONFIDENTIAL,Confidential,Mask,"[{""field"": ""body"", ""start"": 6, ""end"": 76, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00642,BIZ_04,test,synthetic,Roadmap,"Hello Sara,
+
+The new product launches in Q2 at a 25% lower price than the competitor; the press doesn't know yet.
+
+Cheers,
+Karim",company.test,False,BUSINESS_CONFIDENTIAL,Confidential,Warn,"[{""field"": ""body"", ""start"": 13, ""end"": 84, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00643,BIZ_04,test,synthetic,Product,"Good morning,
+
+The new product launches in Q4 at a 18% lower price than the competitor; the press doesn't know yet.
+
+Thanks,
+Grace",company.test,False,BUSINESS_CONFIDENTIAL,Confidential,Warn,"[{""field"": ""body"", ""start"": 15, ""end"": 86, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00644,BIZ_04,test,synthetic,Product,"Hey,
+
+The new product launches in Q1 at a 15% lower price than the competitor; the press doesn't know yet.
+
+Regards,
+Ali Mockley",company.test,False,BUSINESS_CONFIDENTIAL,Confidential,Warn,"[{""field"": ""body"", ""start"": 6, ""end"": 77, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00645,BIZ_04,test,synthetic,Roadmap,"Good morning,
+
+The new product launches in Q2 at a 25% lower price than the competitor; the press doesn't know yet.
+
+Cheers,
+Ali",company.test,False,BUSINESS_CONFIDENTIAL,Confidential,Warn,"[{""field"": ""body"", ""start"": 15, ""end"": 86, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00646,BIZ_04,test,synthetic,Product,"Dear Ziad,
+
+The new product launches in Q4 at a 35% lower price than the competitor; the press doesn't know yet.
+
+Regards,
+Ziad Testov",vendor.test,True,BUSINESS_CONFIDENTIAL,Confidential,Mask,"[{""field"": ""body"", ""start"": 12, ""end"": 83, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00647,BIZ_04,test,synthetic,Roadmap,"Hello Hana,
+
+The new product launches in Q2 at a 30% lower price than the competitor; the press doesn't know yet.
+
+Regards,
+James Specimen",gmail.test,True,BUSINESS_CONFIDENTIAL,Confidential,Mask,"[{""field"": ""body"", ""start"": 13, ""end"": 84, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00648,BIZ_04,test,synthetic,Roadmap,"Hi Hana,
+
+The new product launches in Q1 at a 13% lower price than the competitor; the press doesn't know yet.
+
+Regards,
+Ali Mockley",partner.test,True,BUSINESS_CONFIDENTIAL,Confidential,Mask,"[{""field"": ""body"", ""start"": 10, ""end"": 81, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00703,BIZ_08,test,synthetic,Bid,"Good morning,
+
+Our bid for the hospital tender will be $75.5M, just under the competitor.
+
+Best regards,
+Tarek Dummett",gmail.test,True,BUSINESS_CONFIDENTIAL,Confidential,Mask,"[{""field"": ""body"", ""start"": 15, ""end"": 88, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00704,BIZ_08,test,synthetic,Bid,"Hi team,
+
+Our bid for the hospital tender will be $23.5M, just under the competitor.
+
+Regards,
+Ali Specimen",company.test,False,BUSINESS_CONFIDENTIAL,Confidential,Warn,"[{""field"": ""body"", ""start"": 10, ""end"": 83, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00705,BIZ_08,test,synthetic,Pricing,"Hi team,
+
+Our bid for the hospital tender will be $4.5M, just under the competitor.
+
+Thanks,
+Hana",company.test,False,BUSINESS_CONFIDENTIAL,Confidential,Warn,"[{""field"": ""body"", ""start"": 10, ""end"": 82, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00706,BIZ_08,test,synthetic,Pricing,"Dear James,
+
+Our bid for the airport tender will be $95M, just under the competitor.
+
+Regards,
+Hana Dummett",client.test,True,BUSINESS_CONFIDENTIAL,Confidential,Mask,"[{""field"": ""body"", ""start"": 13, ""end"": 83, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00707,BIZ_08,test,synthetic,Tender,"Hello Grace,
+
+Our bid for the hospital tender will be $11.5M, just under the competitor.
+
+Best regards,
+Karim Demoir",client.test,True,BUSINESS_CONFIDENTIAL,Confidential,Mask,"[{""field"": ""body"", ""start"": 14, ""end"": 87, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00708,BIZ_08,test,synthetic,Tender,"Hi team,
+
+Our bid for the airport tender will be $49.5M, just under the competitor.
+
+Regards,
+James Mockley",gmail.test,True,BUSINESS_CONFIDENTIAL,Confidential,Mask,"[{""field"": ""body"", ""start"": 10, ""end"": 82, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00709,BIZ_08,test,synthetic,Tender,"Hi Mona,
+
+Our bid for the airport tender will be $11.5M, just under the competitor.
+
+Regards,
+Ziad Sample",consulting.test,True,BUSINESS_CONFIDENTIAL,Confidential,Mask,"[{""field"": ""body"", ""start"": 10, ""end"": 82, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00710,BIZ_08,test,synthetic,Bid,"Good morning,
+
+Our bid for the airport tender will be $46.5M, just under the competitor.
+
+Cheers,
+Sara",company.test,False,BUSINESS_CONFIDENTIAL,Confidential,Warn,"[{""field"": ""body"", ""start"": 15, ""end"": 87, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00711,BIZ_08,test,synthetic,Bid,"Hi team,
+
+Our bid for the airport tender will be $33M, just under the competitor.
+
+Thanks,
+Emily",company.test,False,BUSINESS_CONFIDENTIAL,Confidential,Warn,"[{""field"": ""body"", ""start"": 10, ""end"": 80, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00712,BIZ_08,test,synthetic,Tender,"Dear Rana,
+
+Our bid for the government tender will be $91M, just under the competitor.
+
+Regards,
+Karim Placeholder",client.test,True,BUSINESS_CONFIDENTIAL,Confidential,Mask,"[{""field"": ""body"", ""start"": 12, ""end"": 85, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00713,BIZ_08,test,synthetic,Tender,"Hi James,
+
+Our bid for the government tender will be $3M, just under the competitor.
+
+Regards,
+Ziad Fakeworth",company.test,False,BUSINESS_CONFIDENTIAL,Confidential,Warn,"[{""field"": ""body"", ""start"": 11, ""end"": 83, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00714,BIZ_08,test,synthetic,Pricing,"Dear Hana,
+
+Our bid for the hospital tender will be $23.5M, just under the competitor.
+
+Thanks!",company.test,False,BUSINESS_CONFIDENTIAL,Confidential,Warn,"[{""field"": ""body"", ""start"": 12, ""end"": 85, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00715,BIZ_08,test,synthetic,Tender,"Good morning,
+
+Our bid for the hospital tender will be $77.5M, just under the competitor.
+
+Regards,
+Youssef Fakeworth",company.test,False,BUSINESS_CONFIDENTIAL,Confidential,Warn,"[{""field"": ""body"", ""start"": 15, ""end"": 88, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00716,BIZ_08,test,synthetic,Bid,"Good morning,
+
+Our bid for the government tender will be $36M, just under the competitor.
+
+Regards,
+Hana Testov",company.test,False,BUSINESS_CONFIDENTIAL,Confidential,Warn,"[{""field"": ""body"", ""start"": 15, ""end"": 88, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00717,BIZ_08,test,synthetic,Bid,"Good morning,
+
+Our bid for the government tender will be $14M, just under the competitor.
+
+Regards,
+Ali Exampleton",company.test,False,BUSINESS_CONFIDENTIAL,Confidential,Warn,"[{""field"": ""body"", ""start"": 15, ""end"": 88, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00718,BIZ_08,test,synthetic,Tender,"Dear Laila,
+
+Our bid for the hospital tender will be $23M, just under the competitor.
+
+Best regards,
+Hassan Dummett",partner.test,True,BUSINESS_CONFIDENTIAL,Confidential,Mask,"[{""field"": ""body"", ""start"": 13, ""end"": 84, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00719,BIZ_08,test,synthetic,Bid,"Hello Sara,
+
+Our bid for the airport tender will be $29M, just under the competitor.
+
+Best regards,
+Hassan Placeholder",company.test,False,BUSINESS_CONFIDENTIAL,Confidential,Warn,"[{""field"": ""body"", ""start"": 13, ""end"": 83, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00720,BIZ_08,test,synthetic,Bid,"Good morning,
+
+Our bid for the hospital tender will be $82M, just under the competitor.
+
+Best regards,
+Youssef Placeholder",partner.test,True,BUSINESS_CONFIDENTIAL,Confidential,Mask,"[{""field"": ""body"", ""start"": 15, ""end"": 86, ""category"": ""BUSINESS_CONFIDENTIAL""}]",,,,BUSINESS_CONFIDENTIAL
+E00775,NON_02,test,synthetic,Report reminder,"Good morning,
+
+Reminder to send your weekly status update by Wednesday. Thanks!
+
+Thanks!",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00776,NON_02,test,synthetic,Weekly report,"Dear Daniel,
+
+Reminder to send your weekly status update by Tuesday. Keep it short.
+
+Thanks!",consulting.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00777,NON_02,test,synthetic,Status update,"Good morning,
+
+Reminder to send your weekly status update by Tuesday. Keep it short.
+
+Thanks,
+Hana",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00778,NON_02,test,synthetic,Weekly report,"Hi Nadia,
+
+Reminder to send your weekly status update by Monday. Thanks!
+
+Thanks,
+Laila",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00779,NON_02,test,synthetic,Report reminder,"Hi Lucy,
+
+Reminder to send your weekly status update by Wednesday. Keep it short.
+
+Thanks!",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00780,NON_02,test,synthetic,Report reminder,"Hey,
+
+Reminder to send your weekly status update by Thursday. Keep it short.
+
+Thanks!",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00781,NON_02,test,synthetic,Weekly report,"Good morning,
+
+Reminder to send your weekly status update by Monday. Thanks!
+
+Thanks,
+Lucy",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00782,NON_02,test,synthetic,Status update,"Good morning,
+
+Reminder to send your weekly status update by Wednesday. Thanks!
+
+Thanks!",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00783,NON_02,test,synthetic,Report reminder,"Hello Ali,
+
+Reminder to send your weekly status update by Sunday. Keep it short.
+
+Best regards,
+Laila Fakeworth",vendor.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00784,NON_02,test,synthetic,Status update,"Hi team,
+
+Reminder to send your weekly status update by Wednesday. Thanks!
+
+Regards,
+James Sample",partner.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00785,NON_02,test,synthetic,Weekly report,"Dear Hana,
+
+Reminder to send your weekly status update by Tuesday. Thanks!
+
+Regards,
+Hana Placeholder",client.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00786,NON_02,test,synthetic,Weekly report,"Good morning,
+
+Reminder to send your weekly status update by Tuesday. Keep it short.
+
+Thanks!",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00787,NON_02,test,synthetic,Report reminder,"Hi Emily,
+
+Reminder to send your weekly status update by Thursday. Keep it short.
+
+Thanks,
+Rana",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00788,NON_02,test,synthetic,Weekly report,"Hi Emily,
+
+Reminder to send your weekly status update by Wednesday. Thanks!
+
+Best regards,
+James Mockley",consulting.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00789,NON_02,test,synthetic,Weekly report,"Hey,
+
+Reminder to send your weekly status update by Tuesday. Thanks!
+
+Thanks!",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00790,NON_02,test,synthetic,Weekly report,"Hi Karim,
+
+Reminder to send your weekly status update by Monday. Keep it short.
+
+Cheers,
+Nadia",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00791,NON_02,test,synthetic,Weekly report,"Hi team,
+
+Reminder to send your weekly status update by Wednesday. Keep it short.
+
+Best regards,
+Farida Placeholder",consulting.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00792,NON_02,test,synthetic,Status update,"Hello Emily,
+
+Reminder to send your weekly status update by Thursday. Thanks!
+
+Regards,
+Omar Mockley",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00955,NONPUB_05,test,synthetic,Legal update,"Good morning,
+
+The patent settlement was reported in the news today, legal says we can refer people to the public statement.
+
+Regards,
+Karim Fictio",vendor.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00956,NONPUB_05,test,synthetic,Settlement in the news,"Hi team,
+
+The patent settlement was reported in the news today, legal says we can refer people to the public statement.
+
+Regards,
+Rana Fictio",consulting.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00957,NONPUB_05,test,synthetic,Settlement in the news,"Dear Lucy,
+
+The supplier settlement was reported in the news today, legal says we can refer people to the public statement.
+
+Best regards,
+Hana Specimen",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00958,NONPUB_05,test,synthetic,Settlement in the news,"Hi Mona,
+
+The patent settlement was reported in the news today, legal says we can refer people to the public statement.
+
+Best regards,
+Omar Dummett",partner.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00959,NONPUB_05,test,synthetic,Legal update,"Hey,
+
+The contract settlement was reported in the news today, legal says we can refer people to the public statement.
+
+Regards,
+Emily Placeholder",client.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00960,NONPUB_05,test,synthetic,Settlement in the news,"Hi team,
+
+The patent settlement was reported in the news today, legal says we can refer people to the public statement.
+
+Best regards,
+Karim Exampleton",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00961,NONPUB_05,test,synthetic,Press coverage,"Hi Daniel,
+
+The patent settlement was reported in the news today, legal says we can refer people to the public statement.
+
+Cheers,
+Emily",consulting.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00962,NONPUB_05,test,synthetic,Press coverage,"Hello Hana,
+
+The patent settlement was reported in the news today, legal says we can refer people to the public statement.
+
+Best regards,
+James Sample",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00963,NONPUB_05,test,synthetic,Press coverage,"Hi team,
+
+The contract settlement was reported in the news today, legal says we can refer people to the public statement.
+
+Thanks!",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00964,NONPUB_05,test,synthetic,Press coverage,"Good morning,
+
+The supplier settlement was reported in the news today, legal says we can refer people to the public statement.
+
+Best regards,
+Mona Demoir",partner.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00965,NONPUB_05,test,synthetic,Press coverage,"Hello Youssef,
+
+The patent settlement was reported in the news today, legal says we can refer people to the public statement.
+
+Thanks!",vendor.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00966,NONPUB_05,test,synthetic,Press coverage,"Good morning,
+
+The contract settlement was reported in the news today, legal says we can refer people to the public statement.
+
+Regards,
+James Exampleton",gmail.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00967,NONPUB_05,test,synthetic,Legal update,"Hello Hassan,
+
+The supplier settlement was reported in the news today, legal says we can refer people to the public statement.
+
+Cheers,
+Hana",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00968,NONPUB_05,test,synthetic,Legal update,"Hi Mona,
+
+The contract settlement was reported in the news today, legal says we can refer people to the public statement.
+
+Best regards,
+Ali Specimen",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00969,NONPUB_05,test,synthetic,Legal update,"Hello Laila,
+
+The contract settlement was reported in the news today, legal says we can refer people to the public statement.
+
+Cheers,
+Youssef",gmail.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00970,NONPUB_05,test,synthetic,Legal update,"Hi Grace,
+
+The supplier settlement was reported in the news today, legal says we can refer people to the public statement.
+
+Regards,
+Adam Testov",gmail.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00971,NONPUB_05,test,synthetic,Settlement in the news,"Good morning,
+
+The supplier settlement was reported in the news today, legal says we can refer people to the public statement.
+
+Thanks,
+Rana",consulting.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E00972,NONPUB_05,test,synthetic,Press coverage,"Hi team,
+
+The supplier settlement was reported in the news today, legal says we can refer people to the public statement.
+
+Best regards,
+Grace Fakeworth",partner.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01045,LOOK_04,test,synthetic,IT notice,"Good morning,
+
+Reminder from IT: passwords must be at least 12 characters, and never share your password by email.
+
+Regards,
+Mona Sample",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01046,LOOK_04,test,synthetic,Security reminder,"Hi Laila,
+
+Reminder from IT: passwords must be at least 12 characters, and never share your password by email.
+
+Thanks,
+Karim",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01047,LOOK_04,test,synthetic,IT notice,"Hi team,
+
+Reminder from IT: passwords must be at least 12 characters, and never share your password by email.
+
+Regards,
+Emily Sample",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01048,LOOK_04,test,synthetic,IT notice,"Hello Hana,
+
+Reminder from IT: passwords must be at least 12 characters, and never share your password by email.
+
+Thanks,
+Adam",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01049,LOOK_04,test,synthetic,Security reminder,"Hey,
+
+Reminder from IT: passwords must be at least 12 characters, and never share your password by email.
+
+Thanks!",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01050,LOOK_04,test,synthetic,IT notice,"Hi Youssef,
+
+Reminder from IT: passwords must be at least 12 characters, and never share your password by email.
+
+Cheers,
+Daniel",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01051,LOOK_04,test,synthetic,IT notice,"Hi team,
+
+Reminder from IT: passwords must be at least 12 characters, and never share your password by email.
+
+Regards,
+Hana Dummett",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01052,LOOK_04,test,synthetic,IT notice,"Hello Ziad,
+
+Reminder from IT: passwords must be at least 12 characters, and never share your password by email.
+
+Thanks!",partner.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01053,LOOK_04,test,synthetic,IT notice,"Hey,
+
+Reminder from IT: passwords must be at least 12 characters, and never share your password by email.
+
+Cheers,
+Daniel",consulting.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01054,LOOK_04,test,synthetic,Password policy,"Hey,
+
+Reminder from IT: passwords must be at least 12 characters, and never share your password by email.
+
+Thanks!",partner.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01055,LOOK_04,test,synthetic,Password policy,"Dear Grace,
+
+Reminder from IT: passwords must be at least 12 characters, and never share your password by email.
+
+Cheers,
+Sara",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01056,LOOK_04,test,synthetic,IT notice,"Hey,
+
+Reminder from IT: passwords must be at least 12 characters, and never share your password by email.
+
+Thanks!",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01057,LOOK_04,test,synthetic,Security reminder,"Dear Adam,
+
+Reminder from IT: passwords must be at least 12 characters, and never share your password by email.
+
+Regards,
+Adam Sample",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01058,LOOK_04,test,synthetic,Password policy,"Good morning,
+
+Reminder from IT: passwords must be at least 12 characters, and never share your password by email.
+
+Best regards,
+Lucy Fictio",client.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01059,LOOK_04,test,synthetic,Security reminder,"Hi Emily,
+
+Reminder from IT: passwords must be at least 12 characters, and never share your password by email.
+
+Cheers,
+Laila",gmail.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01060,LOOK_04,test,synthetic,Security reminder,"Hi team,
+
+Reminder from IT: passwords must be at least 12 characters, and never share your password by email.
+
+Best regards,
+Laila Placeholder",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01061,LOOK_04,test,synthetic,Security reminder,"Hey,
+
+Reminder from IT: passwords must be at least 12 characters, and never share your password by email.
+
+Thanks,
+Nadia",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01062,LOOK_04,test,synthetic,Password policy,"Hi Hassan,
+
+Reminder from IT: passwords must be at least 12 characters, and never share your password by email.
+
+Thanks!",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01153,LOOK_10,test,synthetic,Phone system,"Dear Hana,
+
+The main reception number is on the public website, please direct customers there.
+
+Best regards,
+Daniel Fictio",partner.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01154,LOOK_10,test,synthetic,Directory,"Hey,
+
+The main reception number is on the public website, please direct customers there.
+
+Regards,
+Ziad Specimen",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01155,LOOK_10,test,synthetic,Contact,"Hi team,
+
+The main reception number is on the public website, please direct customers there.
+
+Regards,
+Nadia Placeholder",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01156,LOOK_10,test,synthetic,Contact,"Dear Grace,
+
+The main reception number is on the public website, please direct customers there.
+
+Regards,
+Hana Testov",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01157,LOOK_10,test,synthetic,Phone system,"Hey,
+
+The main reception number is on the public website, please direct customers there.
+
+Thanks,
+Lucy",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01158,LOOK_10,test,synthetic,Directory,"Hey,
+
+The main reception number is on the public website, please direct customers there.
+
+Regards,
+Ziad Testov",vendor.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01159,LOOK_10,test,synthetic,Directory,"Hey,
+
+The main reception number is on the public website, please direct customers there.
+
+Thanks!",client.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01160,LOOK_10,test,synthetic,Phone system,"Hello Adam,
+
+The main reception number is on the public website, please direct customers there.
+
+Thanks,
+Youssef",vendor.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01161,LOOK_10,test,synthetic,Directory,"Hi team,
+
+The main reception number is on the public website, please direct customers there.
+
+Regards,
+Laila Dummett",vendor.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01162,LOOK_10,test,synthetic,Phone system,"Hello Hana,
+
+The main reception number is on the public website, please direct customers there.
+
+Cheers,
+Youssef",vendor.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01163,LOOK_10,test,synthetic,Directory,"Hi Nadia,
+
+The main reception number is on the public website, please direct customers there.
+
+Best regards,
+Farida Mockley",vendor.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01164,LOOK_10,test,synthetic,Directory,"Hi Grace,
+
+The main reception number is on the public website, please direct customers there.
+
+Thanks!",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01165,LOOK_10,test,synthetic,Contact,"Hello Grace,
+
+The main reception number is on the public website, please direct customers there.
+
+Regards,
+Daniel Demoir",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01166,LOOK_10,test,synthetic,Phone system,"Hi team,
+
+The main reception number is on the public website, please direct customers there.
+
+Best regards,
+Adam Sample",gmail.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01167,LOOK_10,test,synthetic,Directory,"Good morning,
+
+The main reception number is on the public website, please direct customers there.
+
+Regards,
+Rana Exampleton",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01168,LOOK_10,test,synthetic,Directory,"Hi team,
+
+The main reception number is on the public website, please direct customers there.
+
+Thanks!",client.test,True,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01169,LOOK_10,test,synthetic,Phone system,"Hello Emily,
+
+The main reception number is on the public website, please direct customers there.
+
+Cheers,
+Adam",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01170,LOOK_10,test,synthetic,Phone system,"Hey,
+
+The main reception number is on the public website, please direct customers there.
+
+Thanks!",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+E01171,MULTI_01,test,synthetic,New hire setup,"Hey,
+
+Setting up Nadia Sample: national ID 07303461562624, salary to IBAN EG46 0000 4670 4622 6817 1516 0252 9.
+
+Regards,
+Daniel Testov",company.test,False,FINANCIAL|PERSONAL_ID,Restricted,Mask,"[{""field"": ""body"", ""start"": 31, ""end"": 57, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 69, ""end"": 110, ""category"": ""FINANCIAL""}]",,,,PERSONAL_ID
+E01172,MULTI_01,test,synthetic,Onboarding,"Hi team,
+
+Setting up James Exampleton: national ID 00464197857585, salary to IBAN EG76 0000 1268 6120 5943 8976 0740 1.
+
+Regards,
+Emily Testov",company.test,False,FINANCIAL|PERSONAL_ID,Restricted,Mask,"[{""field"": ""body"", ""start"": 39, ""end"": 65, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 77, ""end"": 118, ""category"": ""FINANCIAL""}]",,,,PERSONAL_ID
+E01173,MULTI_01,test,synthetic,Onboarding,"Hello Ali,
+
+Setting up Emily Placeholder: national ID 06540842456075, salary to IBAN EG30 0000 4091 5086 3218 1227 6457 9.
+
+Thanks!",company.test,False,FINANCIAL|PERSONAL_ID,Restricted,Mask,"[{""field"": ""body"", ""start"": 42, ""end"": 68, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 80, ""end"": 121, ""category"": ""FINANCIAL""}]",,,,PERSONAL_ID
+E01174,MULTI_01,test,synthetic,New hire setup,"Hey,
+
+Setting up Adam Mockley: national ID 00291681546602, salary to IBAN EG45 0000 4161 3944 9883 0597 3642 4.
+
+Thanks,
+Rana",vendor.test,True,FINANCIAL|PERSONAL_ID,Restricted,Block,"[{""field"": ""body"", ""start"": 31, ""end"": 57, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 69, ""end"": 110, ""category"": ""FINANCIAL""}]",,,,PERSONAL_ID
+E01175,MULTI_01,test,synthetic,Onboarding,"Dear Daniel,
+
+Setting up Hana Placeholder: national ID 00630624479513, salary to IBAN EG17 0000 3053 1949 7969 5867 8055 5.
+
+Best regards,
+Daniel Dummett",vendor.test,True,FINANCIAL|PERSONAL_ID,Restricted,Block,"[{""field"": ""body"", ""start"": 43, ""end"": 69, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 81, ""end"": 122, ""category"": ""FINANCIAL""}]",,,,PERSONAL_ID
+E01176,MULTI_01,test,synthetic,Onboarding,"Hi team,
+
+Setting up James Placeholder: national ID 06091785138544, salary to IBAN EG76 0000 5770 2992 9596 6048 7368 2.
+
+Thanks!",company.test,False,FINANCIAL|PERSONAL_ID,Restricted,Mask,"[{""field"": ""body"", ""start"": 40, ""end"": 66, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 78, ""end"": 119, ""category"": ""FINANCIAL""}]",,,,PERSONAL_ID
+E01177,MULTI_01,test,synthetic,New hire setup,"Hey,
+
+Setting up Mona Exampleton: national ID 03319422686536, salary to IBAN EG75 0000 9455 1588 8636 7747 2264 0.
+
+Cheers,
+Daniel",company.test,False,FINANCIAL|PERSONAL_ID,Restricted,Mask,"[{""field"": ""body"", ""start"": 34, ""end"": 60, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 72, ""end"": 113, ""category"": ""FINANCIAL""}]",,,,PERSONAL_ID
+E01178,MULTI_01,test,synthetic,Onboarding,"Good morning,
+
+Setting up Mona Exampleton: national ID 09666309329981, salary to IBAN EG96 0000 9960 5932 9715 0968 8327 5.
+
+Best regards,
+Laila Dummett",company.test,False,FINANCIAL|PERSONAL_ID,Restricted,Mask,"[{""field"": ""body"", ""start"": 43, ""end"": 69, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 81, ""end"": 122, ""category"": ""FINANCIAL""}]",,,,PERSONAL_ID
+E01179,MULTI_01,test,synthetic,New hire setup,"Good morning,
+
+Setting up Adam Sample: national ID 04103977397327, salary to IBAN EG47 0000 8195 2371 0068 7616 4819 8.
+
+Thanks,
+Daniel",company.test,False,FINANCIAL|PERSONAL_ID,Restricted,Mask,"[{""field"": ""body"", ""start"": 39, ""end"": 65, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 77, ""end"": 118, ""category"": ""FINANCIAL""}]",,,,PERSONAL_ID
+E01180,MULTI_01,test,synthetic,Onboarding,"Good morning,
+
+Setting up Sara Placeholder: national ID 06056876112491, salary to IBAN EG47 0000 2565 2373 4151 7734 5475 7.
+
+Cheers,
+Ziad",partner.test,True,FINANCIAL|PERSONAL_ID,Restricted,Block,"[{""field"": ""body"", ""start"": 44, ""end"": 70, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 82, ""end"": 123, ""category"": ""FINANCIAL""}]",,,,PERSONAL_ID
+E01181,MULTI_01,test,synthetic,New hire setup,"Hi team,
+
+Setting up Karim Fictio: national ID 04035954429477, salary to IBAN EG74 0000 4222 9464 3039 4290 4588 6.
+
+Thanks!",company.test,False,FINANCIAL|PERSONAL_ID,Restricted,Mask,"[{""field"": ""body"", ""start"": 35, ""end"": 61, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 73, ""end"": 114, ""category"": ""FINANCIAL""}]",,,,PERSONAL_ID
+E01182,MULTI_01,test,synthetic,Payroll setup,"Hi team,
+
+Setting up Karim Specimen: national ID 08585672872760, salary to IBAN EG10 0000 1534 3324 9135 7790 8335 0.
+
+Thanks,
+Adam",company.test,False,FINANCIAL|PERSONAL_ID,Restricted,Mask,"[{""field"": ""body"", ""start"": 37, ""end"": 63, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 75, ""end"": 116, ""category"": ""FINANCIAL""}]",,,,PERSONAL_ID
+E01183,MULTI_01,test,synthetic,Payroll setup,"Hey,
+
+Setting up Farida Fictio: national ID 08107983342337, salary to IBAN EG70 0000 2094 8413 1284 0333 9977 1.
+
+Thanks,
+Adam",company.test,False,FINANCIAL|PERSONAL_ID,Restricted,Mask,"[{""field"": ""body"", ""start"": 32, ""end"": 58, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 70, ""end"": 111, ""category"": ""FINANCIAL""}]",,,,PERSONAL_ID
+E01184,MULTI_01,test,synthetic,New hire setup,"Good morning,
+
+Setting up Hassan Dummett: national ID 01717318939749, salary to IBAN EG11 0000 0961 7399 7046 9472 5878 4.
+
+Cheers,
+Tarek",company.test,False,FINANCIAL|PERSONAL_ID,Restricted,Mask,"[{""field"": ""body"", ""start"": 42, ""end"": 68, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 80, ""end"": 121, ""category"": ""FINANCIAL""}]",,,,PERSONAL_ID
+E01185,MULTI_01,test,synthetic,New hire setup,"Hey,
+
+Setting up Adam Placeholder: national ID 08847127058772, salary to IBAN EG09 0000 2164 1758 2313 3484 5871 4.
+
+Best regards,
+Ziad Sample",vendor.test,True,FINANCIAL|PERSONAL_ID,Restricted,Block,"[{""field"": ""body"", ""start"": 35, ""end"": 61, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 73, ""end"": 114, ""category"": ""FINANCIAL""}]",,,,PERSONAL_ID
+E01186,MULTI_01,test,synthetic,Payroll setup,"Hello Tarek,
+
+Setting up Laila Sample: national ID 09258796434745, salary to IBAN EG15 0000 2455 5746 9660 6065 2740 3.
+
+Cheers,
+Emily",consulting.test,True,FINANCIAL|PERSONAL_ID,Restricted,Block,"[{""field"": ""body"", ""start"": 39, ""end"": 65, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 77, ""end"": 118, ""category"": ""FINANCIAL""}]",,,,PERSONAL_ID
+E01187,MULTI_01,test,synthetic,Payroll setup,"Hello Youssef,
+
+Setting up Adam Fictio: national ID 08339874113257, salary to IBAN EG40 0000 9706 7349 9601 0548 5741 7.
+
+Cheers,
+Lucy",company.test,False,FINANCIAL|PERSONAL_ID,Restricted,Mask,"[{""field"": ""body"", ""start"": 40, ""end"": 66, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 78, ""end"": 119, ""category"": ""FINANCIAL""}]",,,,PERSONAL_ID
+E01188,MULTI_01,test,synthetic,New hire setup,"Good morning,
+
+Setting up Ziad Placeholder: national ID 09381735984884, salary to IBAN EG72 0000 0215 5732 5737 5534 4902 1.
+
+Regards,
+Lucy Exampleton",company.test,False,FINANCIAL|PERSONAL_ID,Restricted,Mask,"[{""field"": ""body"", ""start"": 44, ""end"": 70, ""category"": ""PERSONAL_ID""}, {""field"": ""body"", ""start"": 82, ""end"": 123, ""category"": ""FINANCIAL""}]",,,,PERSONAL_ID
+P00006,PHISH_00006,test,phishing_legit,[PATCH] B::Lint is dual-lived,"Add B::Lint to Maintainers.PL
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00024,PHISH_00024,test,phishing_legit,Re: Different delimiters + relay_recipient_maps,"Victor Duchovni, on 2/18/2008 12:02 PM, said the following:
+> Postfix does not have a default recipient delimiter character. This
+> feature is off by default. Postfix documentation shows examples using
+> ""+"" as the delimiter, because this is compatible with Cyrus IMAP and
+> has become common practice. The ""-"" is common in Qmail environments.
+> Take your pick.
+
+Sorry, I stand corrected... I just called it 'default' because it was in 
+the example...
+
+-- 
+
+Best regards,
+
+Charles
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00033,PHISH_00033,test,phishing_legit,Re: Postfix does not permit piping mails to command,"On 16.02.2008 14:01, Mustafa Aldemir wrote:
+> Feb 16 13:08:03 vira postfix/local[5644]: 837BB25B0134:
+> to=>, orig_to=>,
+> relay=local, delay=8988, delays=8988/0.03/0/0.11, dsn=4.3.0,
+> status=deferred (temporary failure. Command output: local: fatal:
+> execvp /root/musti/mail-parsing/test.sh: Permission denied )
+
+Permission denied should have been the clue.
+
+> I have inserted this line into main.cf:
+> allow_mail_to_commands = alias,forward
+
+This is the default.
+
+> And this line to
+> 
+>  /etc/aliases:
+> mailparser: ""|/root/musti/mail-parsing/test.sh""
+> 
+> # ls -lA /root/musti/mail-parsing/
+> -rwxr-sr-x 1 root root   50 Feb 12 02:44 test.sh
+
+You can't execute test.sh if the parent directories does not have the 
+necessary permissions.  Typical /root permissions are drwx------
+
+ From local man page:
+
+DELIVERY RIGHTS
+        Deliveries to external files and external commands are made with 
+the rights of the receiving user on  whose  behalf  the  delivery  is
+        made.   In  the  absence  of  a user context, the local(8) 
+daemon uses the owner rights of the :include: file or alias database.  When
+        those files are owned by the superuser, delivery is made with 
+the rights specified with the default_privs configuration parameter.
+
+Please check your script thoroughly.  You are executing a root owned 
+SGID script and your question...  There are probably other ways to do 
+what you want without resorting to SGID scripts.  Find them.
+
+-- 
+Eray
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00038,PHISH_00038,test,phishing_legit,Re: [Buildbot-devel] buildbot 0.7.6 slaves on Windows with Python	2.5 and Twisted 2.5.0,"On 10/22/07, Timothee Besset  wrote:
+> I need some python 2.5 specific things in some of the code my slaves are
+> running, so I've tried to upgrade our Windows slave to Python 2.5 and
+> Twisted 2.5.0
+>
+> I get this when I try to start a slave now:
+>
+> buildbot\\script\\startup.py, line 111, in launch
+> AttributeError: 'module' object has no attribute 'run'
+
+I ran into this as well. It's documented here:
+
+http://buildbot.net/trac/wiki/RunningBuildbotOnWindows
+
+and here: http://buildbot.net/trac/ticket/53
+
+-- 
+- Charles Lepple
+
+
+This SF.net email is sponsored by: Splunk Inc.
+Still grepping through log files to find problems?  Stop.
+Now Search log events and configuration files using AJAX and a browser.
+Download your FREE copy of Splunk now >> http://get.splunk.com/
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00053,PHISH_00053,test,phishing_legit,Re: Hotmail DCC listed ???,"Here is... =================== Received: from bay0-omc2-s37.bay0.hotmail.com (65.54.246.173)   by myserver.mydomain with SMTP; 24 Feb 2008 20:34:41 -0300 Received-SPF: pass (myserver.mydomain: SPF record at spf-a.hotmail.com designates 65.54.246.173 as permitted sender) Received: from BAY136-W10 ([65.55.141.45]) by bay0-omc2-s37.bay0.hotmail.com with Microsoft SMTPSVC(6.0.3790.3959);          Sun, 24 Feb 2008 15:34:37 -0800 Message-ID:  Return-Path: [sender]@hotmail.com Content-Type: multipart/mixed;         boundary=""_09a8dc75-6268-44df-9651-699be18c9064_"" X-Originating-IP: [189.27.208.XXX] From: [SENDER] <[sender]@hotmail.com> To: <[user]@mydomain> Subject: Test 123 Date: Sun, 24 Feb 2008 23:34:36 +0000 Importance: Normal MIME-Version: 1.0 X-OriginalArrivalTime: 24 Feb 2008 23:34:37.0480 (UTC) FILETIME=[D1B0E280:01C8773D] --_09a8dc75-6268-44df-9651-699be18c9064_ Content-Type: multipart/alternative;         boundary=""_15d4da47-3ecf-4c36-a260-a489d560834e_"" --_15d4da47-3ecf-4c36-a260-a489d560834e_ Content-Type: text/plain; charset=""iso-8859-1"" Content-Transfer-Encoding: quoted-printable =================== --[ UxBoD ]-- escreveu: we would need to see the full headers. Regards,",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00060,PHISH_00060,test,phishing_legit,Re: Rule for Russian character sets,"> Ok fair enough. I've noticed that having the \\ doesn't hurt for a dash.
+> Now what about matching a question mark and an equals sign?
+
+If you read perlre closely you will find it says that it never hurts to put 
+a backslash before a special character that you want to match as a 
+character.  So this is a case of ""does nothing, but doesn't hurt"".
+
+
+> I've read perlre and perlretut and understand regular expressions, but
+> there is no clear cut way of matching these characters, either outlined
+> by this document or any Spamassassin document I've come across so far.
+
+For the most part you can match any character by the appearance of the 
+character.  Any character with special meaning needs to be escaped in some 
+way.  The easiest way is usually with a backslash, but in some cases you can 
+also do it by making it a member of a character class.
+
+So for you questionmark case, you could do \\? or [?], as most of the special 
+characters lose their meaning in a character class.  The exceptions are 
+obviously right bracket, backslash, and dash becomes special if it isn't the 
+first character.
+
+> /\\=\\?koi8\\-r\\?/
+
+This should work.  You don't need to escape the dash, and I'm pretty sure 
+you don't need to escape the equal sign; just the questionmark.
+
+Also, you may want to handle this in both uppercase and lowercase, so you 
+could do
+
+    /=\\?koi8-r\\?/i
+
+And you probably don't need the = sign to get reasonably reliable matching.
+
+        Loren
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00071,PHISH_00071,test,phishing_legit,"Re: new article, ""A Romp Through Infinity""","TSa Thomas.Sandlass-at-barco.com |Perl 6| wrote: >  >> As I recall, it can handle the concept of Inf-1 etc. >  > Yes. But the Hyperreals do the same and stay within the realm > of set theory. I'm not sure.  A quick reading indicates that ⋆ℝ contains ""infinitely large""  numbers that maintain the properties of addition, but that is not the same as  ""infinity"". >  >     my @evenodd = 0..Inf:by(2), 1..Inf:by(2); >  > can be indexed as follows >  >     say @evenodd[3]; # 6 >     say @evenodd[Inf+1]; # 3 >     say @evenodd[^3]; # 0 2 4 >     say @evenodd[Inf «+« ^3]; # 1 3 5 >  > Even in the finite case one has to know the index where the transition > from even to odd is made. In the infinite case this point has the nice > name Inf that's all. Good question is if one can expect >  >     say substr('ab' x Inf ~ 'ba' x Inf, Inf-1, Inf+1); >  > to print 'bb' on the rational that the structure is 'ab...abba...ba' That's just not the way ∞ works. I agree that the length of your file comprehension could be some number that is  in ⋆ℝ that is ""infinitely large"" and not in regular ℝ, but it will still be less  than ∞.  In order to have +1 and -1 make sense, it needs to be some specific  ""infinitely large"" integer, not the generic singularity of Inf. In any case, the fact that there are so many different systems is a reason why  you should be free to choose a module and not have it built in.  If you, for  example, C< use Conway::Surreal; >, then it could export new meanings of  infix:<+> between Inf and Num and return a Surreal number. > With the core of the > language mandating the Inf type every programmer must be aware of > potentially infinite loops etc.  The programmer should be aware of how Inf behaves in comparisons and arithmetic.    And the rule is that ∃x: x∈ℝ, ∞+x=∞. --John",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00072,PHISH_00072,test,phishing_legit,Re: [opensuse] Repeating updates,"Carlos E. R. wrote:
+>
+>
+> The Wednesday 2008-03-05 at 20:08 -0500, James Knott wrote:
+>
+> > Today, I've noticed an update that won't.  It's a Gnome update for 
+> CUPS.  I don't even have Gnome installed on this computer, so why am I 
+> getting updates?  When I allow the Updater to install it, it soon says 
+> I have to update it again.  Here's the info about it.
+>
+> It has been reported already, read the list...
+>
+
+I've found installing that patch in Yast Online Update seems to clear 
+the problem.
+
+-- 
+Use OpenOffice.org 
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00076,PHISH_00076,test,phishing_legit,[scoop] Updated Site Files,"Updated files for:
+- US News and World Report
+- ComputerWorld
+- PC Magazine 
+- PC Magazine First Looks
+- Economist
+
+
+      
+__________________________________ 
+Yahoo! Movies - Search movie info and celeb profiles and photos. 
+http://sg.movies.yahoo.com/",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00083,PHISH_00083,test,phishing_legit,New White Paper: Best Practices for Choosing VPN Technology,"Dear SearchNetworking.com member,
+
+Are you struggling to integrate mobile applications with your
+existing IT infrastructure? Security is a key concern that you must
+address prior to integrating mobile devices and applications. This
+white paper details your VPN choices, including comparing and
+contrasting MPLS, IPSec and SSL technology.
+
+Download this white paper now to learn more:
+http://go.techtarget.com/r/3136714/2079970
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ABOUT THIS FEATURED WHITE PAPER SPONSORED BY: AT&T Corp
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Security should be your number one concern when thinking about
+implementing wireless devices and mobile applications with your
+existing network; however, deciding which type of VPN is best for
+your business can be a daunting task. This white paper details the
+various types of VPN technology and provides best practices for
+choosing the one that will best suit for your enterprise.
+
+Click here to download this white paper now:
+http://go.techtarget.com/r/3136715/2079970
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+SEARCHNETWORKING.COM WHITE PAPER LIBRARY
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Browse hundreds of white papers by author, keyword or topics.
+Visit the SearchNetworking.com White Paper Library today: 
+http://go.techtarget.com/r/3136716/2079970
+
+___________________________________________________________________
+ABOUT THIS E-NEWSLETTER
+This e-newsletter is published by SearchNetworking.com, a targeted
+Web site from TechTarget, the most targeted IT media and events
+company.  TechTarget offers magazines, Web sites, e-newsletters,
+Webcasts and conferences for enterprise IT professionals.
+
+Copyright 2008 TechTarget. All rights reserved.
+
+_____________________________________________________________________
+
+To unsubscribe from ""White Paper Alerts"":
+ 
+Go to unsubscribe: http://SearchNetworking.com/u?em",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00086,PHISH_00086,test,phishing_legit,[opensuse] Alt+Shift for switching keyboard layout,"Hello list users:
+
+How could I set my desktop to use Alt+Shift or Ctrl+Shift 
+combination for switching the keyboard layout? I have 
+openSUSE 10.3 with kde 3.5.7 ""release 72.4"". Currently 
+Ctrl+Alt+K does the job but I don't like that I have to press 3 
+buttons.
+
+TIA,
+IG
+
+
+
+________________________________________________________
+Ismerkedsz? Vizsgára készülsz? Mindezt a neten? Ideje innen intézned pénzügyeidet is!
+http://www.klikkbank.hu/lakossagi/termekek/diak_szamlacsomag/index.html
+
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00096,PHISH_00096,test,phishing_legit,"[ie-rant] The Nerd-out continues, now its perso... (sorry)... Vista","They are rolling out Vista in my office next year, the spec for
+laptops is 1.6ghz dual core, 2gb RAM.
+
+I am a heavy MS-Outbreak, Project,  Excel, and IBM/Rational ClearQuest user.
+
+Does the spec sound reasonable for this kind of usage?
+
+I've heard that 4mb RAM is the ""recommended"" spec. Dunno about the processor.
+
+Regards,
+
+Dermott
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00098,PHISH_00098,test,phishing_legit,Re: [perl #47181] Try OO semantics before throwing fatal error,"On Thu, Nov 08, 2007 at 04:01:45AM +0100, A. Pagaltzis wrote:
+> * Gerard Goossen  [2007-11-07 21:15]:
+> > (Strange actually this rigidity, for a language with such a
+> > natural language background, and claiming to be DWIM, I guess
+> > 'I' currently stands for ""somebody more then 10 years ago"")
+> 
+> Perl???s original culture is the sysadmin world. Does it surprise
+> you that stability enjoys ultimate priority among its goals?
+>
+> > not having the courage to say that it might be crazy,
+> > error-prone, etc, but it is the way it currently works and
+> > we're stuck with it.
+> 
+> For my part I did say ???for better or for worse??? regarding
+> autovivification.
+> 
+> Method resolution respecting stubs was a hack put in to deal with
+> AUTOLOAD limitations; the only way to fix the problem it causes
+> is by hacking the hack. As I said, ???now you have two problems.???
+
+And I would like both hacks to be gone :)
+
+> > To make the whole OO-method-resolution a lot more sane,
+> 
+> Method resolution is a red herring. The issue at hand is stubs
+> and forward references, where Perl 5 does not preserve enough
+> information at the time of stub creation/forward ref taking to
+> be later be able to distinguish them.
+> 
+> > I would like to do:
+> > - Skip the 'undef' subs (as already suggested).
+> > - Do not allow forward declarations.
+> 
+> If you remove forward declarations it seems to me there is really
+> no need to even have stubs at all.
+
+I am not sure what exactly you mean with a 'stub'. If you mean 'undef'
+entries in the CODE part of a glob, then not allowing them is also
+a very good option. Technically I think you need some kind of ""null""
+entry, but I think the difference is more in implementation detail then actual 
+difference in behaviour.
+
+> > - Remove AUTOLOAD
+> 
+> How are people supposed to write proxy objects without AUTOLOAD?
+> 
+> If classes were closed by default and Kurila acquires sane
+> reflection facilities I guess you could use reflection to create
+> methods as needed, b",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00099,PHISH_00099,test,phishing_legit,failed lib/Module/Build/t/tilde.t,"# ./perl -v
+ 
+This is perl, v5.10.0 DEVEL32199 built for sun4-solaris-thread-multi-64
+(with 1 registered patch, see perl -V for more detail)
+. ...
+
+# make test
+. ...
+lib/Module/Build/t/tilde......................................#
+Failed test at ../lib/Module/Build/t/tilde.t line 48.
+#          got: '/'
+#     expected: '/export/home/p013176'
+FAILED at test 1
+. ...
+
+This happens in an ""su"" environment where $HOME and ~ are kept
+from the user executing the su command.
+
+# id -a
+uid=0(root) gid=1(other) groups=1243(misuser)
+# echo $HOME
+/export/home/p013176
+# echo ~
+/export/home/p013176
+
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00109,PHISH_00109,test,phishing_legit,Re: perl5.005_05-MAINT20070902,"Hi Leon,
+
+thanks for your effort!
+
+To compile on recent Gentoo systems, ext/IPC/SysV/SysV.xs needs
+some tweakage. In blead, this was fixed by change #31702. However,
+this doesn't work for 5.005, as HAS_GETPAGESIZE and HAS_SYSCONF
+are not determined by Configure.
+
+I'm pretty confident that the  include isn't needed
+on Linux. I've been testing this with a vanilla RedHat installs
+back to RH 5.2 (Linux 2.0.36 #1 Tue Oct 13 22:17:11 EDT 1998),
+and they work fine without the header. But there may be be some
+platform dependency, so I think a safe approach would be to
+remove the include for x86-Linux only. Here's a patch:
+
+
+--- perl5.005_05-MAINT20070902/ext/IPC/SysV/SysV.xs     2007-05-31 16:59:31000000000 +0200
++++ perl5.005_05-MAINT20070902-mhx/ext/IPC/SysV/SysV.xs 2007-10-03 14:57:38000000000 +0200
+@@ -3,7 +3,7 @@
+ #include ""XSUB.h""
+ 
+ #include 
+-#ifdef __linux__
++#if defined(__linux__) && !defined(__i386__)
+ #   include 
+ #endif
+ #if defined(HAS_MSG) || defined(HAS_SEM) || defined(HAS_SHM)
+
+
+With this, all tests pass on all my Linux systems.
+
+Marcus
+
+
+On 2007-10-02, at 14:07:36 +0100, Leon Brocard wrote:
+
+> Hi there porters,
+> 
+> Perl 5.005 is a great version of Perl and still used by many people.
+> There have been a few distribution updates and tool changes which mean
+> that it no longer compiles cleanly everywhere, so I believe it's time
+> for a second maintenance release of perl5.005, which will lead to
+> perl5.005_05.
+> 
+> Please compile and make test this snapshot on as many platforms as possible:
+> 
+>   http://perl5005.googlecode.com/files/perl5.005_05-MAINT20070902.tar.gz
+> 
+> This is a release candidate. I'm not interested in fixing warnings.
+> 
+> I'm hosting it over at Google Code, but will push things back to
+> Perforce when it is done:
+> 
+>  http://code.google.com/p/perl5005/
+> 
+> Changes from perl5.005_05-MAINT20070701:
+> 
+> ____________________________________________________________________________
+> [      ] By: acme                                  on 2",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00110,PHISH_00110,test,phishing_legit,Re: perldoc using fancy quotes,"On 19 Nov 2007 22:07:23 +0100, Slaven Rezic  wrote:
+> May I ask the question if perldoc should still use nroff as the
+> default translator or if we should switch to just pod2text (the same
+> as perldoc -t does it already)? Sure, the pod2text output is not as
+> nice as the pod2man output (no bold text, no underline, no
+> hyphenation), but one is not dependent on the nroff oddities and the
+> nearly complete lack of Unicode support (other than latin1).
+
+Having been annoyed by nroff too in the past, I would think that's a
+good evolution for perldoc.
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00114,PHISH_00114,test,phishing_legit,ScienceNOW Daily Email Alert,"
+
+
+ScienceNOW Week in Review
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+>All Free Articles |
+>Top 10 Last Month |
+>ScienceShots |
+>Daily News Archive |
+
+>About ScienceNOW
+
+
+
+
+
+
+
+
+
+
+All these ScienceNOW stories, and more, are available at:
+www.sciencenow.org
+
+Thursday, 6 March 2008
+
+Mathematicians Debate the Hole TruthWho was the first to improve on a widely used classic formula?
+
+http://sciencenow.sciencemag.org/cgi/content/full/2008/306/1?etoc
+
+
+Seeing Forest Biodiversity for the TreesUnprecedented 20-year study is mixed verdict for impact of climate change on tropics
+
+http://sciencenow.sciencemag.org/cgi/content/full/2008/306/2?etoc
+
+
+The Great Flooding From Beneath the SeaPlate tectonics drove the ocean's surge onto land 80 million years ago, a new study suggests
+
+http://sciencenow.sciencemag.org/cgi/content/full/2008/306/3?etoc
+
+
+
+
+Unsubscribe or edit your subscriptions for this service at:
+http://www.sciencemag.org/cgi/alerts/main
+
+Written requests to unsubscribe may be sent to:
+Customer Service, 1454 Page Mill Road, Palo Alto, CA 94304, U.S.A.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Magazine  |  News  |  Signaling |  Careers  |  Multimedia  |  Collections  |  Help  |  Site Map | RSS
+Subscribe  |  Feedback  |  Privacy / Legal  |  About Us  | Advertise With Us  |  Contact Us
+
+© 2006 American Association for the Advancement of Science. All Rights Reserved.AAAS is a partner of HINARI, AGORA, PatientInform, CrossRef, and COUNTER.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00115,PHISH_00115,test,phishing_legit,"Podshow Music Spotlight - Del, Black Crowes and More","Spotlight - Del, Black Crowes and More
+Content-type: text/html
+
+
+
+
+
+PMN News
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Featured Artists
+
+
+
+
+
+
+
+Del The Funky Homosapien
+Del and his crew, the Hieroglyphics came out as a markedly non-gansta response to a burgeoning West Coast scene. After being put on at the tender age of 17 by his cousin Ice Cube, Del released two records on Elektra, I Wish My Brother George Was Here (1991) and No Need For Alarm (1993). Check out his new single, Bubblepop on the Podsafe Music Network. 
+ 
+
+
+
+
+
+
+
+Every Avenue
+As this band grows in popularity, their entusiastic view of life spreads to fans like a plague. The charismatic, driven 20 somethings of pop-infused rock and Every Avenue are not like every other band hitting the music scene right now. Recommended if you like Plain White T's, Jimmy Eat World and Sugarcult.
+
+
+  -
+
+
+
+
+
+Featured Label
+
+
+
+
+
+
+Fearless Records
+Warner Bros./East West subsidiary Fearless Records is one of the most well known and most loved independent labels, with bands such as  The Morning Light, Mayday Parade, Plain White T's, Alesana, Portugal The Man and more,  on the PMN. You can catch most of their roster this summer on the Warped Tour. 
+ 
+
+
+
+
+
+
+
+
+New on the PMN 
+
+
+
+
+
+
+
+Cassettes Won't Listen
+Cassettes Won't Listen is the brainchild of New York-based,multi-instrumentalist and producer Jason Drake and is the latest in a heap of musical monikers he has realized over the years.After receiving much praise online for his past EP’s, remixing songs for notable hip hop and indie rock acts, and lending his own song ‘Paper Float’ for remixing by some of today’s hottest producers, Cassettes Won’t Listen’s Jason Drake is now sharing his solo electronic rock effort with the world in its entirety.
+
+
+
+
+
+
+
+
+Warbringer
+In an era when vintage metal t-shirts are in vogue and bands worshiping at the altar of every crossover band that released a demo or EP in the ’80s are crawling out of the woodwork, LA thrashers WARBRINGER are cauterizing the competition wi",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00127,PHISH_00127,test,phishing_legit,RE: Smoke [5.8.8] 32289 FAIL(M) MSWin32 WinXP/.Net SP2 (x86/2 cpu),"Nicholas Clark wrote:
+> On Tue, Nov 13, 2007 at 08:58:36AM -0000, Steve Hay wrote:
+> 
+>> None of them! It's not actually a compiler error, which is probably
+>> why Test-Smoke didn't pick it up: 
+>> 
+>> Running Makefile.PL in Thread
+>> [...]
+>> Error: 'Thread' not in typemap in Thread.xs, line 368
+>> Error: 'Thread' not in typemap in Thread.xs, line 418
+>> Error: 'Thread' not in typemap in Thread.xs, line 447
+>> Error: 'Thread' not in typemap in Thread.xs, line 448
+>> Error: 'Thread' not in typemap in Thread.xs, line 454
+>> Error: 'Thread' not in typemap in Thread.xs, line 462
+>> Error: 'Thread' not in typemap in Thread.xs, line 486
+> 
+
+I recall now that I saw this before in bleadperl:
+
+http://www.xray.mpe.mpg.de/mailing-lists/perl5-porters/2007-04/msg01091.
+html
+
+Which was resolved here:
+
+http://www.xray.mpe.mpg.de/mailing-lists/perl5-porters/2007-04/msg01108.
+html
+http://www.xray.mpe.mpg.de/mailing-lists/perl5-porters/2007-05/msg00051.
+html
+
+So having applied 31078/31088 in 32288 it looks like we need 31114 as
+well (if that's appropriate for maint... [I'm losing the plot a bit
+here]). I don't know if that'll fix your build problems, though?
+
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00128,PHISH_00128,test,phishing_legit,CPANPLUS test failures on Windows (bleadperl@32204),"It is not quite clear to me if the CPANPLUS test failures are expected
+as this is still work-in-progress, or if this should be stable everywhere
+except on VMS.
+
+I get the following errors when doing a ""standard"" build of bleadperl on
+Windows using VC6 (just running `nmake` in the win32/ subdirectory):
+
+Failed Test                               Stat Wstat Total Fail  List of Failed
+-------------------------------------------------------------------------------
+/lib/CPANPLUS/t/00_CPANPLUS-Internals-U    1   256    40    1  6
+/lib/CPANPLUS/t/03_CPANPLUS-Internals-S  255 65280     8    7  2-8
+/lib/CPANPLUS/t/04_CPANPLUS-Module.t     255 65280     4    4  1-4
+/lib/CPANPLUS/t/05_CPANPLUS-Internals-F    6  1536    18    6  2 6-7 9-10 12
+/lib/CPANPLUS/t/07_CPANPLUS-Internals-E  255 65280     1    1  1
+/lib/CPANPLUS/t/08_CPANPLUS-Backend.t    255 65280     7    4  2-4 6
+/lib/CPANPLUS/t/09_CPANPLUS-Internals-S  255 65280    ??   ??  ??
+/lib/CPANPLUS/t/15_CPANPLUS-Shell.t       14  3584    92   14  37-38 40-41 44
+                                                                 47 50 53 74 77
+                                                                 79-80 91-92
+/lib/CPANPLUS/t/19_CPANPLUS-Dist.t       255 65280     6    5  2-6
+/lib/CPANPLUS/t/20_CPANPLUS-Dist-MM.t    255 65280     1    1  1
+/lib/CPANPLUS/t/21_CPANPLUS-Dist-No-Bui  255 65280     2    1  1
+/lib/CPANPLUS/t/30_CPANPLUS-Internals-S  255 65280    25    3  18 24-25
+/lib/CPANPLUS/t/40_CPANPLUS-Internals-R  255 65280    10    1  10
+ (1 subtest UNEXPECTEDLY SUCCEEDED), 55 tests and 982 subtests skipped.
+Failed 13/1467 test scripts. 48/185272 subtests failed.
+Files=1467, Tests=185272, 1989 wallclock secs ( 0.00 cusr +  0.00 csys =  0.00 CPU)
+Failed 13/1467 test programs. 48/185272 subtests failed.
+
+Let me know if I should send more details.
+
+Cheers,
+-Jan
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00132,PHISH_00132,test,phishing_legit,"[UAI] CFP: CICLing-2006 -- Computational Linguistics, Springer LNCS, February, Mexico -- one week reminder","                CICLing-2006
+
+        7th International Conference
+        on Intelligent Text Processing
+        and Computational Linguistics
+
+        February 19-25, 2006
+        Mexico City, Mexico
+
+        Endorsed by the ACL
+
+        www.CICLing.org/2006
+
+PUBLICATION: 
+        LNCS: Springer Lecture Notes in Computer Science.
+
+SUBMISSION DEADLINE: 
+        Abstract:  October 17, late submissions can be considered;
+        Main text: October 24, 2005 (for registered abstracts).
+
+MODALITIES:
+        Full paper: 12 pages, short paper: 4 pages.
+
+KEYNOTE SPEAKERS:
+        Nancy Ide, Rada Mihalcea,
+        2 more to be announced, see website.
+
+EXCURSIONS:
+        Ancient pyramids, Monarch butterflies,
+        great cave and colonial city, and more.
+        All tentative. See photos on www.CICLing.org.
+
+AWARDS:
+        Best paper, best presentation, best poster, best demo.
+
++-------------------------------------------------------
+| Topics
++-------------------------------------------------------
+
+     Computational linguistics research:
+
+        Comp. Linguistics theories and formalisms,
+        Knowledge representation,
+        Comp. morphology, syntax, semantics,
+        Discourse models,
+        Machine translation, text generation,
+        Statistical methods, corpus linguistics,
+        Lexical resources;
+
+     Intelligent text processing and applications:
+
+        Information retrieval, question answering,
+        Information extraction, Text mining,
+        Document categorization and clustering,
+        Automatic summarization,
+        Natural language interfaces,
+        Spell-checking;
+
+     and all related topics.
+
++-------------------------------------------------------
+| Schedule (tentative)
++-------------------------------------------------------
+
+        Sunday, Wednesday, Saturday: full-day excursions;
+        Monday, Tuesday, Thursday, Friday: talks;
+        Monday: Welcome party & poster session. See website.
+
+========================================",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00133,PHISH_00133,test,phishing_legit,Re: Rule for Russian character sets,"KB> If you want to trigger on Russian only, list all but ru.
+What if to catch Ms. Ba'loney  Margar'ine, airport security had to keep a
+current list of all the other people in the world. So this is the
+wrong approach, as we've been thru before. OK, bye.
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00143,PHISH_00143,test,phishing_legit,"[opensuse] NFS, openSUSE 10.0 and 10.3","Hello
+
+I have encountered an unexpected problem with the nfs client on openSUSE
+10.3. Even as root, I cannot mount an NFS share from a 10.0 system on a
+10.3 client. I have searched the archives and do not see this problem. I
+have seen reports of mounts not happening at boot or of non-root users
+not being able to mount things. This is not what I am experiencing.
+
+I can mount between two 10.3 systems. Or between two 10.0 systems. And,
+10.0 can mount from a 10.3 system. Only mounting on a 10.3 client system
+from a 10.0 server fails.
+
+I have the things exported on the 10.0 server as:
+
+	/home   *(rw,no_root_squash,sync)
+
+On the 10.0 server, I see this in /var/log/messages:
+
+	rpc.mountd: authenticated mount request from vmic1.pacific:761
+for /home (/home)
+
+No complaints. However, on the 10.3 client, I get:
+
+	# mount -t nfs 10.1.6.131:/home /tmp/qqq
+
+	mount: 10.1.6.131:/home failed, reason given by server: Permission
+denied
+
+This happens for all 10.3 systems I have. So if I am doing something
+wrong, I am at least consistent.
+
+Anyone else have this problem? Any pointer as to how I can get more
+information about the problem? The server does not say more.
+
+-- 
+Roger Oberholtzer
+
+OPQ Systems / Ramböll RST
+
+Ramböll Sverige AB
+Kapellgränd 7
+P.O. Box 4205
+SE-102 65 Stockholm, Sweden
+
+Office: Int +46 8-615 60 20
+Mobile: Int +46 70-815 1696
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00150,PHISH_00150,test,phishing_legit,Service alert: spamassassin.zones.apache.org/BBMASS is OK,"*** ASF Nagios ***
+
+Notification Type: RECOVERY
+Host: spamassassin.zones.apache.org
+Address: 140.211.11.80
+Service: BBMASS
+State: OK
+Info: $
+
+Date/Time: Fri Feb 22 00:23:56 GMT 2008
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00163,PHISH_00163,test,phishing_legit,Re: [Py2exe-users] unknown url type: 'c',"Hi all,
+Yet another update:
+
+On Sat, Mar 22, 2008 at 12:26 PM, Tim Stoop  wrote:
+
+> I'm going to see if I can find the part of minixsv that references that
+> file and maybe think of a fix or a hack. Probably adding ""file://"" in the
+> beginning could help, but I'm not sure.
+>
+
+No, that didn't work. The only thing I could think of was editing
+urllib.pyand changing the splittype methode. As follows:
+
+_typeprog = None
+def splittype(url):
+    """"""splittype('type:opaquestring') --> 'type', 'opaquestring'.""""""
+    global _typeprog
+    if _typeprog is None:
+        import re
+        _typeprog = re.compile('^([^/:]+):')
+
+    match = _typeprog.match(url)
+    if match:
+        scheme = match.group(1)
+        if scheme.lower() == ""c"":
+            return None, url
+        print ""urllib debug: ""+url
+        return scheme.lower(), url[len(scheme) + 1:]
+    return None, url
+
+This seems to work without adding too much strange behaviour.
+
+Now to fix minixsv so it won't search for it's xsd files in the
+library.zip:S I tried copying the files there, but I'm guessing that
+Python can only
+find the files if they're python code or something. Again, any tips...?
+
+-- 
+Gegroet,
+Tim
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00164,PHISH_00164,test,phishing_legit,Re: [opensuse] Unstable system - who is the culprit?,"On Thursday 14 February 2008 15:54, Per Jessen wrote:
+
+>
+> OK, yesterday morning I moved the box outside, hooked it up with
+> network and power.  Outdoor temperature was -1C .
+>
+> Temperature rose to about 6 in the afternoon, but the machine
+> actually ran pretty stable throughout the day.  I had one lockup
+> which needed a hard reset, but I haven't been able to reproduce that.
+>
+> Whilst running 4 x mprime, the temperatures as seen by sensors
+> stabilised at this:
+>
+> work        System      CPU    temp3    Outdoor
+> 4 mprime        39       51       81          5
+> 4 mprime        35       50       80          6
+>
+> So it's all about cooling.  The interesting thing is - the machine
+> uses the AMD supplied CPU heatsink and fan.  It's got additional fans
+> and heatsinks to improve the air/heat flow.  How do I improve on the
+> cooling without looking at water-cooling and such?
+
+The first thing I always do is get rid of the AMD supplied fans. I've 
+used Thermaltake type heatsinks and fans. I know that Coolermaster and 
+Thermaltake make pretty good equipment for CPU cooling. 
+
+How big is your case? Midtower, full tower? 
+
+> Well - the system remains unstable and automatically reboots after a
+> while, maybe 10-15mins, of running 4 x mprime.  I've already got an
+> RMA# so I think this board is going back after all.
+
+Could be the problem. 
+
+Mike
+-- 
+Powered by SuSE 10.0 Kernel 2.6.13 X86_64 KDE 3.4 Kmail 1.8
+  4:13pm  up 182 days 20:46,  5 users,  load average: 2.42, 2.26, 2.20
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00170,PHISH_00170,test,phishing_legit,Re: Great Slide show program.,"
+
+
+
+
+
+Ziga, 
+
+Right now you can see the thumbnail images when each slide changes. I
+want a black background all the time and no images behind the slides.
+Is there a way to make the slide show come up on another page with
+nothing in the background? 
+
+Thank you. Tony
+
+Ziga Mahkovec wrote:
+
+On Thu, 2007-01-18 at 09:09 -0800, Tony wrote:
+  
+
+I love your slide show program!!
+    
+
+
+Thanks Tony,
+
+  
+
+How do you make it so when you move from slide to slide you don't see 
+the background?
+    
+
+
+If I understand correctly, you want to make the photos' backgrounds
+transparent?  This can be achieved using the following JavaScript code:
+
+  var viewer = new PhotoViewer();
+  viewer.setBackgroundColor(""transparent"");
+  ...
+  viewer.add(""photo1.jpg"");
+  ...
+
+
+Hope this helps,
+  
+
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00182,PHISH_00182,test,phishing_legit,Re: perl5.005_05-MAINT20070902,"Hello.
+
+2007/10/2, Leon Brocard :
+> Hi there porters,
+>
+> Perl 5.005 is a great version of Perl and still used by many people.
+> There have been a few distribution updates and tool changes which mean
+> that it no longer compiles cleanly everywhere, so I believe it's time
+> for a second maintenance release of perl5.005, which will lead to
+> perl5.005_05.
+
+On Redhat 9 I had problems with following modules:
+
+fail:
+Data::Dumper
+Storable
+Time::HiRes
+File::Temp (depends on Carp::Heavy, which is core only)
+YAML
+YAML::Syck
+Test::NoWarnings
+
+use 5.6:
+Digest::MD5
+MIME::Base64
+HTML::Parser
+
+Too many modules depend at least on one of them. As the only purpose
+of new perl 5.005 is testing (anyone who is really using it already
+got it installed), it is hard to do it.
+
+-- 
+Alexandr Ciornii, http://chorny.net
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00186,PHISH_00186,test,phishing_legit,Re: [ie-rant] Irish Hostage Rescued in Ghana,"
+Rara Avis writes:
+> http://www.independent.ie/national-news/dramatic-rescue-for-hostage-in-internet-cash-con-1209127.html
+
+from Ennis, Eircom's ""Information Age Town"".  they'd obviously
+forgotten to ""inform"" him about the 419 scam...
+
+--j.
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00193,PHISH_00193,test,phishing_legit,[ydn-delicious] Thresholds for Throttling/Banning (503) from API," From reading del.icio.us/help/api, I understand that I should not  
+send queries more often than once per second, and that posts/all  
+should be used ""sparingly""; I believe I was told that repeating posts/ 
+all after less than 60 seconds would result in banning of my IP address.
+
+So, I have my app designed to use a local cache and obey these  
+requirements.  However, I find that my IP address can still be  
+apparently ""banned"" (any API query from any app will get a 503 for two  
+hours or so) after more than 100 queries.  For example, after my  
+signature I've pasted in a log of 22 posts/delete queries followed by  
+88 posts/add queries.  As you can see from the timestamps, the deletes  
+were 1-2 seconds apart and the adds were 1-3 seconds apart, usually  
+2.  Not shown in the log is the fact that, several times during this  
+sequence, queries hit my 20-second timeout and had to be re-sent.  But  
+after 100 queries, I was banned for over 2 hours.  I then restarted  
+the process, and it proceeded the same way (a few 20-second timeouts),  
+but I was again banned, this time after 138 queries.
+
+Probably with thanks to Earthlink's dynamic IP addresses, I was able  
+to get back in business by resetting my DSL modem.  Whoops!  Just got  
+banned again, this time after 203 queries.
+
+So I thought I'd write and ask if anyone knows:  Besides the two rules  
+I mentioned above, are there other rules on del.icio.us server usage  
+that I can simply design in, without doing all these experiments?  And  
+are those timeouts happening by design?
+
+Thanks,
+
+Jerry Krinock
+
+0 09:45:17.827 deleting Digital Signal Processing
+1 09:45:18.827 deleting Forte Design Systems
+2 09:45:19.827 deleting Free Speech TV (FSTV)
+3 09:45:20.827 deleting Green Mountain Energy
+4 09:45:21.827 deleting Humane Society of Santa Clara Valley
+5 09:45:22.827 deleting Infineon (formerly Siemens) AG
+6 09:45:23.827 deleting Infineon (formerly Siemens) AG
+7 09:45:25.827 deleting KOA Speer
+8 09:45:26.827 deleting Light &",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00195,PHISH_00195,test,phishing_legit,"[UAI] CfP Canadian Conference for Artificial Intelligence, AI 2008","21st CANADIAN AI --- AI for the 21st Century
+
+http://cs.uwindsor.ca/AI08
+
+FIRST CALL FOR PAPERS
+
+AI'08, the twenty-first Canadian Conference on Artificial  
+Intelligence, invites papers that present original work in all areas  
+of Artificial Intelligence. In particular, papers that successfully  
+apply historical AI techniques to modern problem domains and recent  
+techniques to historical problem settings are encouraged. Topics  
+include, but are not limited to
+
+
+Agent Systems
+AI applications
+Knowledge Representation
+Constraint Satisfaction
+Automated Reasoning
+Information Processing
+Case-based reasoning
+User Modeling
+Uncertainty
+Natural Language Processing
+Web Applications
+Data Mining
+Bioinformatics
+Games
+Neural Nets
+Smart Graphics
+E-Commerce
+Search
+Planning
+
+
+
+Papers will be reviewed by the Program Committee members and judged  
+according to their originality, technical merit and clarity of  
+presentation. Accepted papers are allocated a maximum of 12 pages in  
+the proceedings. The conference proceedings will be published as  
+Lecture Notes in Artificial Intelligence by Springer and have to be  
+formatted accordingly. Papers can only be included in the proceedings  
+upon registration of at least one author. Papers submitted to AI'2008  
+must not have been accepted for publication elsewhere or be under  
+review for another conference. Best paper and best student paper  
+awards will be presented.
+
+
+
+Full paper submission due January 15th, 2008
+Notification of acceptance February 26th, 2008
+Final paper due	March 15th, 2008
+
+
+
+AI-08 is collocated with three cognate conferences, Graphics  
+Interface, Computer & Robotic Vision, and Intelligent Systems, see  
+http://www.aigicrvis.ca/home/index.html.
+
+General Chair: Howard Hamilton,  Regina University
+Program Chair: Sabine Bergler, Concordia University
+Graduate Symposium: Scott Buffett, NRC
+Local arrangement Chairs: Ziad Kobti, Dan Wu,  University of Windsor
+
+
+Please mark these dates in your calendar, we hope to receive ",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00198,PHISH_00198,test,phishing_legit,[SM-DEVEL] SubFolders untranslated,"Hi Everybody,
+my squirrelmail version is  squirrelmail-1.4.13  i can't translate the
+INBOX.Sent, INBOX.Drafts and INBOX.Trash  found the left frame of the main
+window.  everything is translated except those words and they are not
+included in the squirrelmail.pot also. i have tried to include in my
+translation strings still the result is the same. please please help me.
+
+Thanks in advance,
+
+Helen
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00200,PHISH_00200,test,phishing_legit,Re: [ie-rant] celebrities go wild on RTE,"Well Katy French was the 'model' (term used very loosely) who got in a public bust up with her bf after doing a lingerie shoot in his restaurant.
+
+Mickey Jo Harte was in the Eurovision is another one.
+
+I don't care if this is for charity, they are still cunts
+
+francois  wrote:                               What the fcuk is this drivel, who are these people? I thought the
+ celebrity farm thingy a couple of years back was bad but this is truly
+ appaling. 
+ Besides a drug test cheat and a local yokel politico in a cap, who are
+ these fine specimens of irish z-listers?
+ http://www.rte.ie/tv/celebritiesgowild/celebrities.html
+ 
+ 
+     
+                               
+
+
+        ""I always feel like a poofter when I order a latte, the name is so gay that even if it was made with testosterone and came with a free vagina to fuck voucher, it would still be gay.""
+
+
+
+
+
+ __________________________________________________
+Do You Yahoo!?
+Tired of spam?  Yahoo! Mail has the best spam protection around 
+http://mail.yahoo.com ",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00201,PHISH_00201,test,phishing_legit,svn commit: r584289 - /spamassassin/branches/bug-5293-pluginized-bayes/lib/Mail/SpamAssassin/Plugin/Bayes.pm,"Author: jm
+Date: Fri Oct 12 15:03:18 2007
+New Revision: 584289
+
+URL: http://svn.apache.org/viewvc?rev=584289&view=rev
+Log:
+fix mass-check die
+
+Modified:
+    spamassassin/branches/bug-5293-pluginized-bayes/lib/Mail/SpamAssassin/Plugin/Bayes.pm
+
+Modified: spamassassin/branches/bug-5293-pluginized-bayes/lib/Mail/SpamAssassin/Plugin/Bayes.pm
+URL: http://svn.apache.org/viewvc/spamassassin/branches/bug-5293-pluginized-bayes/lib/Mail/SpamAssassin/Plugin/Bayes.pm?rev=584289&r1=584288&r2=584289&view=diff
+==============================================================================
+--- spamassassin/branches/bug-5293-pluginized-bayes/lib/Mail/SpamAssassin/Plugin/Bayes.pm (original)
++++ spamassassin/branches/bug-5293-pluginized-bayes/lib/Mail/SpamAssassin/Plugin/Bayes.pm Fri Oct 12 15:03:18 2007
+@@ -241,7 +241,9 @@
+ 
+ sub finish {
+   my $self = shift;
+-  $self->{store}->untie_db();
++  if ($self->{store}) {
++    $self->{store}->untie_db();
++  }
+   %{$self} = ();
+ }
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00209,PHISH_00209,test,phishing_legit,Re: force postfix to look at hosts file first,"Victor Duchovni schrieb:
+
+> By default Postfix explicitly uses
+> DNS, as explained in a previous response. The ""solution"" for sites with an
+> nsswitch that does ""files, dns"" and want Postfix to do the same is to use:
+> 
+>     smtp_host_lookup = native
+
+The hidden question, though, is whether there is anything wrong with the
+docs. From 2.5.0, postconf(5):
+
+disable_dns_lookups (default: no)
+       Disable DNS lookups in the Postfix SMTP and LMTP clients. When
+       disabled,  hosts  are  looked up with the getaddrinfo() system
+       library routine which normally also looks in /etc/hosts.
+
+       DNS lookups are enabled by default.
+
+smtp_host_lookup (default: dns)
+       What mechanisms when the Postfix SMTP client uses to look up a
+       host’s IP address.  This parameter is ignored when DNS lookups
+       are disabled.
+       [...]
+
+Apart from the fact that the english syntax in the description of
+smtp_host_lookup has been slightly garbled since at least 2.1.3, what is
+the proper interpretation of these two along each other?
+
+-martin
+
+
+-- 
+Martin Schmitt - Schmitt Systemberatung - http://www.scsy.de
+DE 35415 Pohlheim, Gießener Str. 18
+DE 65307 Bad Schwalbach, Am Bräunchesberg 9
+Linux/UNIX - Internet - E-Mail Infrastructure - Antispam/Antivirus
+- ""What goes up, must come down. Ask any system administrator."" -
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00214,PHISH_00214,test,phishing_legit,Re: Please help with rule,"
+
+--On Saturday, February 23, 2008 23:08 -0500 Dave Koontz  
+wrote:
+
+> I am still getting some Storm Worm messages that are not being caught,
+> even with Sane Security / ClamAV.  I thought I'd write a rule to score
+> any URL that has a dot exe, scr or pif extension.  However, my rule is
+> not working.  Can someone help advise what is wrong?  I want it to pickup
+> any http or https with those extensions.
+>
+>
+> body     Dangerous_URL        /http{1,200}\\.(?:exe|scr|pif)/i
+
+
+  uri      Dangerous_URL        /http.{1,200}\\.(?:exe|scr|pif)/i
+
+I think 'body' excludes html code.  You could use 'rawbody' but normally
+one uses 'uri' to get links.
+
+More importantly you need the dot before the {1,200} -- your original
+matches 1 too 200 'p' characters.  Loren Wilton suggested leaving out
+the 'http.{1,200}'.
+
+Note, this would match things like www.scratchy.tld unless you narrow
+it further.  Mimedefang is very good at matching bad file extensions,
+if you feel like adding that to your system.
+
+
+Joseph Brennan
+Columbia University Information Technology
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00215,PHISH_00215,test,phishing_legit,Direct message from SpamExperts via web,"zz Processor load (AVG5>10) m_d-hosting_mxy: OFF
+9.85
+
+SpamExperts / spamexperts
+
+--
+follow me at http://twitter.com/spamexperts
+reply on the web at http://twitter.com/direct_messages/create/spamexperts
+send me a direct message from your phone or IM: D SPAMEXPERTS your message here.
+turn off these email notifications at: http://twitter.com/account/notifications
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00220,PHISH_00220,test,phishing_legit,[UAI] Call for Papers IDA 2007,"
+                       Announcing
+                        IDA 2007
+  The 7th International Symposium on Intelligent Data Analysis
+
+                   Ljubljana, Slovenia
+                   September 6-8, 2007
+
+                 http://www.ida2007.org
+
+IDA-2007 will take place in Ljubljana, Slovenia, September 6-8, 2007, 
+under the auspices of the IDA council. The conference is organized by
+researchers and professors from the Universities of Ljubljana and
+Konstanz (Germany). It will consist of a stimulating program of
+invited talks by leading international experts in intelligent data
+analysis, contributed papers, poster sessions, and an exciting social
+program.
+
+Our aim for IDA-2007 is to bring together a wide variety of
+researchers - academic, industrial, and otherwise who are concerned
+with extracting knowledge from data, including researchers from
+statistics, machine learning, neural networks, computer science,
+pattern recognition, database management, and other areas. The
+strategies adopted by people working in these areas are often
+different, and a synergy results if this is recognised. IDA-2007 is
+intended to stimulate interaction between these different areas, so
+that more powerful techniques and tools emerge for extracting
+knowledge from data and a better understanding is developed for the
+process of intelligent data analysis.
+During the IDA-2007 conference we plan for an interesting agenda of
+social events that include several tutorial tracks, open panel
+discussions, and keynote talks.
+
+
+Important Dates:
+----------------
+April  6, 2007 Deadline for submitting papers
+May   18, 2007 Notification of acceptance
+June  15, 2007 Deadline for submission of final papers
+Sept 6-8, 2007: IDA 2007
+
+
+Conference Venue:
+-----------------
+Ljubljana, the capital town of Slovenia, will be hosting IDA 2007 at
+the University of Ljubljana. Ljubljana maintains the friendliness of a
+small town and also has the flair and characteristics of a
+metropolis. The busy city centre is the ",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00227,PHISH_00227,test,phishing_legit,41 new messages in 20 topics - abridged," 
+news.admin.net-abuse.email
+http://groups.google.com/group/news.admin.net-abuse.email?hl=en
+
+Today's most active topics:
+
+* What happened at Verizon? - 10 new
+  http://groups.google.com/group/news.admin.net-abuse.email/t/e6f01a8833e1b5df?hl=en
+* newish pharma - 5 new
+  http://groups.google.com/group/news.admin.net-abuse.email/t/c397513e0e9b67e0?hl=en
+* MEDIA: All hail Europe, the new ""king of spam"" - 4 new
+  http://groups.google.com/group/news.admin.net-abuse.email/t/72b4b038efbe1dc7?hl=en
+* How are messages that I didn't post being posted as if from me? - 3 new
+  http://groups.google.com/group/news.admin.net-abuse.email/t/9fd75f84a5887c96?hl=en
+* �������������������������� - 2 new
+  http://groups.google.com/group/news.admin.net-abuse.email/t/44fbb0dc9e97ed3d?hl=en
+
+
+
+
+Active Topics
+-------------
+
+2008-02-08: US 38.0%, AS33314 (US) 7.0%, 204.13.64.0/21 (US:AS33314) 4.0% - 1 
+new
+---
+It is another *presentation format* with added per country and ASN summaries 
+of data published at [link] * ASN info: asn.routeviews.org [link] * Country 
+info: zz.countries.nerd.dk [link] Top 200 targets of spamcop.net spam reports -
+ Fri, Feb 8 2008 12:48 am 
+1 message, 1 author
+http://groups.google.com/group/news.admin.net-abuse.email/t/750bc27eb9a2f0d2?hl=en
+
+
+What happened at Verizon? - 10 new
+----------------------------------
+...Point taken. I asked a question, and your answer is no. Fair enough. ..
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00229,PHISH_00229,test,phishing_legit,Re: [Buildbot-devel] continuous integration comparison needs update for	buildbot,"Christian Unger wrote:
+> http://damagecontrol.codehaus.org/Continuous+Integration+Server+Feature+Matrix
+
+Thanks, I've been missing it from there for a long time.
+
+---
+John Bäckstrand
+
+
+
+This SF.net email is sponsored by: Splunk Inc.
+Still grepping through log files to find problems?  Stop.
+Now Search log events and configuration files using AJAX and a browser.
+Download your FREE copy of Splunk now >> http://get.splunk.com/
+
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00236,PHISH_00236,test,phishing_legit,Reduce the spam score,"What is short of putting the sender email to white list to reduce the
+score of this email. It is a valid email. Here is the report
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00243,PHISH_00243,test,phishing_legit,"Re: [perl #46557] perl ""system"" command / trouble with path env variable","Zefram schreef:
+
+> say ""$HOME"" instead of ""~"", because any shell will
+> expand ""$HOME"" anywhere in a word:
+
+On Windows you could use ""%HOMEDRIVE%%HOMEPATH%"" 
+(can have embedded spaces). There is also USERPROFILE.
+
+C:\\>perl -wle ""print qq{\\""$ENV{HOMEDRIVE}$ENV{HOMEPATH}\\""}""
+""C:\\Documents and Settings\\druid""
+
+-- 
+Affijn, Ruud
+
+""Gewoon is een tijger.""
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00254,PHISH_00254,test,phishing_legit,Re: [ILUG] localhost.localdomain considered harmful,"On Tue, 2007-10-09 at 15:40 +0100, Timothy Murphy wrote:
+> On Tue 09 Oct 2007, Brendan Minish wrote:
+
+> >
+> > Sometime shortly after that expect IPv4 addresses to get very hard to
+> > get and ISP's will start Natting customers for IPv4 access
+> 
+> I'm OK, Jack.
+> Let the Chinese eat ipv6 ...
+
+Actually much of the far east is a lot further along than us with IPv6
+deployment. I can watch Chinese TV streamed in IPv6 ;-) 
+
+> > XP fully supports IPv6
+> 
+> XP might support it, but does Sir Anthony?
+
+Thieving Tony no longer has much to do with the incumbent, it's now the
+plaything of a bunch of Aussie bankers.
+
+Eircom's Core network is already using IPv6 and they are IPv6 peering at
+the inex, it's not that big a deal when the time comes to push it out
+further. I expect that as the ATM bits get removed IPv6 capable kit will
+replace it 
+
+We hope to be deploying IPv6 to the customers within the next 12
+months   
+
+
+> > IPv6 solves lots of problems for end users too, lots of things that
+> > don't work very well though NAT will work better. Each user will get
+> > a /48 from their ISP which is enough public address space for almost any
+> > conceivable end use.
+> 
+> Which ISPs give out ipv6 domains like this?
+
+here is a list, it may not be very up to date ?
+http://www.sixxs.net/faq/connectivity/?faq=native
+
+ /48 is the ripe recommended end user allocation, this is 65536 subnets,
+should be enough for most folk but they would like to hear from you if
+you think you need more space than that as an end user ;-) 
+
+> > IPv6 auto-configures a lot more elegantly than IPv4 and fixes many of
+> > the IPv4 Shortcomings
+> >
+> > I would strongly recommend that anyone interested at all with networking
+> > take time to learn about IPv6
+> > If you want some real live IPv6 connectivity to play with you can use a
+> > tunnel broker such as sixxs
+> > http://www.sixxs.net/
+> 
+> I looked at this once, but it made me dizzy.
+
+Why, what is hard to get about it? It's just a tunnel.
+
+> > Tim, Heanet have IPv6",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00255,PHISH_00255,test,phishing_legit,[UAI] Bayesian Analysis--New Issue Online,"
+A new issue of the new electronic journal BAYESIAN ANALYSIS
+has been published at
+  http://ba.stat.cmu.edu.
+
+The issue includes the following articles:
+
+o     Does the effect of micronutrient supplementation on neonatal 
+survival vary with respect to the percentiles of the birth weight 
+distribution?,
+            by Francesca Dominici, Scott L. Zeger, Giovanni Parmigiani, 
+Joanne Katz,
+            and Parul  Christian
+                     *    Comment on Article by Dominici et al., by 
+Samantha R. Cook
+                            and Elizabeth A. Stuart
+                     *    Comment on Article by Dominici et al., by 
+David Ruppert
+                            and Raymond J. Carroll
+                     *    Rejoinder, by Francesca Dominici, Scott L. 
+Zeger, Giovann Parmigiani,
+                            Joanne Katz, and Parul Christian
+
+ o     Comparing Normal Means: New Methods for an Old Problem,
+            by Jose M. Bernardo and Sergio Perez
+o     Integral priors for the one way random effects model,
+            by Juan Antonio Cano , Mathieu Kessler and Diego Salmeron
+o     Dynamic Matrix-Variate Graphical Models,
+            by Carlos M. Carvalho and Mike West, pp 69-98
+o     Geographically Assisted Elicitation of Expert Opinion for 
+Regression Models,
+            by Robert Denham and Kerrie Mengersen
+o     A Quantitative Study of Quantile Based Direct Prior Elicitation 
+from Expert Opinion,
+            by Dipak K. Dey and Junfeng Liu
+o     On the Measure of the Information in a Statistical Experiment,
+            by Josep Ginebra
+o     On the Multimodality of Random Probability Measures,
+            by George Kokolakis and George Kouvaras
+o     Improving Classification When a Class Hierarchy is Available Using 
+a Hierarchy-Based Prior,
+            by Babak Shahbaba and Radford M. Neal
+
+
+The journal is sponsored by the International Society for Bayesian 
+Analysis (ISBA).
+Its editors are Phil Dawid, David Dunson, David Heckerman, Michael 
+Jordan, Fabrizio",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00259,PHISH_00259,test,phishing_legit,[Buildbot-devel] continuous integration comparison needs update for	buildbot,"http://damagecontrol.codehaus.org/Continuous+Integration+Server+Feature+Matrix
+
+
+
+cu
+christian unger
+
+
+This SF.net email is sponsored by: Splunk Inc.
+Still grepping through log files to find problems?  Stop.
+Now Search log events and configuration files using AJAX and a browser.
+Download your FREE copy of Splunk now >> http://get.splunk.com/
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00260,PHISH_00260,test,phishing_legit,Software Download: Achieving Enhanced BlackBerry Device Compatibility,"Today, access our featured download.
+http://go.techtarget.com/r/3198236/2079970
+ 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+PRODUCT: BlackBerry Smartphone Simulators
+COMPANY: BlackBerry
+
+CLICK HERE TO TRY IT OUT: 
+http://go.techtarget.com/r/3198237/2079970
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ABOUT THIS FEATURED DOWNLOAD SPONSORED BY: BlackBerry
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+IT Download Description: Determining how a BlackBerry device will
+work with an organization's applications is a challenging task for a
+developer. They typically lack the technology necessary to test,
+simulate and demonstrate their applications' compatibility such
+BlackBerry devices. Simulate the functionality of actual BlackBerry
+products, including smartphones and Enterprise Server, with a variety
+of BlackBerry simulators.
+
+This IT download, BlackBerry Device Simulators, allows organizations
+to demonstrate and test how well BlackBerry Device Software, screen,
+keyboard and trackwheel will work with a given application. With this
+software download, organizations can simulate the behavior associated
+with various wireless network conditions. It allow businesses to
+effectively test, train and use BlackBerry's in critical
+presentations. 
+
+Click here to try it out: 
+http://go.techtarget.com/r/3198238/2079970
+
+___________________________________________________________________
+ABOUT THIS E-NEWSLETTER
+This e-newsletter is published by SearchSOA.com, a targeted Web site
+from TechTarget, the IT Media ROI Experts.  TechTarget offers
+magazines, Web sites, e-newsletters, Webcasts and conferences for
+enterprise IT professionals. 
+
+Copyright 2008 TechTarget. All rights reserved.
+
+____________________________________________________________________
+
+To unsubscribe from ""Software Downloads"":
+
+Go to unsubscribe: http://SearchSOA.com/u?em=tjm%40cognosys.net&uid=2079970&cid=628553&
+
+Please note, unsubscribe requests may tak",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00261,PHISH_00261,test,phishing_legit,Re: [Python-3000] Using *a for packing in lists and other places,"On Sat, Mar 15, 2008 at 2:58 PM, Terry Reedy  wrote:
+
+>
+> | Also, yielding everything from an iterator:
+> |
+> | >>> def flatten(iterables):
+> | ...     for it in iterables:
+> | ...         yield *it
+>
+> Following the general rule above for *exp, that would be the same as yield
+> tuple(it).
+
+
+No. *exp by itself is not valid syntax:
+
+>>> a, b = *c
+  File """", line 1
+SyntaxError: can use starred expression only as assignment target
+
+It needs something to unpack *into*, in the immediate context. So,
+
+>>> a, b = (*c,)
+
+(or [*c]) works, but is effectively the same thing as
+
+>>> a, b = c
+
+
+>  But that is nearly useless, whereas the the implicit inner for
+> loop meaning is quite useful, with, perhaps, a speedup over an explicit
+> inner loop.  Since yield is already pretty magical,a bit more might not
+> hurt.
+>
+
+
+> But, ... what do you do with
+>    yield *a,b,c # a,b,c as above?
+> Yield a 5-tuple?  That would clash badly with 'yield *a' not yielding a
+> 3-tuple.
+
+
+It yields a 5-tuple, yes. Does it help your confusion if you write it as:
+
+ >>> yield (*a, b, c)
+
+? The context of the unpacking operation isn't 'yield', it's the tuple you
+create with the commas. If you want it to yield all the elements in a,
+followed by b and c, you would need:
+
+>>> yield *(*a, b, c)
+
+It's quite like function arguments (except you can only specify *args after
+all positional arguments, right now; Guido wants that to change anyway.)
+
+-- 
+Thomas Wouters 
+
+Hi! I'm a .signature virus! copy me into your .signature file to help me
+spread!
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00267,PHISH_00267,test,phishing_legit,[SM-USERS] strange problem with SM,"Hi,
+i have a strange problem with SM after i did some modification in the 
+SMTP server. I've modified smtp server so as, a user with the account 
+ktrq2@mydomain cannot change his ""from address"" and pretend his is 
+wkgh6@mydomain or anyuser@anydomain.
+
+Mail clients like mozilla and horde display the following message when 
+one of the users try to forge his ""from address"":
+
+There was an error sending your message: Failed to add recipient: 
+jndx@mydomain [SMTP: Invalid response code received from server (code: 
+553, response: 5.7.1 : Sender address rejected: not 
+owned by user user1)]
+
+
+But, SM says:
+
+Requested action not taken: mailbox name not allowed
+Server replied: 553 5.7.1 : Sender address 
+rejected: not logged in
+
+This message is displayed even if user1 does not try to forge his from 
+address. I'm using SASL authentication for the SMTP server.
+
+Any ideas?
+
+Thanks in advance,
+
+Alex
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00273,PHISH_00273,test,phishing_legit,[opensuse] 10.3 install - great work opensuse team!,"Just thought I would share a bit about a recent 10.3 install on an Acer 
+Aspire 4310.  First, it came with Linpus linux (after using openSUSE and 
+SuSE for so long, I could explain why).  It may have been linux, but 
+nothing to be compared with openSUSE.  So I replaced it with 10.3.  It 
+actually found all the hardware (though the bcm43xx would not work with 
+the wireless, had to use ndiswrapper).  It was an amazing install, and 
+update.  Webcam worked straight away in Skype.  I am amazed at how well 
+the hardware was recognized and automatically configured.  Even Suspend 
+to Disk worked out of the box.  I enabled 3D for the intel graphics 
+during install, so that was a breeze as well.  I can't imagine a better 
+hardware/OS match for a laptop.  Great job, openSUSE team!
+
+-- 
+Joe Morris
+Registered Linux user 231871 running openSUSE 10.3 x86_64
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00285,PHISH_00285,test,phishing_legit,[UAI] seeking recommendations for introductory decision analysis,"Hello,
+
+I have been asked to make recommendations for books or other
+resources for an introduction to decision analysis.
+I am familiar with ""Making Hard Decisions"" by Robert Clemen,
+and I think it is a good introduction because the technical level
+is low and emphasis is on concepts. Would anyone like to
+recommend other books, papers, web sites, etc ?
+
+Thanks for your help, & all the best.
+
+Robert Dodier
+
+
+",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
+P00299,PHISH_00299,test,phishing_legit,Google Alert - spam OR phishing,"
+Google News Alert for: spam OR phishing
+
+
+DT Centrepiece 3.1
+ZDNet - USA
+Tags: Den, JAM Software, E-mail Servers, E-mail, Spam, Enterprise
+Software, Software, Online Communications, Security, Spam And
+Phishing Software downloads ...
+
+See all stories on this topic
+
+
+Kaspersky Internet Suite 7.0
+Techtree.com - Mumbai,India
+... that checks inbound as well as outbound traffic, anti-spyware /
+malware protection, anti-spam, anti-phishing, anti-rootkit
+(this suite means business! ...
+
+See all stories on this topic
+
+
+Yes We Can!
+Boston Globe - United States
+It wasn't long before the inevitable happened: Spam. Although
+Spam does not figure large in my culinary life, I use plenty of
+canned foods. ...
+
+See all stories on this topic
+
+
+FTC will review bogus e-mails
+Indianapolis Star - United States
+Answer: You can forward fraudulent spam to the FTC at The FTC
+won't take information in the From field at face value. Spammers often
+use fraudulent return ...
+
+See all stories on this topic
+
+
+Saved by SPAM
+Wall Street Journal - USA
+Profits in its grocery-products division rose 10%, credited in part to very
+strong SPAM sales. The SPAM family of products saw a 15%
+sales jump from a year ...
+
+See all stories on this topic
+
+
+Hackers spread malware with Hilary Clinton spam
+Computerworld - Framingham,MA,USA
+""We've now seen just two instances of spam using political
+candidates to spread malicious code,"" said Oliver Friedrichs, director
+of Symantec's security ...
+
+See all stories on this topic
+
+
+IT prevents e-mail phishing attack
+The Rice Thresher - Houston,TX,USA
+He said this is part of the reason IT’s spam filters were unable
+to catch the message. “I’d say most phishing attempts are the
+equivalent of deciding to rob ...
+
+See all stories on this topic
+
+
+Clinton Video Is Bait in Spam Scam
+Dark Reading - New York,NY,USA
+So far, the volume of Clinton spam emails appears to be low, but IT
+managers should be aware of the threat and warn their users not to click on
+the link, ...
+
+See all stories ",company.test,False,NON_SENSITIVE,Public,Allow,[],,,,NON_SENSITIVE
