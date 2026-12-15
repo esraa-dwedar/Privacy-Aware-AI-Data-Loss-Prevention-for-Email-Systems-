@@ -45,7 +45,7 @@ The full proposal is in [`docs/`](docs/).
 | Module | Purpose |
 |---|---|
 | `policy.py` | DLP policy table: category + context → sensitivity level → action |
-| `dlp_data.py` | Synthetic email generator (62 templates), labelling and template-grouped splits |
+| `dlp_data.py` | Synthetic email generator (68 templates), labelling and template-grouped splits |
 | `detectors.py` | Regex detector (Luhn, IBAN mod-97, keyword context) and Presidio wrapper |
 | `ml_detectors.py` | TF-IDF + logistic regression classifier and RoBERTa span tagger |
 | `dlp_eval.py` | Metrics, masking scores, template-cluster bootstrap CIs, paired differences |
@@ -59,7 +59,7 @@ The full proposal is in [`docs/`](docs/).
 | Phase | Notebook | What it does |
 |---|---|---|
 | 1 | `00_phase1_setup` | Installs libraries, creates folders, Presidio smoke test, dataset format and policy table |
-| 2 | `notebooks/01_data_preparation` | Generates 1,524 labelled emails from 62 templates, splits by template (train 1,005 / val 252 / test 267), adds legitimate CEAS_08 emails as normal examples |
+| 2 | `notebooks/01_data_preparation` | Generates 1,524 labelled emails from 68 templates, splits by template (train 1,005 / val 252 / test 267), adds legitimate CEAS_08 emails as normal examples |
 | 3 | `notebooks/02_detectors` | Builds Regex, Presidio, TF-IDF + LR and a RoBERTa span tagger, plus combined pipelines; tuned on validation only |
 | 4 | `notebooks/03_clean_evaluation` | Locked test-split evaluation with template-bootstrap 95% CIs, 3 RoBERTa seeds, paired differences, and template-grouped 5-fold CV |
 | 5 | `notebooks/04_attack_suite` | Runs 18 attacks on the 144 sensitive test emails, verifies recoverability independently, builds the M1/M2 manual review sheet |
