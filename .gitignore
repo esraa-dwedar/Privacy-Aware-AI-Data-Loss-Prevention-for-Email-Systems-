@@ -14,3 +14,8 @@ data/raw/*
 .cache/
 *.bak
 *.log
+
+# evaluation v2: caches and per-email records are large; config, log and metrics/*.csv are committed
+results/cache/
+results/v2/runs/*/predictions/
+*.partial
