@@ -130,6 +130,16 @@ def package_versions():
 
 
 # ----------------------------------------------------------------------------- one model on one test set
+class _Notes(logging.Handler):
+    """Collects what is logged while a model is trained (chosen settings, grid-edge warnings)."""
+    def __init__(self):
+        super().__init__()
+        self.notes = []
+
+    def emit(self, record):
+        self.notes.append([record.levelno, record.getMessage()])
+
+
 class Unit:
     """One pipeline with one defence, trained on `train`/`val`, applied to the rows of one fold."""
     def __init__(self, run, pipeline, defence, fold, seed, train, val, clean, attacked):
@@ -142,13 +152,26 @@ class Unit:
         self.base = [run.data_sha, pipeline.name, defence.name, fold, self.key_seed, run.code["model"],
                      {p: run.packages[p] for p in MODEL_PACKAGES},
                      DS.frame_hash(train), DS.frame_hash(val)]
+        self.notes_file = CACHE / "training_notes" / f"{_hash(self.base)[:20]}.json"
         self._analyzer = None
+
+    def replay_notes(self):
+        """A run whose predictions all come from the cache still logs how its models were trained."""
+        if self._analyzer is None and self.notes_file.exists():
+            for level, message in json.loads(self.notes_file.read_text()):
+                log.log(level, "(cached) %s", message)
 
     def analyzer(self):
         if self._analyzer is None:
             t0 = time.time()
-            cfg = {"fold": self.fold}
-            self._analyzer = self.defence.wrap(self.pipeline, self.train, self.val, self.seed, cfg)
+            cfg, notes = {"fold": self.fold}, _Notes()
+            log.addHandler(notes)
+            try:
+                self._analyzer = self.defence.wrap(self.pipeline, self.train, self.val, self.seed, cfg)
+            finally:
+                log.removeHandler(notes)
+            self.notes_file.parent.mkdir(parents=True, exist_ok=True)
+            self.notes_file.write_text(json.dumps(notes.notes))
             log.info("  built %s [%s] in %.0f s", self.pipeline.name, self.defence.name, time.time() - t0)
         return self._analyzer
 
@@ -269,6 +292,7 @@ class Run:
                     t0 = time.time()
                     unit = Unit(self, pipeline, defence, fold, seed, train, val, test, attacked)
                     rec = unit.records()
+                    unit.replay_notes()
                     rec = rec.assign(run_id=self.run_id, dataset=dataset, fold=fold, seed=seed,
                                      pipeline=pipeline.name, defence=defence.name)
                     where = "external" if fold == EXTERNAL_FOLD else f"f{fold}"

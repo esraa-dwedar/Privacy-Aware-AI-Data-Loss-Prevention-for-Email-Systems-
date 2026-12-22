@@ -25,6 +25,7 @@ def world(small, tmp_path, monkeypatch):
 
     def spec(name, trainable, needs_gpu=False):
         def build(train_df, val_df, seed, cfg):
+            R.log.warning("%s chose a grid edge", name)
             built.append(dict(name=name, seed=seed, train=set(train_df["template_id"]), val=set(val_df["template_id"]), **cfg))
             return B.ScoredPipeline([B.ScoredRegex()], name)
         return PipelineSpec(name, build, trainable, needs_gpu)
@@ -106,6 +107,8 @@ def test_finished_work_is_not_repeated(world, monkeypatch):
     first, _ = metrics.load_run(world("--no-gpu", "--folds", "0,1"))
     second, _ = metrics.load_run(world("--no-gpu", "--folds", "0,1", out="run2"))
     assert world.built == []
+    log = (world.tmp / "run2/log.txt").read_text()      # warnings from training are not lost
+    assert log.count("WARNING (cached) learned chose a grid edge") == 2 * 2 * 2
     pd.testing.assert_frame_equal(first.drop(columns="run_id"), second.drop(columns="run_id"))
     world("--no-gpu", "--folds", "0,1,2", out="run2")
     assert {b["fold"] for b in world.built} == {2}
