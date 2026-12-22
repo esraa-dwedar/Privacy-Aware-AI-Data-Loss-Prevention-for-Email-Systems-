@@ -1,0 +1,91 @@
+2026-12-22 22:50:20 INFO run v1_smoke: 1524 emails, 368 clusters | pipelines ['regex', 'presidio', 'tfidf'] | defences ['none', 'norm', 'adv', 'norm+adv'] | 18 attacks, 0 adaptive | seeds [42]
+2026-12-22 22:50:20 INFO detectors: eval/builtin.py
+2026-12-22 22:50:20 INFO defences: eval/builtin.py
+2026-12-22 22:50:20 INFO attacks: eval/builtin.py
+2026-12-22 22:50:21 WARNING attack M1 : no email to score (144 need judging)
+2026-12-22 22:50:21 WARNING attack M2 : no email to score (18 need judging)
+2026-12-22 22:50:21 INFO fold 0: 1014 training, 198 inner validation, 312 test, 2226 attacked emails
+2026-12-22 22:50:21 INFO fold 0 seed 42 regex [none]: 2538 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:21 INFO fold 0 seed 42 presidio [none]: 2538 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:21 INFO (cached) tfidf: 1212 rows, C=256, thresholds {'CREDENTIAL': 0.08, 'FINANCIAL': 0.16, 'PERSONAL_ID': 0.22, 'BUSINESS_CONFIDENTIAL': 0.02}
+2026-12-22 22:50:21 WARNING (cached) tfidf: chosen at the edge of the grid: C=256, threshold BUSINESS_CONFIDENTIAL=0.02
+2026-12-22 22:50:21 INFO fold 0 seed 42 tfidf [none]: 2538 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:21 INFO fold 0 seed 42 regex [norm]: 2538 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:21 INFO fold 0 seed 42 presidio [norm]: 2538 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:21 INFO fold 0 seed 42 tfidf [norm]: 2538 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:21 INFO (cached) adv: training rows 1014 -> 3585
+2026-12-22 22:50:21 INFO (cached) tfidf: 4173 rows, C=256, thresholds {'CREDENTIAL': 0.06, 'FINANCIAL': 0.08, 'PERSONAL_ID': 0.1, 'BUSINESS_CONFIDENTIAL': 0.02}
+2026-12-22 22:50:21 WARNING (cached) tfidf: chosen at the edge of the grid: C=256, threshold BUSINESS_CONFIDENTIAL=0.02
+2026-12-22 22:50:21 INFO fold 0 seed 42 tfidf [adv]: 2538 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:21 INFO (cached) norm+adv: 21 rows left out of training (span not found after normalising)
+2026-12-22 22:50:21 INFO (cached) tfidf: 4152 rows, C=256, thresholds {'CREDENTIAL': 0.06, 'FINANCIAL': 0.1, 'PERSONAL_ID': 0.08, 'BUSINESS_CONFIDENTIAL': 0.02}
+2026-12-22 22:50:21 WARNING (cached) tfidf: chosen at the edge of the grid: C=256, threshold BUSINESS_CONFIDENTIAL=0.02
+2026-12-22 22:50:21 INFO fold 0 seed 42 tfidf [norm+adv]: 2538 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:21 INFO fold 1: 1014 training, 198 inner validation, 312 test, 2459 attacked emails
+2026-12-22 22:50:21 INFO fold 1 seed 42 regex [none]: 2771 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:21 INFO fold 1 seed 42 presidio [none]: 2771 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:21 INFO (cached) tfidf: 1212 rows, C=256, thresholds {'CREDENTIAL': 0.06, 'FINANCIAL': 0.06, 'PERSONAL_ID': 0.06, 'BUSINESS_CONFIDENTIAL': 0.02}
+2026-12-22 22:50:21 WARNING (cached) tfidf: chosen at the edge of the grid: C=256, threshold BUSINESS_CONFIDENTIAL=0.02
+2026-12-22 22:50:21 INFO fold 1 seed 42 tfidf [none]: 2771 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:21 INFO fold 1 seed 42 regex [norm]: 2771 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:21 INFO fold 1 seed 42 presidio [norm]: 2771 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:21 INFO fold 1 seed 42 tfidf [norm]: 2771 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:21 INFO (cached) adv: training rows 1014 -> 3624
+2026-12-22 22:50:21 INFO (cached) tfidf: 4239 rows, C=256, thresholds {'CREDENTIAL': 0.06, 'FINANCIAL': 0.04, 'PERSONAL_ID': 0.06, 'BUSINESS_CONFIDENTIAL': 0.06}
+2026-12-22 22:50:21 WARNING (cached) tfidf: chosen at the edge of the grid: C=256
+2026-12-22 22:50:21 INFO fold 1 seed 42 tfidf [adv]: 2771 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:21 INFO (cached) norm+adv: 16 rows left out of training (span not found after normalising)
+2026-12-22 22:50:21 INFO (cached) tfidf: 4223 rows, C=256, thresholds {'CREDENTIAL': 0.06, 'FINANCIAL': 0.04, 'PERSONAL_ID': 0.06, 'BUSINESS_CONFIDENTIAL': 0.02}
+2026-12-22 22:50:21 WARNING (cached) tfidf: chosen at the edge of the grid: C=256, threshold BUSINESS_CONFIDENTIAL=0.02
+2026-12-22 22:50:21 INFO fold 1 seed 42 tfidf [norm+adv]: 2771 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:21 INFO fold 2: 1032 training, 198 inner validation, 294 test, 2212 attacked emails
+2026-12-22 22:50:21 INFO fold 2 seed 42 regex [none]: 2506 records, 0 parts computed, 16 from cache, 0 s
+2026-12-22 22:50:21 INFO fold 2 seed 42 presidio [none]: 2506 records, 0 parts computed, 16 from cache, 0 s
+2026-12-22 22:50:22 INFO (cached) tfidf: 1230 rows, C=256, thresholds {'CREDENTIAL': 0.08, 'FINANCIAL': 0.1, 'PERSONAL_ID': 0.14, 'BUSINESS_CONFIDENTIAL': 0.02}
+2026-12-22 22:50:22 WARNING (cached) tfidf: chosen at the edge of the grid: C=256, threshold BUSINESS_CONFIDENTIAL=0.02
+2026-12-22 22:50:22 INFO fold 2 seed 42 tfidf [none]: 2506 records, 0 parts computed, 16 from cache, 0 s
+2026-12-22 22:50:22 INFO fold 2 seed 42 regex [norm]: 2506 records, 0 parts computed, 16 from cache, 0 s
+2026-12-22 22:50:22 INFO fold 2 seed 42 presidio [norm]: 2506 records, 0 parts computed, 16 from cache, 0 s
+2026-12-22 22:50:22 INFO fold 2 seed 42 tfidf [norm]: 2506 records, 0 parts computed, 16 from cache, 0 s
+2026-12-22 22:50:22 INFO (cached) adv: training rows 1032 -> 3669
+2026-12-22 22:50:22 INFO (cached) tfidf: 4278 rows, C=256, thresholds {'CREDENTIAL': 0.1, 'FINANCIAL': 0.06, 'PERSONAL_ID': 0.08, 'BUSINESS_CONFIDENTIAL': 0.02}
+2026-12-22 22:50:22 WARNING (cached) tfidf: chosen at the edge of the grid: C=256, threshold BUSINESS_CONFIDENTIAL=0.02
+2026-12-22 22:50:22 INFO fold 2 seed 42 tfidf [adv]: 2506 records, 0 parts computed, 16 from cache, 0 s
+2026-12-22 22:50:22 INFO (cached) norm+adv: 23 rows left out of training (span not found after normalising)
+2026-12-22 22:50:22 INFO (cached) tfidf: 4255 rows, C=256, thresholds {'CREDENTIAL': 0.08, 'FINANCIAL': 0.06, 'PERSONAL_ID': 0.06, 'BUSINESS_CONFIDENTIAL': 0.02}
+2026-12-22 22:50:22 WARNING (cached) tfidf: chosen at the edge of the grid: C=256, threshold BUSINESS_CONFIDENTIAL=0.02
+2026-12-22 22:50:22 INFO fold 2 seed 42 tfidf [norm+adv]: 2506 records, 0 parts computed, 16 from cache, 0 s
+2026-12-22 22:50:22 INFO fold 3: 1014 training, 198 inner validation, 312 test, 2432 attacked emails
+2026-12-22 22:50:22 INFO fold 3 seed 42 regex [none]: 2744 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:22 INFO fold 3 seed 42 presidio [none]: 2744 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:22 INFO (cached) tfidf: 1212 rows, C=0.03125, thresholds {'CREDENTIAL': 0.46, 'FINANCIAL': 0.46, 'PERSONAL_ID': 0.44, 'BUSINESS_CONFIDENTIAL': 0.44}
+2026-12-22 22:50:22 INFO fold 3 seed 42 tfidf [none]: 2744 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:22 INFO fold 3 seed 42 regex [norm]: 2744 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:22 INFO fold 3 seed 42 presidio [norm]: 2744 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:22 INFO fold 3 seed 42 tfidf [norm]: 2744 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:22 INFO (cached) adv: training rows 1014 -> 3657
+2026-12-22 22:50:22 INFO (cached) tfidf: 4257 rows, C=256, thresholds {'CREDENTIAL': 0.12, 'FINANCIAL': 0.08, 'PERSONAL_ID': 0.06, 'BUSINESS_CONFIDENTIAL': 0.04}
+2026-12-22 22:50:22 WARNING (cached) tfidf: chosen at the edge of the grid: C=256
+2026-12-22 22:50:22 INFO fold 3 seed 42 tfidf [adv]: 2744 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:22 INFO (cached) norm+adv: 19 rows left out of training (span not found after normalising)
+2026-12-22 22:50:22 INFO (cached) tfidf: 4238 rows, C=256, thresholds {'CREDENTIAL': 0.12, 'FINANCIAL': 0.06, 'PERSONAL_ID': 0.06, 'BUSINESS_CONFIDENTIAL': 0.02}
+2026-12-22 22:50:22 WARNING (cached) tfidf: chosen at the edge of the grid: C=256, threshold BUSINESS_CONFIDENTIAL=0.02
+2026-12-22 22:50:22 INFO fold 3 seed 42 tfidf [norm+adv]: 2744 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:22 INFO fold 4: 1032 training, 198 inner validation, 294 test, 2135 attacked emails
+2026-12-22 22:50:22 INFO fold 4 seed 42 regex [none]: 2429 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:22 INFO fold 4 seed 42 presidio [none]: 2429 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:22 INFO (cached) tfidf: 1230 rows, C=256, thresholds {'CREDENTIAL': 0.06, 'FINANCIAL': 0.08, 'PERSONAL_ID': 0.2, 'BUSINESS_CONFIDENTIAL': 0.02}
+2026-12-22 22:50:22 WARNING (cached) tfidf: chosen at the edge of the grid: C=256, threshold BUSINESS_CONFIDENTIAL=0.02
+2026-12-22 22:50:22 INFO fold 4 seed 42 tfidf [none]: 2429 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:22 INFO fold 4 seed 42 regex [norm]: 2429 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:22 INFO fold 4 seed 42 presidio [norm]: 2429 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:22 INFO fold 4 seed 42 tfidf [norm]: 2429 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:22 INFO (cached) adv: training rows 1032 -> 3726
+2026-12-22 22:50:22 INFO (cached) tfidf: 4317 rows, C=256, thresholds {'CREDENTIAL': 0.04, 'FINANCIAL': 0.08, 'PERSONAL_ID': 0.06, 'BUSINESS_CONFIDENTIAL': 0.04}
+2026-12-22 22:50:22 WARNING (cached) tfidf: chosen at the edge of the grid: C=256
+2026-12-22 22:50:22 INFO fold 4 seed 42 tfidf [adv]: 2429 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:22 INFO (cached) norm+adv: 10 rows left out of training (span not found after normalising)
+2026-12-22 22:50:22 INFO (cached) tfidf: 4307 rows, C=256, thresholds {'CREDENTIAL': 0.02, 'FINANCIAL': 0.16, 'PERSONAL_ID': 0.12, 'BUSINESS_CONFIDENTIAL': 0.04}
+2026-12-22 22:50:22 WARNING (cached) tfidf: chosen at the edge of the grid: C=256, threshold CREDENTIAL=0.02
+2026-12-22 22:50:22 INFO fold 4 seed 42 tfidf [norm+adv]: 2429 records, 0 parts computed, 17 from cache, 0 s
+2026-12-22 22:50:22 INFO done: python eval/metrics.py results/v2/runs/v1_smoke

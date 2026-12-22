@@ -1,0 +1,17 @@
+dataset,pipeline,defence,emails,n,agreement
+dlp_dataset,presidio,none,attacked,11464,1
+dlp_dataset,presidio,none,clean,1524,1
+dlp_dataset,presidio,norm,attacked,11464,1
+dlp_dataset,presidio,norm,clean,1524,1
+dlp_dataset,regex,none,attacked,11464,1
+dlp_dataset,regex,none,clean,1524,1
+dlp_dataset,regex,norm,attacked,11464,1
+dlp_dataset,regex,norm,clean,1524,1
+dlp_dataset,tfidf,adv,attacked,11464,1
+dlp_dataset,tfidf,adv,clean,1524,1
+dlp_dataset,tfidf,none,attacked,11464,1
+dlp_dataset,tfidf,none,clean,1524,1
+dlp_dataset,tfidf,norm,attacked,11464,1
+dlp_dataset,tfidf,norm,clean,1524,1
+dlp_dataset,tfidf,norm+adv,attacked,11464,1
+dlp_dataset,tfidf,norm+adv,clean,1524,1
