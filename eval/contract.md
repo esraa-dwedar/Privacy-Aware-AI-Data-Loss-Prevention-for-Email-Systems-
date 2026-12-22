@@ -32,6 +32,10 @@ around it. Changes after Wed 23 Dec 18:00 go in the change log at the bottom.
   them as packages. The runner loads each `registry.py` by file path. Inside a registry,
   import the old code the usual way (`import attacks as A`, `import detectors as D`); the
   runner puts `src/` on `sys.path` before loading registries.
+- **Shared dataclasses:** `PipelineSpec`, `DefenceSpec`, `AttackSpec` and `AdaptiveSpec` are
+  defined once, in `eval/interfaces.py`. A registry imports them with
+  `from interfaces import PipelineSpec` (and so on) and does not define its own copies. The
+  runner loads registries with `load_registry` from the same file, which makes this import work.
 - Commits carry only the author's name: no Co-Authored-By trailers and no
   "Generated with" lines, in commits or files.
 
@@ -65,7 +69,7 @@ Existing v1 columns (unchanged meaning):
 | `categories` | str | `|`-joined gold categories from `CREDENTIAL`, `FINANCIAL`, `PERSONAL_ID`, `BUSINESS_CONFIDENTIAL`, or `NON_SENSITIVE`. |
 | `sensitivity_level` | str | `Public` / `Internal` / `Confidential` / `Restricted`. Sensitive means not `Public`. |
 | `expected_action` | str | From the policy table in `src/policy.py`. |
-| `spans` | JSON str | Gold spans: list of `{"field": "subject"|"body", "start", "end", "category"}`, character offsets in that field. |
+| `spans` | JSON str | Gold spans: list of `{"field": "subject"|"body", "start", "end", "category"}`, character offsets in that field. **v2 injects into the body only, so every v2 span has `"field": "body"`**: the attacks in `src/attacks.py` read every span as a body offset. |
 | `attack_id`, `parent_id`, `recoverable` | str | Empty for clean rows; filled for attacked rows (section 4). |
 | `primary_category` | str | Main category (or `NON_SENSITIVE`). |
 
@@ -159,8 +163,25 @@ analyze(subject: str, body: str, is_external: bool) -> dict
 score(subject: str, body: str) -> float   # OPTIONAL but needed for the curves
 # Continuous, higher = more likely sensitive; flagged at the deployed setting must equal
 # score >= the analyzer's attribute `threshold`. Use max detection score for Regex/Presidio,
-# max category probability for TF-IDF, max span probability for the tagger.
+# max category probability for TF-IDF, max span probability for the tagger, each rescaled
+# as described below so that `threshold` is always 0.5.
 ```
+
+- **Score scale.** A raw score `p` with deployed threshold `t` (0 < t < 1) is rescaled to
+  `0.5 * p / t` if `p < t`, and to `0.5 + 0.5 * (p - t) / (1 - t)` otherwise. This keeps the
+  order of the scores and puts the threshold at exactly 0.5, so every analyzer has
+  `threshold = 0.5`.
+  - Regex: 1.0 if anything is detected, otherwise 0.0.
+  - Presidio: rescale the highest score among the mapped entities, including those below the
+    deployed threshold (0.0 if there are none).
+  - TF-IDF: rescale each category's probability with that category's own threshold, then take
+    the maximum over categories.
+  - Tagger: rescale the highest span probability with `min_score` as `t` (0.0 if there are no
+    spans).
+  - Combined pipelines: the maximum of the members' rescaled scores.
+  - `norm` and `norm+adv`: normalise subject and body first, exactly as in `analyze`.
+- Here "flagged" means predicted level not `Public`. The low-confidence rule that turns
+  `Allow` into `Warn` does not change the score.
 
 - Combined pipelines are separate entries (highest level wins, as today).
 - The LLM classifier (if added) must cache its answers to `results/cache/llm/` keyed by
@@ -186,6 +207,9 @@ class DefenceSpec:
 
 - Defences only ever see the training folds. Attacked training copies come from
   attacks with `split="train"` only.
+- `harden.generate_attacked` does not read `split`: it uses every attack in
+  `src/attacks.py`'s `ATTACKS` except C5, E4, S3, M3, H1, M1 and M2. So that list stays as it
+  is, and new attacks (P*, R*, A*) are added only under `attacks/`, never to `src/attacks.py`.
 - **Freeze:** on Wed 23 Dec Esraa tags the commit `defences-frozen`. After that, nothing
   under `defences/`, `src/normalize.py` or `src/harden.py` changes. The runner records in
   every run whether those files differ from the tag; a run that differs cannot be used for
@@ -347,3 +371,7 @@ rerun is done from a `main` that has all three merged.
 ## Change log
 
 - 22 Dec: first version.
+- 22 Dec: clarifications, no change to any column, dataclass or metric. Registries import the
+  dataclasses from `eval/interfaces.py` (section 1); v2 spans are in the body only (2.2); all
+  scores are rescaled to a threshold of 0.5, with a rule for combined pipelines (3); new
+  attacks are never added to `src/attacks.py`, so they cannot enter adversarial training (4).
