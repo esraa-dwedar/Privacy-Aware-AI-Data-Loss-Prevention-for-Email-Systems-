@@ -337,9 +337,10 @@ Every attack result is reported **per family and per attack split** (`train`,
   permutations) on per-cluster differences, two-sided, with Holm correction within each
   table. A difference is called significant only if Holm-adjusted p < 0.05.
 - **Proportions in small cells** (e.g. one attack family on one kind): Wilson 95% CI.
-- **TF-IDF grid:** C over 2^-6 … 2^8 and per-category thresholds 0.02 … 0.98 (step
-  0.02), chosen by inner grouped CV on the training folds. The run log flags any value
-  chosen at a grid edge.
+- **TF-IDF grid:** C over 2^-6 … 2^12 and per-category thresholds 0.02 … 0.98 (step
+  0.02), chosen **together** by inner grouped CV on the training folds: for every C, each
+  category gets the threshold with the best out-of-fold F1, and the C with the best macro-F1
+  at those thresholds wins. The run log flags any value chosen at a grid edge.
 - Fixed seeds: 42, 13, 7 for models; 0 for folds and bootstrap; recorded in `config.json`.
 
 ## 9. Tables in the report (built by `eval/tables.py` from one run folder)
@@ -375,3 +376,6 @@ rerun is done from a `main` that has all three merged.
   dataclasses from `eval/interfaces.py` (section 1); v2 spans are in the body only (2.2); all
   scores are rescaled to a threshold of 0.5, with a rule for combined pipelines (3); new
   attacks are never added to `src/attacks.py`, so they cannot enter adversarial training (4).
+- 23 Dec: TF-IDF chooses C and its thresholds together (section 8). Before, C was chosen at a
+  fixed cut-off of 0.5, which the deployed model does not use. The C grid now ends at 2^12
+  instead of 2^8, because most v1 fits chose the old upper edge.

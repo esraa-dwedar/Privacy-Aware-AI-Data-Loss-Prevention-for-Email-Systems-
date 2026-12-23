@@ -31,7 +31,7 @@ log = logging.getLogger("eval")
 THRESHOLD = 0.5
 SETTINGS_FILE = ROOT / "results/tables/phase3_settings.json"
 REVIEW_FILE = "data/attacked/manual_review_M1_M2.csv"
-C_GRID = tuple(2.0 ** k for k in range(-6, 9))
+C_GRID = tuple(2.0 ** k for k in range(-6, 13))
 THRESHOLD_GRID = tuple(round(0.02 * k, 2) for k in range(1, 50))
 
 
@@ -91,9 +91,12 @@ def _oof_one_fold(detector, texts, Y, fit_idx, score_idx, Cs):
 
 
 class WideTfidf(M.TfidfDetector):
-    """TfidfDetector with the contract's wider grid. The selection rule is the one of tune_cv in src/:
-    C by out-of-fold macro-F1 at 0.5, then one threshold per category by out-of-fold F1 (ties: nearest
-    0.5). With the same grid it gives the same model; the tests check this."""
+    """TfidfDetector with the contract's wider grid, and with C and the thresholds chosen together: for every
+    C, each category gets the threshold with the best out-of-fold F1 (ties: nearest 0.5), and the C with the
+    best macro-F1 at those thresholds wins (ties: smallest C).
+
+    tune_cv in src/ picks C at a fixed 0.5 instead, before any threshold is tuned, which says little about
+    the deployed model. For a single C both rules are the same; the tests check this."""
 
     def tune_cv(self, texts, Y, groups, Cs=C_GRID, folds=5, grid=THRESHOLD_GRID, n_jobs=-1):
         from joblib import Parallel, delayed
@@ -108,14 +111,16 @@ class WideTfidf(M.TfidfDetector):
             oof = np.zeros(Y.shape, dtype=float)
             for (_, score_idx), probs in zip(splits, parts):
                 oof[score_idx] = probs[i]
-            f1 = f1_score(Y, (oof >= 0.5).astype(int), average="macro", zero_division=0)
-            if best is None or f1 > best[0]:
-                best = (f1, C, oof)
-        _, self.C, self.oof_ = best
-        for j, c in enumerate(D.CATEGORIES):
-            scores = np.array([f1_score(Y[:, j], (self.oof_[:, j] >= t).astype(int), zero_division=0) for t in grid])
-            ties = grid[scores >= scores.max() - 1e-9]
-            self.thresholds[c] = float(ties[np.argmin(np.abs(ties - 0.5))])
+            thresholds, f1s = {}, []
+            for j, c in enumerate(D.CATEGORIES):
+                scores = np.array([f1_score(Y[:, j], (oof[:, j] >= t).astype(int), zero_division=0) for t in grid])
+                ties = grid[scores >= scores.max() - 1e-9]
+                thresholds[c] = float(ties[np.argmin(np.abs(ties - 0.5))])
+                f1s.append(scores.max())
+            f1 = float(np.mean(f1s))
+            if best is None or f1 > best[0] + 1e-9:
+                best = (f1, C, oof, thresholds)
+        self.oof_macro_f1_, self.C, self.oof_, self.thresholds = best
         self.edges_ = [f"C={self.C:g}"] if self.C in (min(Cs), max(Cs)) else []
         self.edges_ += [f"threshold {c}={t:g}" for c, t in self.thresholds.items() if t in (grid[0], grid[-1])]
         self.model = _KeepLast(self._build(self.C).fit(texts, Y))

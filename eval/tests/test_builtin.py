@@ -40,21 +40,36 @@ def test_rescale():
 
 
 def test_grids_are_the_contracts():
-    assert B.C_GRID[0] == 2 ** -6 and B.C_GRID[-1] == 2 ** 8 and len(B.C_GRID) == 15
+    assert B.C_GRID[0] == 2 ** -6 and B.C_GRID[-1] == 2 ** 12 and len(B.C_GRID) == 19
     assert B.THRESHOLD_GRID[0] == 0.02 and B.THRESHOLD_GRID[-1] == 0.98 and len(B.THRESHOLD_GRID) == 49
 
 
-def test_wide_tfidf_equals_src_on_the_src_grid(split):
+def _texts_and_labels(split):
     rows = pd.concat(split[:2], ignore_index=True)
-    texts, Y = [D.email_text(s, b) for s, b in zip(rows.subject, rows.body)], B._label_matrix(rows)
-    Cs = (1, 16)
-    old = M.TfidfDetector().tune_cv(texts, Y, rows.template_id.values, Cs=Cs)
-    new = B.WideTfidf().tune_cv(texts, Y, rows.template_id.values, Cs=Cs, grid=np.arange(0.10, 0.91, 0.05))
+    return [D.email_text(s, b) for s, b in zip(rows.subject, rows.body)], B._label_matrix(rows), rows.template_id.values
+
+
+@pytest.mark.parametrize("C", [1, 16])
+def test_wide_tfidf_equals_src_for_one_C(split, C):
+    data = _texts_and_labels(split)
+    old = M.TfidfDetector().tune_cv(*data, Cs=(C,))
+    new = B.WideTfidf().tune_cv(*data, Cs=(C,), grid=np.arange(0.10, 0.91, 0.05))
     assert new.C == old.C and new.thresholds == old.thresholds
     np.testing.assert_allclose(new.oof_, old.oof_, atol=1e-9)
-    for text in texts[:20]:
+    for text in data[0][:20]:
         assert [(d.category, round(d.score, 9)) for d in new.detect(text)] == \
                [(d.category, round(d.score, 9)) for d in old.detect(text)]
+
+
+def test_C_and_thresholds_are_chosen_together(split):
+    data, Cs = _texts_and_labels(split), (1 / 64, 1, 256)
+    alone = [B.WideTfidf().tune_cv(*data, Cs=(C,)) for C in Cs]
+    both = B.WideTfidf().tune_cv(*data, Cs=Cs)
+    best = max(alone, key=lambda d: d.oof_macro_f1_)
+    assert (both.C, both.thresholds) == (best.C, best.thresholds)
+    from sklearn.metrics import f1_score
+    said = both.oof_ >= np.array([both.thresholds[c] for c in D.CATEGORIES])
+    assert both.oof_macro_f1_ == pytest.approx(f1_score(data[1], said.astype(int), average="macro"))
 
 
 def test_regex_same_as_src_and_score_agrees(v1):
