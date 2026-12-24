@@ -58,6 +58,20 @@
    }
   ]
  },
+ "V2_001576": {
+  "action": "replace",
+  "carrier_id": "31220119.1075857315032.JavaMail.evans@thyme",
+  "replacement": "23492152.1075857312602.JavaMail.evans@thyme",
+  "details": [
+   {
+    "field": "body",
+    "start": 76,
+    "end": 114,
+    "kind": "address",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
  "V2_001621": {
   "action": "replace",
   "carrier_id": "8138817.1075842135147.JavaMail.evans@thyme",
@@ -694,6 +708,65 @@
     "end": 259,
     "kind": "phone",
     "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_003418": {
+  "action": "mask",
+  "carrier_id": "CEAS08_3341",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 1771,
+    "end": 1774,
+    "kind": "apartment",
+    "category": "PERSONAL_ID",
+    "scan": "row"
+   },
+   {
+    "field": "body",
+    "start": 1797,
+    "end": 1806,
+    "kind": "chat_number",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 1826,
+    "end": 1843,
+    "kind": "address",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 1856,
+    "end": 1866,
+    "kind": "username",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 1867,
+    "end": 1882,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 1886,
+    "end": 1891,
+    "kind": "postcode",
+    "category": "PERSONAL_ID",
+    "scan": "row"
+   },
+   {
+    "field": "body",
+    "start": 1892,
+    "end": 1909,
+    "kind": "place",
+    "category": "PERSONAL_ID",
+    "scan": "row"
    }
   ]
  },

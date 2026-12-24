@@ -42,6 +42,7 @@ def _phone(old, r):
     if n == 11 and "1" == re.sub(r"\D", "", old)[0]: return _digits_into(old, "1" + r.choice(["212", "312", "415"]) + "555" + last)
     if old.startswith("011 44"): return f"011 44 20 7946 0{r.randint(0, 999):03d}"             # Ofcom's numbers for drama
     if n == 11 and old.startswith("+46"): return _digits_into(old, f"46701740{r.randint(605, 699)}")   # PTS's, Sweden
+    if old.startswith("0033/6/"): return _digits_into(old, f"003363998{r.randint(0, 9999):04d}")        # ARCEP's, France
     raise ValueError("no fictional format for this phone number")
 
 
@@ -75,6 +76,8 @@ class Faker:
         if kind == "phone": return _phone(old, r)
         if kind == "address": return _address(old, r)
         if kind == "postcode": return "ZZ1"
+        if kind == "apartment": return str(r.randint(1, 99))
+        if kind == "chat_number": return "000" + VAL._digits(r, n - 3)
         if kind == "place": return "Placeholder Park"
         if kind == "school": return "Placeholder High School"
         if kind == "personal_email": return G["personal_email"](r)
