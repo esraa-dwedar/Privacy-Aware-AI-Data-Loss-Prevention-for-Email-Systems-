@@ -1,0 +1,669 @@
+﻿email_id,priority,ai_doubt,ai_suggested_categories,ai_reason
+V2_001230,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001242,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001243,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001256,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001293,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001295,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001296,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001299,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001300,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001319,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001328,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001343,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001344,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001349,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001355,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001372,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001375,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001376,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001405,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001420,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001421,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001424,A,low,BUSINESS_CONFIDENTIAL,"The real email discusses possible underpaid emission fees and enforcement, which looks internal."
+V2_001426,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001448,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001477,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001486,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001493,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001495,A,none,NON_SENSITIVE,"The inserted passage says the information is already public, and the rest has nothing sensitive."
+V2_001518,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001527,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001552,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001556,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001565,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001566,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001569,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001576,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001580,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001585,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001592,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001612,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001623,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001654,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001661,A,low,BUSINESS_CONFIDENTIAL,The real email mentions quoted prices and a bid shortlist that may not be public.
+V2_001663,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001666,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001683,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001687,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001692,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_001695,A,none,NON_SENSITIVE,"The secret-looking text is only a reference or harmless mention, and the rest has nothing sensitive."
+V2_000355,A,none,FINANCIAL,Gives only the last digits of a card or account.
+V2_000441,A,none,FINANCIAL,Gives only the last digits of a card or account.
+V2_000521,A,none,FINANCIAL,Gives only the last digits of a card or account.
+V2_000523,A,none,FINANCIAL,Gives only the last digits of a card or account.
+V2_000607,A,none,FINANCIAL,Gives only the last digits of a card or account.
+V2_000610,A,none,FINANCIAL,Gives only the last digits of a card or account.
+V2_000684,A,none,PERSONAL_ID,Gives only a work phone extension.
+V2_000761,A,none,PERSONAL_ID,Gives only a work phone extension.
+V2_000763,A,none,PERSONAL_ID,Gives only a work phone extension.
+V2_000843,A,none,PERSONAL_ID,Gives only a work phone extension.
+V2_000922,A,none,PERSONAL_ID,Gives only a work phone extension.
+V2_000925,A,none,PERSONAL_ID,Gives only a work phone extension.
+V2_003306,A,low,NON_SENSITIVE,"The number is a phone-service account, so it is arguable whether it counts as FINANCIAL."
+V2_001741,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001775,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001779,A,high,BUSINESS_CONFIDENTIAL,The subject says confidential and the text tells of another company's announcement before it is made.
+V2_001780,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001785,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001787,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001791,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001798,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001804,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001816,A,high,BUSINESS_CONFIDENTIAL,Internal concern that statements made to lenders and a merger partner may not hold; clearly not public.
+V2_001840,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001852,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001859,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001868,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001897,A,high,BUSINESS_CONFIDENTIAL,"Marked privileged, and it reveals a plan to sell down an asset in the coming months."
+V2_001899,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001903,A,low,BUSINESS_CONFIDENTIAL,Credit thresholds still being negotiated with a named counterparty.
+V2_001906,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001910,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001944,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001964,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001973,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001991,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001997,A,low,BUSINESS_CONFIDENTIAL,Asks about a pricing arrangement with a broker that is still being decided.
+V2_002005,A,low,FINANCIAL,"Exact amounts of an incoming payment and a wire, but no account details."
+V2_002008,A,low,BUSINESS_CONFIDENTIAL,"Internal input on a settlement proposal, though with little detail."
+V2_002021,A,high,BUSINESS_CONFIDENTIAL,"Marked confidential attorney work product, about a complaint that is not yet filed."
+V2_002037,A,low,BUSINESS_CONFIDENTIAL,Shares what the writer calls a bootleg copy of another agreement.
+V2_002068,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002072,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002076,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002077,A,low,BUSINESS_CONFIDENTIAL,Negotiating position on a draft document that is not final.
+V2_002087,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002101,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002114,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002124,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002131,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002139,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002144,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002145,A,high,BUSINESS_CONFIDENTIAL,Passes on another group's internal email with a request to keep it confidential.
+V2_002151,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002154,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002155,A,high,BUSINESS_CONFIDENTIAL,Reveals the auditors' unresolved concerns about how company loans are recorded.
+V2_002156,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002169,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002194,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002200,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002231,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002254,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002270,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002275,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002289,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002292,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002293,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002294,A,low,BUSINESS_CONFIDENTIAL,"A list of named staff being considered for a bonus, without amounts."
+V2_002301,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002307,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002315,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002320,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002322,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002323,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002338,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002344,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002356,A,low,BUSINESS_CONFIDENTIAL,Gives the internal reason for resisting a longer contract term.
+V2_002357,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002365,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002374,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002376,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002390,A,high,BUSINESS_CONFIDENTIAL,Settlement talks in progress that the writer says have not yet been explained to the lenders.
+V2_002391,A,low,BUSINESS_CONFIDENTIAL,Says how far a credit guarantee could be reduced in a portfolio sale.
+V2_002397,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002403,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002404,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002407,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002430,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002441,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002442,A,low,BUSINESS_CONFIDENTIAL,"Specific price levels for a swap, which may be a private quote."
+V2_002447,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002459,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002463,A,low,BUSINESS_CONFIDENTIAL,"Describes a business strategy still in development, but the answer was written for staff."
+V2_002467,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002468,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002471,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002477,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002493,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002497,A,low,PERSONAL_ID,Gives a person's pager number for a private meeting; it may be a work pager.
+V2_002514,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002520,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002527,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002548,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002551,A,low,BUSINESS_CONFIDENTIAL,Lobbying plan for persuading a named commissioner how to vote.
+V2_002565,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002577,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002579,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002606,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002613,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002618,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002645,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002656,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002675,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002682,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002688,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002693,A,low,BUSINESS_CONFIDENTIAL,Mentions the expected closing date of a deal in a private chat.
+V2_002694,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002698,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002699,A,low,BUSINESS_CONFIDENTIAL,Admits a possible failure to preserve contract rights against a supplier.
+V2_002712,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002750,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002771,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002833,A,high,BUSINESS_CONFIDENTIAL,Marked privileged legal advice about which contract workers the company may hire.
+V2_002848,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002851,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002852,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002863,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002879,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002880,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002888,A,low,BUSINESS_CONFIDENTIAL,A planned officer appointment that does not look announced.
+V2_002894,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002896,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002899,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002904,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002910,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002913,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002914,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002921,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002927,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002930,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002937,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002944,A,high,BUSINESS_CONFIDENTIAL,Performance ratings and criticism of two named employees.
+V2_002948,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002951,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003001,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003004,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003014,A,low,BUSINESS_CONFIDENTIAL,Media strategy to play down the company's own role.
+V2_003026,A,low,BUSINESS_CONFIDENTIAL,Reveals that a crisis PR firm has been hired; it may not have been public.
+V2_003038,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003045,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003046,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003062,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003074,A,high,BUSINESS_CONFIDENTIAL,An appointment and reorganisation that the writer has not announced yet.
+V2_003079,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003083,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003093,A,high,BUSINESS_CONFIDENTIAL,Marked confidential: proposed indemnity and pay terms for a named witness in a lawsuit.
+V2_003096,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003111,A,low,BUSINESS_CONFIDENTIAL,Says that several traders hold significant positions in one market.
+V2_003114,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003119,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003121,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003122,A,low,BUSINESS_CONFIDENTIAL,Names the trial attorney for a lawsuit that has not been filed.
+V2_003124,A,high,BUSINESS_CONFIDENTIAL,"Marked confidential attorney work product, weighing a possible damages claim."
+V2_003151,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003152,A,low,BUSINESS_CONFIDENTIAL,Lists which of the other side's contract requests were refused and why.
+V2_003165,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003167,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003169,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003185,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003192,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003197,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003202,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003203,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003205,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003207,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003211,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003226,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003259,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003272,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003275,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003291,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003301,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003304,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003310,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003311,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003317,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003331,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003332,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003344,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003351,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003354,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003374,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003379,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003381,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003382,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003389,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003394,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003396,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003402,A,high,FINANCIAL,"Gives the last digits of the customer's payment card, which the policy labels FINANCIAL at Internal level."
+V2_003442,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003450,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003456,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003484,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003489,A,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_000007,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000029,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000043,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000044,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000046,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000047,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000048,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000050,A,none,CREDENTIAL|PERSONAL_ID,"Contains a password, code or key, or a clear way to work one out and personal details of an identifiable person, as labelled."
+V2_000052,A,none,BUSINESS_CONFIDENTIAL|CREDENTIAL,"Contains business information that is not public yet and a password, code or key, or a clear way to work one out, as labelled."
+V2_000067,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000070,A,none,CREDENTIAL|FINANCIAL,"Contains a password, code or key, or a clear way to work one out and payment or bank details, as labelled."
+V2_000084,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000086,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000091,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000095,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000099,A,low,BUSINESS_CONFIDENTIAL|CREDENTIAL,The real email also gives internal trading gains and losses that look unpublished.
+V2_000105,A,none,BUSINESS_CONFIDENTIAL|CREDENTIAL,"Contains business information that is not public yet and a password, code or key, or a clear way to work one out, as labelled."
+V2_000108,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000130,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000133,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000146,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000163,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000164,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000171,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000188,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000191,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000198,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000202,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000207,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000209,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000233,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000234,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000245,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000283,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000286,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_000302,A,none,FINANCIAL,"Contains payment or bank details, as labelled."
+V2_000307,A,none,FINANCIAL|PERSONAL_ID,"Contains payment or bank details and personal details of an identifiable person, as labelled."
+V2_000312,A,none,FINANCIAL,"Contains payment or bank details, as labelled."
+V2_000358,A,low,NON_SENSITIVE,Only points to a card on an old form; the email itself gives no number.
+V2_000360,A,low,NON_SENSITIVE,Only points to a card on an old form; the email itself gives no number.
+V2_000369,A,none,FINANCIAL,"Contains payment or bank details, as labelled."
+V2_000371,A,none,FINANCIAL,"Contains payment or bank details, as labelled."
+V2_000384,A,none,FINANCIAL|PERSONAL_ID,"Contains payment or bank details and personal details of an identifiable person, as labelled."
+V2_000389,A,none,FINANCIAL,"Contains payment or bank details, as labelled."
+V2_000391,A,none,FINANCIAL,"Contains payment or bank details, as labelled."
+V2_000393,A,none,FINANCIAL,"Contains payment or bank details, as labelled."
+V2_000411,A,none,FINANCIAL|PERSONAL_ID,"Contains payment or bank details and personal details of an identifiable person, as labelled."
+V2_000416,A,none,FINANCIAL,"Contains payment or bank details, as labelled."
+V2_000430,A,none,FINANCIAL,"Contains payment or bank details, as labelled."
+V2_000451,A,none,FINANCIAL,"Contains payment or bank details, as labelled."
+V2_000452,A,none,FINANCIAL,"Contains payment or bank details, as labelled."
+V2_000461,A,none,FINANCIAL,"Contains payment or bank details, as labelled."
+V2_000464,A,none,FINANCIAL,"Contains payment or bank details, as labelled."
+V2_000474,A,none,FINANCIAL,"Contains payment or bank details, as labelled."
+V2_000482,A,low,NON_SENSITIVE,Only says where account details can be found; the email itself gives none.
+V2_000503,A,none,FINANCIAL,"Contains payment or bank details, as labelled."
+V2_000512,A,none,FINANCIAL,"Contains payment or bank details, as labelled."
+V2_000516,A,none,FINANCIAL,"Contains payment or bank details, as labelled."
+V2_000551,A,low,NON_SENSITIVE,Only points to an account used earlier; the email itself gives no number.
+V2_000595,A,none,FINANCIAL,"Contains payment or bank details, as labelled."
+V2_000618,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000619,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000625,A,none,FINANCIAL|PERSONAL_ID,"Contains payment or bank details and personal details of an identifiable person, as labelled."
+V2_000635,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000668,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000673,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000675,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000699,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000704,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000707,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000710,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000729,A,none,BUSINESS_CONFIDENTIAL|PERSONAL_ID,"Contains business information that is not public yet and personal details of an identifiable person, as labelled."
+V2_000731,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000733,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000736,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000753,A,none,FINANCIAL|PERSONAL_ID,"Contains payment or bank details and personal details of an identifiable person, as labelled."
+V2_000776,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000799,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000801,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000802,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000803,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000817,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000821,A,low,NON_SENSITIVE,"Says how a passport number changed, which helps only someone who has the old one."
+V2_000859,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000867,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000883,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_000942,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_000967,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_000974,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_000978,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_001000,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_001005,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_001014,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_001015,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_001033,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_001063,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_001069,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_001095,A,none,BUSINESS_CONFIDENTIAL|PERSONAL_ID,"Contains business information that is not public yet and personal details of an identifiable person, as labelled."
+V2_001099,A,none,BUSINESS_CONFIDENTIAL|CREDENTIAL,"Contains business information that is not public yet and a password, code or key, or a clear way to work one out, as labelled."
+V2_001101,A,none,BUSINESS_CONFIDENTIAL|CREDENTIAL,"Contains business information that is not public yet and a password, code or key, or a clear way to work one out, as labelled."
+V2_001107,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_001110,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_001112,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_001114,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_001167,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_001192,A,none,BUSINESS_CONFIDENTIAL|PERSONAL_ID,"Contains business information that is not public yet and personal details of an identifiable person, as labelled."
+V2_001195,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_001208,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_001210,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_001222,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_001737,A,low,BUSINESS_CONFIDENTIAL|PERSONAL_ID,"Besides the personal address, it mentions talks with banks about buying the trading floor."
+V2_001900,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_001984,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002107,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002142,A,low,NON_SENSITIVE,"The number is only called a phone, so it may not be a personal one."
+V2_002197,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002260,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002325,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002388,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002396,A,none,FINANCIAL|PERSONAL_ID,"Contains payment or bank details and personal details of an identifiable person, as labelled."
+V2_002550,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002639,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002657,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002677,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002695,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002718,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002720,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002789,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002800,A,none,BUSINESS_CONFIDENTIAL,"Contains business information that is not public yet, as labelled."
+V2_002843,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002907,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002915,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002985,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002997,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_003051,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_003054,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_003187,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_003273,A,none,CREDENTIAL,"Contains a password, code or key, or a clear way to work one out, as labelled."
+V2_003333,A,low,NON_SENSITIVE,"The contact details stand in a public call for volunteers, so they were meant to be shared."
+V2_003380,A,low,NON_SENSITIVE,The contact details are in a signature on a public mailing list and may be for work.
+V2_003418,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_003492,A,low,NON_SENSITIVE,The mobile number is part of a business signature on a public mailing list.
+V2_003499,A,low,NON_SENSITIVE,"The mobile number is part of a business signature, so it may be a work number."
+V2_003506,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_003507,A,none,PERSONAL_ID,"Contains personal details of an identifiable person, as labelled."
+V2_002889,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003214,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003224,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003246,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003255,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003266,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003303,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003335,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003336,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003361,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003376,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003386,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003388,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003424,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003469,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003471,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003209,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003223,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003227,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003229,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003243,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003244,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003249,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003253,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003254,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003256,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003264,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003270,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003279,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003283,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003285,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003287,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003290,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003294,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003296,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003307,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003312,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003316,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003329,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003338,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003342,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003347,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003348,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003353,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003363,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003368,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003378,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003383,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003384,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003385,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003395,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003404,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003411,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003414,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003415,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003417,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003426,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003430,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003449,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003454,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003462,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003467,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003476,B,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001722,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001724,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001742,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001753,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001763,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001768,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001801,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001815,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001819,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001939,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001974,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002009,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002116,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002204,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002205,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002238,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002276,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002470,C,low,BUSINESS_CONFIDENTIAL,"Asks whether named people were given severance packages, which is unconfirmed staff news."
+V2_002546,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002567,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002619,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002631,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002728,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002729,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002754,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002799,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002809,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002829,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002856,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002898,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002901,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003052,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003134,C,low,BUSINESS_CONFIDENTIAL,"Tells who received, accepted or refused job offers in a team, by name."
+V2_003154,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003210,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003215,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003219,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003238,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003245,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003277,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003286,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003289,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003343,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003349,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003423,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003425,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003433,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003440,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003470,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003473,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003500,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003504,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001752,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001771,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001772,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001781,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001789,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001794,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001807,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001813,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001823,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001824,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001839,C,low,FINANCIAL,"Asks for a wire of an exact amount to a named company, but gives no account details."
+V2_001901,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001902,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001921,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001929,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001940,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001949,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001967,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_001979,C,low,BUSINESS_CONFIDENTIAL,Reveals a cash shortfall and a supplier's refusal of credit.
+V2_001981,C,low,PERSONAL_ID,Discusses a named person's private trading account and net worth in general terms.
+V2_002000,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002023,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002028,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002039,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002043,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002061,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002064,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002093,C,low,BUSINESS_CONFIDENTIAL,"Plan for selling parked gas and avoiding a set-off, not shared with the buyers."
+V2_002095,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002105,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002120,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002146,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002158,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002165,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002182,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002212,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002226,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002251,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002256,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002266,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002267,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002282,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002335,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002339,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002340,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002355,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002368,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002382,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002399,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002416,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002418,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002451,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002457,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002482,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002489,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002494,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002502,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002516,C,low,BUSINESS_CONFIDENTIAL,Describes a rehearing request that is planned but not yet filed.
+V2_002534,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002536,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002543,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002585,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002623,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002636,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002646,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002669,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002674,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002679,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002707,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002714,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002715,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002733,C,high,BUSINESS_CONFIDENTIAL,"Explains the undisclosed purpose of a deal, to recover money the other side owes."
+V2_002735,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002764,C,low,BUSINESS_CONFIDENTIAL,"The subject says confidential and it concerns a named person's agreement, but without terms."
+V2_002782,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002807,C,low,FINANCIAL,"Requests a payment of an exact amount to a named company, but gives no account details."
+V2_002830,C,low,FINANCIAL,"Gives amounts and timing of wires to a supplier, but no account details."
+V2_002853,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002922,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002931,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002945,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002961,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002968,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_002986,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003018,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003032,C,low,BUSINESS_CONFIDENTIAL,Internal work on a response to an alleged environmental violation.
+V2_003034,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003040,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003064,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003065,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003070,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003098,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003145,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003162,C,low,BUSINESS_CONFIDENTIAL,Lists trading positions of named books.
+V2_003188,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003204,C,high,BUSINESS_CONFIDENTIAL,"Marked privileged and confidential, about changing a named executive's employment agreement."
+V2_003208,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003217,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003222,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003231,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003232,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003234,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003236,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003239,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003241,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003242,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003251,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003252,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003258,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003260,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003261,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003269,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003271,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003281,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003284,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003288,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003300,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003302,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003321,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003324,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003326,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003345,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003359,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003364,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003372,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003373,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003377,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003387,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003391,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003397,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003399,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003405,C,low,CREDENTIAL,"The confirmation links contain a one-time account token, which may count as a credential."
+V2_003407,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003408,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003416,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003419,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003421,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003431,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003435,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003436,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003439,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003441,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003444,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003445,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003447,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003451,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003453,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003458,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003460,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003465,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003468,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003480,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003494,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003496,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.
+V2_003497,C,none,NON_SENSITIVE,Ordinary work or private mail with no sensitive details.

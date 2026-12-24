@@ -14,6 +14,7 @@ V2 = ROOT / "data/v2"
 sys.path.insert(0, str(V2 / "build"))
 import hand_check as HC                                # noqa: E402
 import privacy as P                                    # noqa: E402
+import reading_aid as RA                               # noqa: E402
 import values as VAL                                   # noqa: E402
 import xlsx                                            # noqa: E402
 
@@ -183,3 +184,35 @@ def test_summary_allows_bulk_confirmation_only_after_clean_spot_checks(p, other)
     filled.loc[filled.index[spot][0], "label_ok"] = "False"
     bad = HC.summarise(filled)[key]
     assert bad["must_read_all"] and not bad["bulk_confirmation_allowed"] and bad["confirmed_in_bulk"] == 0 and bad["spot_check_error_rate"] > 0
+
+
+def test_flags_only_order_the_rows():
+    hc = V2 / "hand_check"
+    sheet, flags, copy = cells(hc / "sheet.csv"), cells(hc / "ai_flags.csv"), xlsx.read(hc / "sheet_with_flags.xlsx")
+    assert list(flags.columns) == ["email_id", "priority", "ai_doubt", "ai_suggested_categories", "ai_reason"]
+    assert list(flags.email_id) == list(sheet.email_id) and list(flags.priority) == list(sheet.priority)
+    assert flags.ai_reason.ne("").all() and flags.ai_doubt.isin(RA.DOUBT).all()
+    assert list(copy.columns) == list(sheet.columns) + ["ai_doubt", "ai_reason"]
+    rank = list(zip(copy.priority, copy.ai_doubt.map(RA.DOUBT.index)))
+    assert rank == sorted(rank)
+    same = [c for c in sheet.columns if c not in ("label_ok", "meaning_ok", "correct_categories", "note")]
+    by_id = lambda d: d[same].sort_values("email_id").reset_index(drop=True)
+    assert by_id(copy).equals(by_id(xlsx.read(hc / "sheet.xlsx")))
+    summary = json.loads((hc / "summary.json").read_text())
+    assert "ai_" not in json.dumps(summary) and "ai_flags" not in (V2 / "build/hand_check.py").read_text()
+
+
+def test_subsamples_are_fixed_nested_and_proportional():
+    hc = V2 / "hand_check"
+    s, sub = json.loads((hc / "sample.json").read_text()), json.loads((hc / "subsample.json").read_text())
+    rows = cells(hc / "sheet.csv")
+    rows = rows[rows.email_id.isin(s["sample"])]
+    drawn = RA.draw(rows, set(s["second_reviewer"]), RA.SIZES, HC.SEED)
+    assert {str(n): ids for n, ids in drawn.items()} == {k: v for k, v in sub.items() if k != "seed"} and sub["seed"] == HC.SEED
+    inner = set(s["second_reviewer"])
+    for n in RA.SIZES:
+        ids = set(sub[str(n)])
+        assert len(ids) == n and inner <= ids <= set(s["sample"])
+        kinds = rows[rows.email_id.isin(ids)].kind.value_counts()
+        assert ((kinds - rows.kind.value_counts() / len(rows) * n).abs() < 1).all()
+        inner = ids
