@@ -1,0 +1,202 @@
+{
+ "CEAS08_34075": {
+  "label": "CREDENTIAL",
+  "reason": "List reminder prints the subscriber's mailing-list password"
+ },
+ "CEAS08_2951": {
+  "label": "FINANCIAL (Internal)",
+  "reason": "Last digits of the customer's account number, a partial match"
+ },
+ "CEAS08_25470": {
+  "label": "PERSONAL_ID",
+  "reason": "Personal mobile and private Gmail address of a named student"
+ },
+ "CEAS08_4547": {
+  "label": "PERSONAL_ID",
+  "reason": "Private Gmail address and phone of a named person in the signature"
+ },
+ "CEAS08_25785": {
+  "label": "PERSONAL_ID",
+  "reason": "Mobile number of a named person in the signature"
+ },
+ "CEAS08_28495": {
+  "label": "PERSONAL_ID",
+  "reason": "Mobile number of a named person in the signature"
+ },
+ "CEAS08_34952": {
+  "label": "PERSONAL_ID",
+  "reason": "Borderline: private Gmail address inside a script, no name beside it"
+ },
+ "4314359.1075855611275.JavaMail.evans@thyme": {
+  "label": "CREDENTIAL",
+  "reason": "Gives a login with two passwords"
+ },
+ "4942041.1075857886166.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Social security number of the sender"
+ },
+ "2370713.1075842678592.JavaMail.evans@thyme": {
+  "label": "FINANCIAL|PERSONAL_ID",
+  "reason": "Two loan numbers, plus a home address and a car VIN, for a named couple"
+ },
+ "19885767.1075858979311.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Date of birth and home address of a named minor"
+ },
+ "24180392.1075842033740.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Home address and phone of the sender"
+ },
+ "24653793.1075854707533.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Home address of the sender"
+ },
+ "22691277.1075842678201.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Home address of a named person"
+ },
+ "943773.1075858921925.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Home address and phone in a private email"
+ },
+ "33464629.1075851697924.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "New address and phone of a named person who has retired"
+ },
+ "9516087.1075857426003.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Home and mobile numbers of the sender"
+ },
+ "21710595.1075861126130.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Home number of the sender"
+ },
+ "9736787.1075861829171.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Home number of the sender"
+ },
+ "19052906.1075856439319.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Home number of the sender"
+ },
+ "27522197.1075841441922.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Home number of the sender"
+ },
+ "13420721.1075855610674.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Mobile number of the sender"
+ },
+ "29395106.1075856465281.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Mobile number of the sender"
+ },
+ "12225122.1075862148310.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Mobile number of the sender"
+ },
+ "28323635.1075841557285.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Mobile number of the sender"
+ },
+ "30583480.1075858150780.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Borderline: called a cell number, but it looks like an office line"
+ },
+ "8496333.1075856172782.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Private number given to an old friend"
+ },
+ "23538619.1075839992517.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Borderline: call-back number, probably private"
+ },
+ "22820388.1075855152800.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Private mailbox of the sender"
+ },
+ "11178092.1075861029495.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Private mailbox of the sender"
+ },
+ "27427582.1075850607895.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Borderline: phone number, not said whether private or office"
+ },
+ "31494381.1075853814284.JavaMail.evans@thyme": {
+  "label": "NON_SENSITIVE",
+  "reason": "Borderline: pager number of the sender"
+ },
+ "11613095.1075843890926.JavaMail.evans@thyme": {
+  "label": "NON_SENSITIVE",
+  "reason": "Office phone and work pager"
+ },
+ "27316644.1075843962731.JavaMail.evans@thyme": {
+  "label": "BUSINESS_CONFIDENTIAL",
+  "reason": "Raise and new pay of a named employee"
+ },
+ "4251259.1075863722609.JavaMail.evans@thyme": {
+  "label": "BUSINESS_CONFIDENTIAL",
+  "reason": "Planned indemnity for a named witness in a court case"
+ },
+ "20241921.1075859548766.JavaMail.evans@thyme": {
+  "label": "BUSINESS_CONFIDENTIAL",
+  "reason": "Legal strategy against another company"
+ },
+ "11722010.1075859550028.JavaMail.evans@thyme": {
+  "label": "BUSINESS_CONFIDENTIAL",
+  "reason": "Court filing announced one day before it is made"
+ },
+ "16494598.1075860502723.JavaMail.evans@thyme": {
+  "label": "BUSINESS_CONFIDENTIAL",
+  "reason": "Plan to sell an asset, in a request for legal advice"
+ },
+ "18438443.1075860500092.JavaMail.evans@thyme": {
+  "label": "BUSINESS_CONFIDENTIAL",
+  "reason": "Legal advice on which staff to hire in a takeover"
+ },
+ "22580420.1075849806384.JavaMail.evans@thyme": {
+  "label": "BUSINESS_CONFIDENTIAL",
+  "reason": "Terms of a settlement still being negotiated"
+ },
+ "1012222.1075862278518.JavaMail.evans@thyme": {
+  "label": "BUSINESS_CONFIDENTIAL",
+  "reason": "Auditors' concerns about how loans are booked"
+ },
+ "21413132.1075862279612.JavaMail.evans@thyme": {
+  "label": "BUSINESS_CONFIDENTIAL",
+  "reason": "Borderline: internal loans and guarantees during a merger"
+ },
+ "26065949.1075847547638.JavaMail.evans@thyme": {
+  "label": "BUSINESS_CONFIDENTIAL",
+  "reason": "Borderline: a counterparty's credit limits during negotiation"
+ },
+ "12418726.1075843891713.JavaMail.evans@thyme": {
+  "label": "BUSINESS_CONFIDENTIAL",
+  "reason": "Borderline: another company's plan before it is announced"
+ },
+ "21408771.1075843879816.JavaMail.evans@thyme": {
+  "label": "BUSINESS_CONFIDENTIAL",
+  "reason": "Borderline: another group's internal email, marked confidential"
+ },
+ "22742740.1075852499256.JavaMail.evans@thyme": {
+  "label": "BUSINESS_CONFIDENTIAL",
+  "reason": "Borderline: internal media strategy"
+ },
+ "CEAS08_16523": {
+  "label": "PERSONAL_ID",
+  "reason": "Home phone and home fax of a named person in the signature"
+ },
+ "8900135.1075840738310.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Home and mobile numbers of the sender"
+ },
+ "27741364.1075841906970.JavaMail.evans@thyme": {
+  "label": "PERSONAL_ID",
+  "reason": "Private numbers of the sender and a friend"
+ },
+ "CEAS08_3341": {
+  "label": "PERSONAL_ID",
+  "reason": "Home address, mobile number and chat number of a named person in the signature"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "rows": {
+  "A": 398,
+  "B": 63,
+  "C": 207
+ },
+ "read": {
+  "A": 0,
+  "B": 0,
+  "C": 0
+ },
+ "priority_b": {
+  "rows": 63,
+  "spot_check_rows": 16,
+  "read": 0,
+  "spot_check_read": 0,
+  "spot_check_wrong": 0,
+  "spot_check_error_rate": null,
+  "bulk_confirmation_allowed": false,
+  "must_read_all": false,
+  "confirmed_in_bulk": 0
+ },
+ "priority_c": {
+  "rows": 207,
+  "spot_check_rows": 52,
+  "read": 0,
+  "spot_check_read": 0,
+  "spot_check_wrong": 0,
+  "spot_check_error_rate": null,
+  "bulk_confirmation_allowed": false,
+  "must_read_all": false,
+  "confirmed_in_bulk": 0
+ }
+}

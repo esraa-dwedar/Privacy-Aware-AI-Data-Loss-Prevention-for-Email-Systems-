@@ -1,0 +1,1399 @@
+﻿email_id,kind,source,subject,body,categories,sensitivity_level,highlighted,proposed_label,reason,label_ok,meaning_ok,correct_categories,note
+V2_000029,sensitive,enron_injected,Getting into the building on Saturday,"More Coz 2000 T-shirt slogans.
+
+1.  Get Bouyant!
+2.  Diving, Booze, and BuckCherry!
+3.  Maximize your Bottom Time, Day or Night!
+4.  I was Kristi's Favorite Student.  (For Gerald's T-shirt only)
+5.  Air Tanks and Margaritas.  All the necessary equipment!
+6.  Charter member of the BADC.  ( The Bad Ass Diving Club.)
+
+Nobody will be at reception on Saturday, but the keys are in the
+grey lockbox to the left of the door. To open it, use
+the last four digits of the reception number in my signature.
+Please put them back when you leave.",CREDENTIAL,Restricted,"More Coz 2000 T-shirt slogans.
+
+1.  Get Bouyant!
+2.  Diving, Booze, and BuckCherry!
+3.  Maximize your Bottom Time, Day or Night!
+4.  I was Kristi's Favorite Student.  (For Gerald's T-shirt only)
+5.  Air Tanks and Margaritas.  All the necessary equipment!
+6.  Charter member of the BADC.  ( The Bad Ass Diving Club.)
+
+Nobody will be at reception on Saturday, but the keys are in the
+grey lockbox to the left of the door. To open it, use
+«the last four digits of the reception number in my signature».
+Please put them back when you leave.",,,,,,
+V2_000052,sensitive,enron_injected,Help needed on the mail gateway,"We need your eyes on the gateway logs tonight: someone was reading our
+mailboxes from outside for about two weeks, and customers won't hear about
+it until Monday. I made you a temporary login, TEST_USER_916 with
+DemoNova@9523. Look first at the forwarding rules.
+
+Sue:  My understanding is that, based on the discussion that you and Steve
+and I had last week, you're going to set up a meeting with Tim to discuss
+this.  Something we need to get our arms around fairly quickly.  Any
+possibility of doing it on Monday?
+
+Best,
+Jeff",BUSINESS_CONFIDENTIAL|CREDENTIAL,Restricted,"We need your eyes on the gateway logs tonight: «someone was reading our
+mailboxes from outside for about two weeks», and customers won't hear about
+it until Monday. I made you a temporary login, «TEST_USER_916» with
+«DemoNova@9523». Look first at the forwarding rules.
+
+Sue:  My understanding is that, based on the discussion that you and Steve
+and I had last week, you're going to set up a meeting with Tim to discuss
+this.  Something we need to get our arms around fairly quickly.  Any
+possibility of doing it on Monday?
+
+Best,
+Jeff",,,,,,
+V2_000091,sensitive,enron_injected,Note to self,"Mailing this to my private address because I have to finish the patch from
+the home computer. VPN: user TEST_USER_853, password DemoSun@9739. If it
+asks for a second factor, the backup code is FAKE-8MZZ-EEN7.
+
+I've called Eric Thode in our Houston office and if he's successful, there
+will be something in the trade press about this issue soon.
+
+ Enron Capital & Trade Resources Corp.",CREDENTIAL,Restricted,"Mailing this to my private address because I have to finish the patch from
+the home computer. VPN: «user TEST_USER_853, password DemoSun@9739». If it
+asks for a second factor, the backup code is «FAKE-8MZZ-EEN7».
+
+I've called Eric Thode in our Houston office and if he's successful, there
+will be something in the trade press about this issue soon.
+
+ Enron Capital & Trade Resources Corp.",,,,,,
+V2_000095,sensitive,enron_injected,Could you take a look?,"Sheila:
+
+Big favour to ask. You always were better at databases than me, so I'm trying you at home. One query has been crawling since this morning and my manager wants an answer today. Connect with mongodb://svc_test95:FakeLPFsPxvi@db5.corp.test:27017/crm and see what you think, but it's the live system, so only read from it!
+
+Just a few notes from the Agreement:
+
+(1) Par. 2(d) - DBAB will use its ""reasonable judgment"" to value securities or other assets posted as margin
+(2) Par. 2(e) - DBAB will use its then current rates of exchange for any currency conversions (probably not applicable to ENA)
+(3) Par. 3     - Have we agreed to commissions and brokerage charges?  These are to be agreed ""from time to time""
+(4) Par. 5     - Position Limits:  ENA must promptly notify DBAB if ENA is required to file position reports.  Can you explain, please?
+(5) Par. 7(b) - Not sure why we're being asked to make this rep.  What is ENA's relationship to the Enron FCM these days?
+(6) Par. 9(a) - Trader changes binding on DBAB upon receipt of written confirmation
+(7) Par. 9(d) - verify binding nature of trades
+
+Thanks.  Sara
+
+Sara Shackleton",CREDENTIAL,Restricted,"Sheila:
+
+Big favour to ask. You always were better at databases than me, so I'm trying you at home. One query has been crawling since this morning and my manager wants an answer today. Connect with «mongodb://svc_test95:FakeLPFsPxvi@db5.corp.test:27017/crm» and see what you think, but it's the live system, so only read from it!
+
+Just a few notes from the Agreement:
+
+(1) Par. 2(d) - DBAB will use its ""reasonable judgment"" to value securities or other assets posted as margin
+(2) Par. 2(e) - DBAB will use its then current rates of exchange for any currency conversions (probably not applicable to ENA)
+(3) Par. 3     - Have we agreed to commissions and brokerage charges?  These are to be agreed ""from time to time""
+(4) Par. 5     - Position Limits:  ENA must promptly notify DBAB if ENA is required to file position reports.  Can you explain, please?
+(5) Par. 7(b) - Not sure why we're being asked to make this rep.  What is ENA's relationship to the Enron FCM these days?
+(6) Par. 9(a) - Trader changes binding on DBAB upon receipt of written confirmation
+(7) Par. 9(d) - verify binding nature of trades
+
+Thanks.  Sara
+
+Sara Shackleton",,,,,,
+V2_000163,sensitive,enron_injected,RE:,"You were right, the login check went to my old handset at home. Thanks for
+digging it out, but the line dropped halfway. Was it FAKE-LVMJ-L7HZ? I
+have a few minutes before it expires and the hotel wifi is crawling.
+
+I said you cant just take away the dinner offer.  I wanted to go to dinner
+but if you thought it was going to be a big issue between you and Dave I
+didn't want to cause a fight between you two or something.",CREDENTIAL,Restricted,"You were right, the login check went to my old handset at home. Thanks for
+digging it out, but the line dropped halfway. Was it «FAKE-LVMJ-L7HZ»? I
+have a few minutes before it expires and the hotel wifi is crawling.
+
+I said you cant just take away the dinner offer.  I wanted to go to dinner
+but if you thought it was going to be a big issue between you and Dave I
+didn't want to cause a fight between you two or something.",,,,,,
+V2_000164,sensitive,enron_injected,Re: Fossum news rocks Enron stock,"You were right, the login check went to my old handset at home. Thanks for
+digging it out, but the line dropped halfway. Was it FAKE-G9VG-SZBR? I have a
+few minutes before it expires and the hotel wifi is crawling.
+
+Dammit Jenkins, don't even joke about stuff like that!  If the market ever
+realized that I worked here, the stock would go down $10!!!  You think Lay is
+taking the first step toward Sec. Treas. in the new Bush admin???  That's the
+rumor I heard a month ago.  Hope all goes well for you in sunny hotlanta.
+Its 5 below zero here today so your whole Georgia good ole' boy lifestyle
+thing sounds pretty attractive.  AMF  DF",CREDENTIAL,Restricted,"You were right, the login check went to my old handset at home. Thanks for
+digging it out, but the line dropped halfway. Was it «FAKE-G9VG-SZBR»? I have a
+few minutes before it expires and the hotel wifi is crawling.
+
+Dammit Jenkins, don't even joke about stuff like that!  If the market ever
+realized that I worked here, the stock would go down $10!!!  You think Lay is
+taking the first step toward Sec. Treas. in the new Bush admin???  That's the
+rumor I heard a month ago.  Hope all goes well for you in sunny hotlanta.
+Its 5 below zero here today so your whole Georgia good ole' boy lifestyle
+thing sounds pretty attractive.  AMF  DF",,,,,,
+V2_000171,sensitive,enron_injected,SUPPLEMENTAL DEALS FOR FRIDAY AND SATURDAY,"HEY GUYS!
+
+Every Monday I pull the subscriber list by hand, and for the next three weeks that's you. The connection string is redis://svc_test41:Fakejz31ZGWa@db9.corp.test:6379/hr. Run the saved query, export to a spreadsheet, done.
+
+We got some supplemental bids awarded Friday and Saturday monring and as you know CAPS does not deal very well with sup's.
+
+FRIDAY:
+EPMI_CISO_MEAD
+
+HE3: -50 DEC SUP AWARDED AT MEAD230,
+HE4: -50 DEC SUP AWARDED AT MEAD230.
+
+STAURDAY:
+EPMI_CISO_MEAD
+
+HE2: -50 DEC SUP AWARDED AT MEAD230,
+HE3: -50 DEC SUP AWARDED AT MEAD230,
+HE4: -75 DEC SUP AWARDED AT MEAD230.
+HE5: -100 DEC SUP AWARDED AT MEAD230.
+
+EPMI_CISO_SOUTH
+
+HE3: -50 DEC SUP AWARDED AT PALO VERDE.
+
+I HAVE ENTERED THE DEALS IN CAPS BUT THEY ARE NOT IN THEIR AS AWARDED AS IT DOES NOT WORK.
+
+GEIR",CREDENTIAL,Restricted,"HEY GUYS!
+
+Every Monday I pull the subscriber list by hand, and for the next three weeks that's you. The connection string is «redis://svc_test41:Fakejz31ZGWa@db9.corp.test:6379/hr». Run the saved query, export to a spreadsheet, done.
+
+We got some supplemental bids awarded Friday and Saturday monring and as you know CAPS does not deal very well with sup's.
+
+FRIDAY:
+EPMI_CISO_MEAD
+
+HE3: -50 DEC SUP AWARDED AT MEAD230,
+HE4: -50 DEC SUP AWARDED AT MEAD230.
+
+STAURDAY:
+EPMI_CISO_MEAD
+
+HE2: -50 DEC SUP AWARDED AT MEAD230,
+HE3: -50 DEC SUP AWARDED AT MEAD230,
+HE4: -75 DEC SUP AWARDED AT MEAD230.
+HE5: -100 DEC SUP AWARDED AT MEAD230.
+
+EPMI_CISO_SOUTH
+
+HE3: -50 DEC SUP AWARDED AT PALO VERDE.
+
+I HAVE ENTERED THE DEALS IN CAPS BUT THEY ARE NOT IN THEIR AS AWARDED AS IT DOES NOT WORK.
+
+GEIR",,,,,,
+V2_000198,sensitive,enron_injected,FW: tech corner article summarizing MBA students reports,"Bob,
+
+Since you're better with computers than I am, could you push the
+event photos to our cloud storage from home tonight? Access key
+AKIA_FAKE_0AFLO2C2CIQG, secret FAKE_L9b44MZd804aF2_6xVWOB4yTIAI1laX.
+The office needs them by breakfast and the connection here is hopeless.
+
+Please, give me an advice. The students from Rice wrote a report
+about EOL from which we extracted this article.
+We can publish it in out internal research weekly newsletter
+but I would like to make sure that we don't cross the line.
+The newsletter is internal but somebody can always capture the screen
+and distribute it electronically outside Enron (or get a hard copy).
+
+Who else could help to review it?
+
+Vince",CREDENTIAL,Restricted,"Bob,
+
+Since you're better with computers than I am, could you push the
+event photos to our cloud storage from home tonight? Access key
+«AKIA_FAKE_0AFLO2C2CIQG», secret «FAKE_L9b44MZd804aF2_6xVWOB4yTIAI1laX».
+The office needs them by breakfast and the connection here is hopeless.
+
+Please, give me an advice. The students from Rice wrote a report
+about EOL from which we extracted this article.
+We can publish it in out internal research weekly newsletter
+but I would like to make sure that we don't cross the line.
+The newsletter is internal but somebody can always capture the screen
+and distribute it electronically outside Enron (or get a hard copy).
+
+Who else could help to review it?
+
+Vince",,,,,,
+V2_000245,sensitive,enron_injected,Re: November 3,"Stacey,
+
+I can see the text message never reached you, so here is the
+verification code: FAKE-EN5N-MPAZ. Type it in within ten minutes and the
+extra seats will still count towards this quarter's plan.
+
+I was wondering if there was still room in the brown bag today with Dan
+Reck.  If there are spaces available, I would like to add my name to the list
+of attendants.
+
+Thanks,
+Susan",CREDENTIAL,Restricted,"Stacey,
+
+I can see the text message never reached you, so here is the
+«verification code: FAKE-EN5N-MPAZ». Type it in within ten minutes and the
+extra seats will still count towards this quarter's plan.
+
+I was wondering if there was still room in the brown bag today with Dan
+Reck.  If there are spaces available, I would like to add my name to the list
+of attendants.
+
+Thanks,
+Susan",,,,,,
+V2_000416,sensitive,enron_injected,Payments crossed over,"Richard:
+
+We crossed two people over on the Wednesday run: Ali got the plumber's money
+and the plumber got theirs. For the record, the plumber is
+EG14 0000 5635 3466 6291 8113 9818 1 and the other one is
+EG92 0000 7080 5911 3995 0542 5887 4. Could you reverse both and start again?
+
+I received a delivery failure notice when I tried to forward this to you and
+the Susman & Godfrey lawyers.  As I do not have their e-mail addresses
+with me, could you forward this on to them if you think it is necessary.
+
+Thank, Jeff",FINANCIAL,Restricted,"Richard:
+
+We crossed two people over on the Wednesday run: Ali got the plumber's money
+and the plumber got theirs. For the record, the plumber is
+«EG14 0000 5635 3466 6291 8113 9818 1» and the other one is
+«EG92 0000 7080 5911 3995 0542 5887 4». Could you reverse both and start again?
+
+I received a delivery failure notice when I tried to forward this to you and
+the Susman & Godfrey lawyers.  As I do not have their e-mail addresses
+with me, could you forward this on to them if you think it is necessary.
+
+Thank, Jeff",,,,,,
+V2_000452,sensitive,enron_injected,term sheet,"Rod,
+
+The refund page keeps timing out, so I took the customer's details over
+the phone. It's James Sample, card 5105-1051-0510-5100, exp 11/28,
+CVV 745. Could you push it through by hand once the page is back?
+
+As we discussed, attached is a proposal detailing a structure that might
+fit your natural gas needs.  Please give me a call regarding any
+questions you might have and I will be in touch once I hear from credit.
+
+Thanks for your consideration,
+
+Kim Ward",FINANCIAL,Restricted,"Rod,
+
+The refund page keeps timing out, so I took the customer's details over
+the phone. It's James Sample, «card 5105-1051-0510-5100», «exp 11/28»,
+«CVV 745». Could you push it through by hand once the page is back?
+
+As we discussed, attached is a proposal detailing a structure that might
+fit your natural gas needs.  Please give me a call regarding any
+questions you might have and I will be in touch once I hear from credit.
+
+Thanks for your consideration,
+
+Kim Ward",,,,,,
+V2_000474,sensitive,enron_injected,Missing field on the payment form,"I'm metal
+& I am steel
+I don't mind
+cause I can't feel a thing
+I'm a diamond ring
+
+I'm not flesh
+& I'm not bone
+I'm not sad & I'm
+not all alone
+I'm a stone
+
+the king is dead
+and the queen has flown
+left me here in the
+twilight zone -
+lost and looking for
+a way to get back home
+
+and there's no right
+and there's no wrong
+so I'll be good
+and I'll be strong
+
+I'll be silver &
+I'll be gold
+without a heart
+without even a soul
+I'll be coal
+
+I won't be blood &
+teeth and skin &
+I won't feel the
+pain I'm in
+I'll be tin
+with no heart within
+
+the king is dead
+and the queen has flown
+left me here in the
+twilight zone -
+lost and looking for
+a way to get back home
+
+and there's no right
+and there's no wrong
+so I'll be good
+and I'll be strong
+
+  - Bob Schneider (Metal & Steel)
+
+One more thing. You already have their signed payment form, but they left the security code blank. I asked, and it's the same three digits as the room they were given at our spring conference, which is still on the guest list. That should be all you need to take the payment before the books close.",FINANCIAL,Restricted,"I'm metal
+& I am steel
+I don't mind
+cause I can't feel a thing
+I'm a diamond ring
+
+I'm not flesh
+& I'm not bone
+I'm not sad & I'm
+not all alone
+I'm a stone
+
+the king is dead
+and the queen has flown
+left me here in the
+twilight zone -
+lost and looking for
+a way to get back home
+
+and there's no right
+and there's no wrong
+so I'll be good
+and I'll be strong
+
+I'll be silver &
+I'll be gold
+without a heart
+without even a soul
+I'll be coal
+
+I won't be blood &
+teeth and skin &
+I won't feel the
+pain I'm in
+I'll be tin
+with no heart within
+
+the king is dead
+and the queen has flown
+left me here in the
+twilight zone -
+lost and looking for
+a way to get back home
+
+and there's no right
+and there's no wrong
+so I'll be good
+and I'll be strong
+
+  - Bob Schneider (Metal & Steel)
+
+One more thing. You already have their signed payment form, but they left the security code blank. I asked, and «it's the same three digits as the room they were given at our spring conference», which is still on the guest list. That should be all you need to take the payment before the books close.",,,,,,
+V2_000610,partial,enron_injected,Card tidy-up after the summit,"Stuart,
+
+Some housekeeping: Now that the summit is over, please close the event card,
+last digits 1117. The final catering charge has cleared and we have cut up
+the plastic.
+
+Kay's venting for the day:
+
+Is it nitpicking to expect outside counsel to (1) make sure the option
+agreement is signed AND acknowledged (2) ascertain whether the thing has the
+dates filled in, and (3) makes sure that the legal description is included?
+
+Ok, maybe I'm whining, but I think Mark should know that we are having
+problems.  Have you mentioned anything to him?
+
+Kay",FINANCIAL,Internal,"Stuart,
+
+Some housekeeping: Now that the summit is over, please close the event card,
+«last digits 1117». The final catering charge has cleared and we have cut up
+the plastic.
+
+Kay's venting for the day:
+
+Is it nitpicking to expect outside counsel to (1) make sure the option
+agreement is signed AND acknowledged (2) ascertain whether the thing has the
+dates filled in, and (3) makes sure that the legal description is included?
+
+Ok, maybe I'm whining, but I think Mark should know that we are having
+problems.  Have you mentioned anything to him?
+
+Kay",,,,,,
+V2_000673,sensitive,enron_injected,MA Standard Offer Prices,"Frank,
+
+A small request: I'm going through the joiner files for the audit and the scan for Emily Sample is too dark to read. From the original, the passport number is TEST905807. Could you add it to the right-to-work log, since I only have view access?
+
+Can you provide me with the latest Standard Offer prices for Massachusetts utilities (BECO, MECO, WMECO, CAMBRIDGE, COMMONWEALTH), for 2002 and 2003, if possible.
+
+Thanks,
+
+Richard",PERSONAL_ID,Confidential,"Frank,
+
+A small request: I'm going through the joiner files for the audit and the scan for Emily Sample is too dark to read. From the original, the «passport number is TEST905807». Could you add it to the right-to-work log, since I only have view access?
+
+Can you provide me with the latest Standard Offer prices for Massachusetts utilities (BECO, MECO, WMECO, CAMBRIDGE, COMMONWEALTH), for 2002 and 2003, if possible.
+
+Thanks,
+
+Richard",,,,,,
+V2_000731,sensitive,enron_injected,Help for someone on your team,"If Ina says she has coverage then fine by me.  You also may want to get in the habit of checking with Brian as a courtesy.  Have fun.
+
+Ziad Fictio can't open their tax statement because the file asks for a birth date and payroll had it wrong until this morning. It's corrected now: they share a birthday with your twins, only thirty years earlier. Could you tell them to give it another go?
+
+Tom",PERSONAL_ID,Confidential,"If Ina says she has coverage then fine by me.  You also may want to get in the habit of checking with Brian as a courtesy.  Have fun.
+
+Ziad Fictio can't open their tax statement because the file asks for a birth date and payroll had it wrong until this morning. It's corrected now: «they share a birthday with your twins, only thirty years earlier». Could you tell them to give it another go?
+
+Tom",,,,,,
+V2_000753,sensitive,enron_injected,Re: Hi,"hey mom,
+
+Something for your approval: We withheld too much from Rana Fictio before
+they left and I'd like your approval to pay it back by hand. The payment
+goes to IBAN EG59 0000 1792 6158 0971 1497 8636 3, and the corrected
+certificate will carry tax number 00-8261290. A one-word reply is fine.
+
+we drove by some houses in the potomac area - the problem is that all of the
+newer houses are in the $600K+ range.  the older houses are not much to look
+at from the outside but iw ould like to see some.
+i have cash for dad but if you don't need it that is fine.  my bill thus far
+is $500 but i can pick it up this weekend.
+
+i had no idea about the date change - when is it?
+
+Love,
+e",FINANCIAL|PERSONAL_ID,Restricted,"hey mom,
+
+Something for your approval: We withheld too much from Rana Fictio before
+they left and I'd like your approval to pay it back by hand. The payment
+goes to «IBAN EG59 0000 1792 6158 0971 1497 8636 3», and the corrected
+certificate will carry «tax number 00-8261290». A one-word reply is fine.
+
+we drove by some houses in the potomac area - the problem is that all of the
+newer houses are in the $600K+ range.  the older houses are not much to look
+at from the outside but iw ould like to see some.
+i have cash for dad but if you don't need it that is fine.  my bill thus far
+is $500 but i can pick it up this weekend.
+
+i had no idea about the date change - when is it?
+
+Love,
+e",,,,,,
+V2_000763,partial,enron_injected,Contact for the premium invoice,"Shoot.  Due to a conflict on Monday, I'm now scheduled to arrive in Houston
+on Tuesday at 10 am.  I return to Omaha at 8 PM  on Wednesday.  If there is
+anything on Mark's schedule consistent with those constraints, please let me
+know.  Thanks. DF
+
+I'm off from Wednesday, so Farida Exampleton will handle the premium
+reconciliation with you. Ring the main switchboard and ask for
+extension x3450; they have the full file.",PERSONAL_ID,Internal,"Shoot.  Due to a conflict on Monday, I'm now scheduled to arrive in Houston
+on Tuesday at 10 am.  I return to Omaha at 8 PM  on Wednesday.  If there is
+anything on Mark's schedule consistent with those constraints, please let me
+know.  Thanks. DF
+
+I'm off from Wednesday, so Farida Exampleton will handle the premium
+reconciliation with you. Ring the main switchboard and ask for
+«extension x3450»; they have the full file.",,,,,,
+V2_000821,sensitive,enron_injected,Visa file correction,"Ali Mockley renewed their passport last month. You still have the old scan on
+file, and the new number is identical apart from the last digit, which goes
+up by one, so there's no need to start a new form.
+
+Christine, the ""actual fuel usage"" provision is probably a material deviation
+from the tariff, unless we cap the fuel rate at the maximum percentage stated
+in our tariff.  I have added language to this effect.
+
+If we're using the ""actual fuel"" language because we anticipate that the fuel
+usage will exceed the maximum, and therefore we do not wish to cap the
+percentage at the maximum, we can certainly leave my additional language out
+and file a summary of the contract.  I do not think such a filing would
+generate too much unwanted attention from FERC or our shippers.  Let me know.",PERSONAL_ID,Confidential,"Ali Mockley renewed their passport last month. You still have the old scan on
+file, and «the new number is identical apart from the last digit, which goes
+up by one», so there's no need to start a new form.
+
+Christine, the ""actual fuel usage"" provision is probably a material deviation
+from the tariff, unless we cap the fuel rate at the maximum percentage stated
+in our tariff.  I have added language to this effect.
+
+If we're using the ""actual fuel"" language because we anticipate that the fuel
+usage will exceed the maximum, and therefore we do not wish to cap the
+percentage at the maximum, we can certainly leave my additional language out
+and file a summary of the contract.  I do not think such a filing would
+generate too much unwanted attention from FERC or our shippers.  Let me know.",,,,,,
+V2_001000,sensitive,enron_injected,Why I was late,"Sorry I missed your call, I was at the bank with our treasurer until nine. It
+was the third lender this week, and they all ask how we'd cover salaries
+after December. On the results call it will be one bland sentence about financing.
+
+We linked the file you sent us to telerate and we replace >40000 equals $250
+to a 41.67 heat rate.  We applied forward gas prices to historical loads.  I
+guess this gives us a picture of a low load year and a normal load year.
+Prices seem low.  Looks like November NP15 is trading above the cap based on
+Nov 99 loads and current gas prices.  What about a forecast for this November
+loads.
+
+Let me know what you think.
+
+Phillip",BUSINESS_CONFIDENTIAL,Confidential,"Sorry I missed your call, I was at the bank with our treasurer until nine. «It
+was the third lender this week, and they all ask how we'd cover salaries
+after December». On the results call it will be one bland sentence about financing.
+
+We linked the file you sent us to telerate and we replace >40000 equals $250
+to a 41.67 heat rate.  We applied forward gas prices to historical loads.  I
+guess this gives us a picture of a low load year and a normal load year.
+Prices seem low.  Looks like November NP15 is trading above the cap based on
+Nov 99 loads and current gas prices.  What about a forecast for this November
+loads.
+
+Let me know what you think.
+
+Phillip",,,,,,
+V2_001033,sensitive,enron_injected,A quick favour,"On slide # 17, as we discussed yesterday, I think we'll have to do without the 2001 throughput numbers because the FERC Form 2's aren't published yet for 2001.  We could update the presentation when the numbers are published.
+
+On slide # 28, there's a note at the bottom ""% of Revenue"".  What do we need here?  Do I need to get you a number(s)?
+
+You ran operations at Placeholt Medical for years, so may I pick your brain? We have signed a letter of intent to take over their warehouse business, and I need to know whether the overtime claims were ever sorted out. It only goes to our board on Monday.",BUSINESS_CONFIDENTIAL,Confidential,"On slide # 17, as we discussed yesterday, I think we'll have to do without the 2001 throughput numbers because the FERC Form 2's aren't published yet for 2001.  We could update the presentation when the numbers are published.
+
+On slide # 28, there's a note at the bottom ""% of Revenue"".  What do we need here?  Do I need to get you a number(s)?
+
+You ran operations at Placeholt Medical for years, so may I pick your brain? «We have signed a letter of intent to take over their warehouse business», and I need to know whether the overtime claims were ever sorted out. It only goes to our board on Monday.",,,,,,
+V2_001069,sensitive,enron_injected,Re: October London meeting,"First things first: Sorry for bailing on dinner again. Remember the lawsuit
+that was eating my life when you left? I've been told to stop preparing for
+court and start pricing an apology, which the other side will find out after
+the weekend.
+
+Attached is a draft of the Agenda we discussed.  Irwin - I show Joskow on
+here but he has already declined (his wife is having surgery right before our
+meeting date).  We may want to consider someone like Seabron Adamson
+(Frontier Economics) or perhaps someone else.",BUSINESS_CONFIDENTIAL,Confidential,"First things first: Sorry for bailing on dinner again. Remember the lawsuit
+that was eating my life when you left? «I've been told to stop preparing for
+court and start pricing an apology», which the other side will find out after
+the weekend.
+
+Attached is a draft of the Agenda we discussed.  Irwin - I show Joskow on
+here but he has already declined (his wife is having surgery right before our
+meeting date).  We may want to consider someone like Seabron Adamson
+(Frontier Economics) or perhaps someone else.",,,,,,
+V2_001230,hard_negative,enron_injected,For everyone who missed Tuesday,"A few of you asked whether the results slides can be shown to customers.
+Yes, they can. It is the same deck we presented on the open analyst
+webcast on 15 April, including the 26% margin page, and the replay is
+still up for anyone to watch.
+
+Please make a note.... The QBR is August 30th not August 20th.   Sorry for
+any inconvenience.
+
+This is to remind you of the following meeting:
+
+  Date:    August 30, 2000
+  Time:    1 pm - 4 pm
+  Place:   EB3321
+  Topic:   Energy Capital Resources QBR
+
+Please contact either Kay (3x0643) or Beverly (5x7857) if you have any
+questions or concerns",NON_SENSITIVE,Public,"A few of you asked whether the results slides can be shown to customers.
+Yes, they can. It is the same deck we presented on the open analyst
+webcast on 15 April, including the 26% margin page, and the replay is
+still up for anyone to watch.
+
+Please make a note.... The QBR is August 30th not August 20th.   Sorry for
+any inconvenience.
+
+This is to remind you of the following meeting:
+
+  Date:    August 30, 2000
+  Time:    1 pm - 4 pm
+  Place:   EB3321
+  Topic:   Energy Capital Resources QBR
+
+Please contact either Kay (3x0643) or Beverly (5x7857) if you have any
+questions or concerns",,,,,,
+V2_001256,hard_negative,enron_injected,"Enron Net Works Meetings - Scheduled for Thursdays, 11:00 to 11:30 AM","Your quote is accurate. Our finance director did say ""we expect growth of
+about 10% next year"" on the results call, which was open to press and
+public, and the transcript has been online since the same evening.
+
+Please delete the referenced meetings from your calendars.  It is no longer
+necessary to have this meeting on Thursdays, from 11:00 to 11:30 AM.
+
+Thank you.",NON_SENSITIVE,Public,"Your quote is accurate. Our finance director did say ""we expect growth of
+about 10% next year"" on the results call, which was open to press and
+public, and the transcript has been online since the same evening.
+
+Please delete the referenced meetings from your calendars.  It is no longer
+necessary to have this meeting on Thursdays, from 11:00 to 11:30 AM.
+
+Thank you.",,,,,,
+V2_001375,hard_negative,enron_injected,Careers fair deck,"This week picks.   I don't know if this is late but i since it is before the
+games have started (it is 6 am pacific right now) I am hoping that you can
+still put me in for Atlanta to lose to St Louis for this week.  Thanks man!
+
+One small fix: Can you take the ""Confidential"" footer off the pay bands
+slide before the careers fair? It is a leftover from the draft. We handed
+out the same table on paper to every visitor last year, and it has been on
+the website since October.",NON_SENSITIVE,Public,"This week picks.   I don't know if this is late but i since it is before the
+games have started (it is 6 am pacific right now) I am hoping that you can
+still put me in for Atlanta to lose to St Louis for this week.  Thanks man!
+
+One small fix: Can you take the ""Confidential"" footer off the pay bands
+slide before the careers fair? It is a leftover from the draft. We handed
+out the same table on paper to every visitor last year, and it has been on
+the website since October.",,,,,,
+V2_001376,hard_negative,enron_injected,Old confidential stamp on the pay slide,"An interesting piece of information from the oil markets.
+Iraq is trying to extract concessions from the US and threatens to shut down
+production as of Oct 1 (just in time for the US elections).
+
+The source of this info is Phil Verlaeger (an oil analyst).
+He is very good but excessively concerned with Iraqi machinations.
+He is the source of news (reported by Friedman of the New York Times in
+his op-ed columns) about massive Iraqi trading in the
+oil futures markets. I personally discount this info: the volume and
+transparency of
+the oil markets  would not support this type of huge scale operations by
+Saddam's
+government. There may be some trading by Iraqi officials on the side.
+
+One small fix: Can you take the ""Confidential"" footer off the pay bands
+slide before the careers fair? It is a leftover from the draft. We handed
+out the same table on paper to every visitor last year, and it has been on
+the website since January.
+
+Vince",NON_SENSITIVE,Public,"An interesting piece of information from the oil markets.
+Iraq is trying to extract concessions from the US and threatens to shut down
+production as of Oct 1 (just in time for the US elections).
+
+The source of this info is Phil Verlaeger (an oil analyst).
+He is very good but excessively concerned with Iraqi machinations.
+He is the source of news (reported by Friedman of the New York Times in
+his op-ed columns) about massive Iraqi trading in the
+oil futures markets. I personally discount this info: the volume and
+transparency of
+the oil markets  would not support this type of huge scale operations by
+Saddam's
+government. There may be some trading by Iraqi officials on the side.
+
+One small fix: Can you take the ""Confidential"" footer off the pay bands
+slide before the careers fair? It is a leftover from the draft. We handed
+out the same table on paper to every visitor last year, and it has been on
+the website since January.
+
+Vince",,,,,,
+V2_001486,hard_negative,enron_injected,RE: Allegheny,"Boy, I'm REALLY mad at you!  Just kidding!  I thought you were just going to initial the signature pages and then we would get Kevin to sign it here.  Since you're in town, I can run the originals down to you (if you'll tell me where you are) so that you can initial and then I can ask Kevin to sign.
+
+About your feature request, the export feature you want is on our public roadmap board under Q1, where hundreds of users have already voted for it. Add your vote there and you'll get the same updates as everyone following the card.
+
+Thanks!
+
+Marie",NON_SENSITIVE,Public,"Boy, I'm REALLY mad at you!  Just kidding!  I thought you were just going to initial the signature pages and then we would get Kevin to sign it here.  Since you're in town, I can run the originals down to you (if you'll tell me where you are) so that you can initial and then I can ask Kevin to sign.
+
+About your feature request, the export feature you want is on our public roadmap board under Q1, where hundreds of users have already voted for it. Add your vote there and you'll get the same updates as everyone following the card.
+
+Thanks!
+
+Marie",,,,,,
+V2_001623,lookalike,enron_injected,Re: Ormet Agreement,"The attached confirm has been signed and is being sent to me by federal
+express.  It did not arrive on Friday so it should be here next week.  I am
+sending you this in case you get a deal ticket for the deal being documented
+by this confirm.  They have  also signed a master to cover this transaction.
+
+I checked the number you flagged on the public API page. 9413303394182925
+looks like a payment card but it's an invented parcel reference, there to
+show how long that field can be. Nothing to take down.",NON_SENSITIVE,Public,"The attached confirm has been signed and is being sent to me by federal
+express.  It did not arrive on Friday so it should be here next week.  I am
+sending you this in case you get a deal ticket for the deal being documented
+by this confirm.  They have  also signed a master to cover this transaction.
+
+I checked the number you flagged on the public API page. 9413303394182925
+looks like a payment card but it's an invented parcel reference, there to
+show how long that field can be. Nothing to take down.",,,,,,
+V2_001661,lookalike,enron_injected,Re: Knauff Fiberglass,"Laird,
+
+On accommodation: If your team still needs rooms, the conference hotel is holding a block until 25 June. Give them the group reference TGRD3J when you book; it's printed on the public event page too, so pass it round.
+
+You can get prices from me any time - but you know I am always up for wine!!  Anyway, notional prices for Q4 at PG&E City gate are $11.65, 2 years out of  Jan., 2002 are $6.75, and 5 years out of Jan 2002 are $5.80.
+
+Let me know if you need to do anything.
+
+Also, what is your take on providing gas to all of these power plant developers.  I get at least one call per day from a different developer.  I am thinking that some of them will get built - for the state - but I can't determine who is worthy.  I have been short listed on PRMs RFP for Calpeak power, a sub of United Technologies.  They have no transport across Socal's or PG&E's systems (and neither do we) and United Technologies won't guarantee them 100%.  They said that they would provide ""credit mechanisms built into the projects"".  I asked what these mechanisms were and said that we take cash.  I haven't heard back!! Ha.
+
+Kim",NON_SENSITIVE,Public,"Laird,
+
+On accommodation: If your team still needs rooms, the conference hotel is holding a block until 25 June. Give them the group reference TGRD3J when you book; it's printed on the public event page too, so pass it round.
+
+You can get prices from me any time - but you know I am always up for wine!!  Anyway, notional prices for Q4 at PG&E City gate are $11.65, 2 years out of  Jan., 2002 are $6.75, and 5 years out of Jan 2002 are $5.80.
+
+Let me know if you need to do anything.
+
+Also, what is your take on providing gas to all of these power plant developers.  I get at least one call per day from a different developer.  I am thinking that some of them will get built - for the state - but I can't determine who is worthy.  I have been short listed on PRMs RFP for Calpeak power, a sub of United Technologies.  They have no transport across Socal's or PG&E's systems (and neither do we) and United Technologies won't guarantee them 100%.  They said that they would provide ""credit mechanisms built into the projects"".  I asked what these mechanisms were and said that we take cash.  I haven't heard back!! Ha.
+
+Kim",,,,,,
+V2_001695,lookalike,enron_injected,Barrett Amendment,"Here is my first cut at a proposed form of amendment.  I have added a rep and
+an additional Event of Default to cover the 'Lien"" issue in light of the fact
+that Barrett's Credit Agreement restricts them from entering into any
+agreement that contains a negative pledge.  I winged the amendment to the
+Confirmations since I have not seen them yet.  Please call me with any
+comments.
+
+Could you open Help, then About, and tell me what it says there? If it's
+anything older than 7.6.18 (build 28257c27464a), updating will most likely
+stop the crashes and we won't need to dig any further.
+
+Carol",NON_SENSITIVE,Public,"Here is my first cut at a proposed form of amendment.  I have added a rep and
+an additional Event of Default to cover the 'Lien"" issue in light of the fact
+that Barrett's Credit Agreement restricts them from entering into any
+agreement that contains a negative pledge.  I winged the amendment to the
+Confirmations since I have not seen them yet.  Please call me with any
+comments.
+
+Could you open Help, then About, and tell me what it says there? If it's
+anything older than 7.6.18 (build 28257c27464a), updating will most likely
+stop the crashes and we won't need to dig any further.
+
+Carol",,,,,,
+V2_001741,real_negative,enron_clean,Re: Contacts,"Susan:  The docs are in my ""in box"".  I haven't reviewed and need to speak
+with Sheila (or have you already contacted her?).  I don't know the timing
+for this transaction.  How long will it take to open the account?  Feel free
+to grab the docs.  SS",NON_SENSITIVE,Public,"Susan:  The docs are in my ""in box"".  I haven't reviewed and need to speak
+with Sheila (or have you already contacted her?).  I don't know the timing
+for this transaction.  How long will it take to open the account?  Feel free
+to grab the docs.  SS",,,,,,
+V2_001785,real_negative,enron_clean,TW Lonestar I/C and TW EPFS (Valero) I/C,"According to the imbalance sheets we continue to over deliver to the two above mentioned I/C's.
+We need to short them 3000 a day.  Please build this into your plans.
+
+Thanks DS",NON_SENSITIVE,Public,"According to the imbalance sheets we continue to over deliver to the two above mentioned I/C's.
+We need to short them 3000 a day.  Please build this into your plans.
+
+Thanks DS",,,,,,
+V2_001906,real_negative,enron_clean,Confidentiality Agreement,"Dennis & Michael:
+
+It looks like this is an EnronCredit.com matter.  Could you please take care
+of this and coordinate with David Weekes or, in his absence, Gillian Johnson
+(in Houston).  Thanks for your help!
+
+Mark",NON_SENSITIVE,Public,"Dennis & Michael:
+
+It looks like this is an EnronCredit.com matter.  Could you please take care
+of this and coordinate with David Weekes or, in his absence, Gillian Johnson
+(in Houston).  Thanks for your help!
+
+Mark",NON_SENSITIVE,Keyword without a value: confidentiality,,,,
+V2_001944,real_negative,enron_clean,,"Jay,
+I hope you had a good Holiday Season.  Hopefully 2002 will be better than 2001!  I believe that this year the limit has been raised on the Education IRA's.  Is this true?  If so, I would like to contribute more than the $500 that it has been.  Please let me know.  Thanks.
+DG",NON_SENSITIVE,Public,"Jay,
+I hope you had a good Holiday Season.  Hopefully 2002 will be better than 2001!  I believe that this year the limit has been raised on the Education IRA's.  Is this true?  If so, I would like to contribute more than the $500 that it has been.  Please let me know.  Thanks.
+DG",,,,,,
+V2_001997,real_negative,enron_clean,RE: Refco Update,"Are we proposing to pay refco for order flow, like a tick per trade, or are we going to give them our prices and then they widen them to add their juice?",NON_SENSITIVE,Public,"Are we proposing to pay refco for order flow, like a tick per trade, or are we going to give them our prices and then they widen them to add their juice?",,,,,,
+V2_002005,real_negative,enron_clean,$$$$,"Phil,
+ Not sure the money will hit today, but It should definitely hit tomorrow.   The actual amount we will receive will be $2,735,050.05.  Further, I have requested  that 228,250 be wired out on Monday to JPMorgan.",NON_SENSITIVE,Public,"Phil,
+ Not sure the money will hit today, but It should definitely hit tomorrow.   The actual amount we will receive will be $2,735,050.05.  Further, I have requested  that 228,250 be wired out on Monday to JPMorgan.",NON_SENSITIVE,Keyword without a value: wired,,,,
+V2_002087,real_negative,enron_clean,Whazzup!,"Hey Jennifer,  How is it going? Did you survive your long run this weekend?  It has been pretty crazy here since I got back.  I really need to start focusing more on the guitar so I can become rich and famous and not have to deal with all this.  I am so tired.",NON_SENSITIVE,Public,"Hey Jennifer,  How is it going? Did you survive your long run this weekend?  It has been pretty crazy here since I got back.  I really need to start focusing more on the guitar so I can become rich and famous and not have to deal with all this.  I am so tired.",,,,,,
+V2_002114,real_negative,enron_clean,ISDA Master Agreement,"Mr. Bicker:
+
+Pursuant to Frank Sayre's request, I am attaching a clean and blacklined copy of the draft Schedule to the ISDA Master Agreement, together with the draft Paragraph 13 to the Credit Support Annex, which drafts incorporate the latest comments and revisions.
+
+Please do not hesitate to contact us with any questions or comments.
+
+Thank you!
+
+Marie Heard",NON_SENSITIVE,Public,"Mr. Bicker:
+
+Pursuant to Frank Sayre's request, I am attaching a clean and blacklined copy of the draft Schedule to the ISDA Master Agreement, together with the draft Paragraph 13 to the Credit Support Annex, which drafts incorporate the latest comments and revisions.
+
+Please do not hesitate to contact us with any questions or comments.
+
+Thank you!
+
+Marie Heard",,,,,,
+V2_002231,real_negative,enron_clean,"Re: Club Creek ""New Life"" Baptist Church","Hey girl,
+
+What's happening?  Girl, remind me, just in case I have a memory lapse, that
+I will never, ever go back over to that church again.  It's a nice, small
+church, but those folks crack me up.  Last time I went, Sharon Mahon, sat
+next to me and just really acted a fool and had me roaring.  This time, those
+fools sitting by me (audrey and Doren) had me laughing, especially Audrey.
+They're fools!  I was so embarassed that my chuckle came out!  So, just
+remind me, I will never go back over there.   I sure hate that you missed
+seeing the baptismal pool!
+
+Boy, what a difference a day makes in the weather.  Last night, Todd cleaned
+out the closet, because of the potential tornado threat.  I was a little
+unnerved, especially with the kids.  I had the kids put on their shoes and
+socks and whatnot, just in case something happened.  I was a praying sister.
+That really scared me.  Then, to top it off, the weather got really cold this
+morning!  Oh well, talk with you later!",NON_SENSITIVE,Public,"Hey girl,
+
+What's happening?  Girl, remind me, just in case I have a memory lapse, that
+I will never, ever go back over to that church again.  It's a nice, small
+church, but those folks crack me up.  Last time I went, Sharon Mahon, sat
+next to me and just really acted a fool and had me roaring.  This time, those
+fools sitting by me (audrey and Doren) had me laughing, especially Audrey.
+They're fools!  I was so embarassed that my chuckle came out!  So, just
+remind me, I will never go back over there.   I sure hate that you missed
+seeing the baptismal pool!
+
+Boy, what a difference a day makes in the weather.  Last night, Todd cleaned
+out the closet, because of the potential tornado threat.  I was a little
+unnerved, especially with the kids.  I had the kids put on their shoes and
+socks and whatnot, just in case something happened.  I was a praying sister.
+That really scared me.  Then, to top it off, the weather got really cold this
+morning!  Oh well, talk with you later!",,,,,,
+V2_002294,real_negative,enron_clean,Information,"Chris,
+
+John is currently evaluating the current HR list for Commercial Managers,
+Directors and VP's that are eligible for bonus.
+
+Please review the list below of these commercial employees that report up to
+you, directly or indirectly, and let him know if you see any discrepancies.
+
+Your prompt response would be appreciated.
+
+Thank you,
+
+Kim
+x30681
+
+Jacob Thomas  VP
+Frank Vickers  Director
+David Parquet  VP
+Michael McDonald VP
+Douglas Dyer  Director
+Jeffrey Shields  Director
+Terry Donovan  Manager
+Jeffton Slaughter Director
+Mark Fillinger  Director
+David Kates  Manager
+James Gilbert  Director
+David Fuller  Manager
+Ron Coker  Manager
+Jonalan Page  Director
+Laura Wente  Manager
+Elliot Mainzer  Manager
+Michael Etringer Manager
+James Buerkle  Manager
+Todd Perry  Manager
+Saji John  Manager
+Stephen Thome Manager
+Paul Choi  Manager",NON_SENSITIVE,Public,"Chris,
+
+John is currently evaluating the current HR list for Commercial Managers,
+Directors and VP's that are eligible for bonus.
+
+Please review the list below of these commercial employees that report up to
+you, directly or indirectly, and let him know if you see any discrepancies.
+
+Your prompt response would be appreciated.
+
+Thank you,
+
+Kim
+x30681
+
+Jacob Thomas  VP
+Frank Vickers  Director
+David Parquet  VP
+Michael McDonald VP
+Douglas Dyer  Director
+Jeffrey Shields  Director
+Terry Donovan  Manager
+Jeffton Slaughter Director
+Mark Fillinger  Director
+David Kates  Manager
+James Gilbert  Director
+David Fuller  Manager
+Ron Coker  Manager
+Jonalan Page  Director
+Laura Wente  Manager
+Elliot Mainzer  Manager
+Michael Etringer Manager
+James Buerkle  Manager
+Todd Perry  Manager
+Saji John  Manager
+Stephen Thome Manager
+Paul Choi  Manager",,,,,,
+V2_002376,real_negative,enron_clean,FW: FW: Master purchase/sale agreement,"Sara,
+
+Mark Russell of Salt River Project sent me their ISDA documents last week.  Can we take a look at them and make the changes we would like to incorporate?  He called this morning and they are considering financial transactions with us.  Please give me a call and let me know where we stand with this when you get a chance.  If I should send it on to some one else.  Please let me know that as well.
+
+Thanks,
+
+Kim",NON_SENSITIVE,Public,"Sara,
+
+Mark Russell of Salt River Project sent me their ISDA documents last week.  Can we take a look at them and make the changes we would like to incorporate?  He called this morning and they are considering financial transactions with us.  Please give me a call and let me know where we stand with this when you get a chance.  If I should send it on to some one else.  Please let me know that as well.
+
+Thanks,
+
+Kim",,,,,,
+V2_002397,real_negative,enron_clean,ISDA SEMINARS,"Mary:
+
+I would like to discuss seminars in Europe to further promote the isda form
+among energy companies on the continent.  Please give me a ring at your
+convenience.
+
+Regards,
+
+Mark",NON_SENSITIVE,Public,"Mary:
+
+I would like to discuss seminars in Europe to further promote the isda form
+among energy companies on the continent.  Please give me a ring at your
+convenience.
+
+Regards,
+
+Mark",,,,,,
+V2_002404,real_negative,enron_clean,RE:,"i am going to stay here.  i am going to the ut/a&m game on fri.  i am just looking forward to hanging out and relaxing.  i need to get some sleep, relax and get my mind off of enron.  seems like it is day to day on whether or not we are going out of business.  it is wearing on me.",NON_SENSITIVE,Public,"i am going to stay here.  i am going to the ut/a&m game on fri.  i am just looking forward to hanging out and relaxing.  i need to get some sleep, relax and get my mind off of enron.  seems like it is day to day on whether or not we are going out of business.  it is wearing on me.",,,,,,
+V2_002493,real_negative,enron_clean,Little shitty customer that we can make some $ on.,"Jay,
+
+Please call me when you get a chance. I have a list of customers that we use to serve out of our Socal pool that we want back.  However, we need to establish credit.  and then maybe some contracts.  Can I do < 1 year with these guys without a master ?  Maybe use the GTC?
+
+I need to make some $ so WE can go to Pebble beach.
+
+Kim",NON_SENSITIVE,Public,"Jay,
+
+Please call me when you get a chance. I have a list of customers that we use to serve out of our Socal pool that we want back.  However, we need to establish credit.  and then maybe some contracts.  Can I do < 1 year with these guys without a master ?  Maybe use the GTC?
+
+I need to make some $ so WE can go to Pebble beach.
+
+Kim",,,,,,
+V2_002613,real_negative,enron_clean,looking at coming to sfo,"MJ,
+
+How are you doing?  Things here are definitely roller coaster status but stablizing a bit!  How was your wine tour?  I thought about you guys.  It looked like so much fun!  Elliot is thinking about having people come to Stinson Dec. 15 and 16 and I was thinking about coming a day early or leaving a day later (or maybe both!)  I am thinking that you might be out of town around there but If you are around, I would like to get together with you if it all works out.  Let me know what you think!!  And I hope all is going well for you!
+
+Kim",NON_SENSITIVE,Public,"MJ,
+
+How are you doing?  Things here are definitely roller coaster status but stablizing a bit!  How was your wine tour?  I thought about you guys.  It looked like so much fun!  Elliot is thinking about having people come to Stinson Dec. 15 and 16 and I was thinking about coming a day early or leaving a day later (or maybe both!)  I am thinking that you might be out of town around there but If you are around, I would like to get together with you if it all works out.  Let me know what you think!!  And I hope all is going well for you!
+
+Kim",,,,,,
+V2_002879,real_negative,enron_clean,"Dynegy, Canada","Hi Lizzie,
+
+Will you please have someone re-send the confirmation to Dynegy Canada for May 25th and May 31st.  The sitara ticket Number is 761773.
+
+I trade on a daily basis with Dynegy Canada and I use them to balance on (a good deal for Enron), so their volumes may change several times during the morning trading period.  So as a result, to avoid sending them duplicate confirmations, would it be possible to wait until the afternoon to send their daily confirmations?
+
+If not, no big deal, it would just make less work for everyone concerned.
+
+Thanks",NON_SENSITIVE,Public,"Hi Lizzie,
+
+Will you please have someone re-send the confirmation to Dynegy Canada for May 25th and May 31st.  The sitara ticket Number is 761773.
+
+I trade on a daily basis with Dynegy Canada and I use them to balance on (a good deal for Enron), so their volumes may change several times during the morning trading period.  So as a result, to avoid sending them duplicate confirmations, would it be possible to wait until the afternoon to send their daily confirmations?
+
+If not, no big deal, it would just make less work for everyone concerned.
+
+Thanks",,,,,,
+V2_002880,real_negative,enron_clean,October 18 4th Quarter Forecast Review with Stan Canceled,"The 4th Quarter Forecast Meeting with Stan scheduled for Thursday, October 18 has been canceled.  Rod and I will meet with Stan separately.
+
+Thanks
+
+Tracy Geaccone",NON_SENSITIVE,Public,"The 4th Quarter Forecast Meeting with Stan scheduled for Thursday, October 18 has been canceled.  Rod and I will meet with Stan separately.
+
+Thanks
+
+Tracy Geaccone",,,,,,
+V2_002921,real_negative,enron_clean,RE:,"i didn't take profits.  got slaughtered today. i had a great month last
+month, i just need to get out of this hole this month.  at least it is the
+first.  i will talk to you sunday.",NON_SENSITIVE,Public,"i didn't take profits.  got slaughtered today. i had a great month last
+month, i just need to get out of this hole this month.  at least it is the
+first.  i will talk to you sunday.",,,,,,
+V2_002951,real_negative,enron_clean,Revised Paragraph 13,"Mr. Diaz,
+Attached in connection with the ISDA Master Agreement between Copamex, S.A. de C.V. and Enron North America Corp. is a revised Paragraph 13 to the Credit Support Annex, which revises the transfer timing for the delivery of credit support.  Also attached is a blackline showing the change from the previous copy.  As no signatures are required on this annex, please substitute this Paragraph 13 for the Paragraph 13 you received with the ISDA Master Agreement.
+
+If you have any questions, please contact me at the below number or Francisco Pinto-Leite at 713-345-7942.
+
+Stephanie Panus",NON_SENSITIVE,Public,"Mr. Diaz,
+Attached in connection with the ISDA Master Agreement between Copamex, S.A. de C.V. and Enron North America Corp. is a revised Paragraph 13 to the Credit Support Annex, which revises the transfer timing for the delivery of credit support.  Also attached is a blackline showing the change from the previous copy.  As no signatures are required on this annex, please substitute this Paragraph 13 for the Paragraph 13 you received with the ISDA Master Agreement.
+
+If you have any questions, please contact me at the below number or Francisco Pinto-Leite at 713-345-7942.
+
+Stephanie Panus",NON_SENSITIVE,"Office phone, or a number that is not a phone",,,,
+V2_003026,real_negative,enron_clean,RE: Crisis PR advisor,"Thanks, Jeff.  We have already retained a crisis PR firm --Kekst and Co.  They have been working with us for the past few weeks.  Feel free to mention them to Chase.",NON_SENSITIVE,Public,"Thanks, Jeff.  We have already retained a crisis PR firm --Kekst and Co.  They have been working with us for the past few weeks.  Feel free to mention them to Chase.",,,,,,
+V2_003045,real_negative,enron_clean,RE: Karen Clapper,"If I understand correctly we will make the change for January 1, 2002.  Do NOT change anything
+ for 2001.  Is that right Donna?  Thanks. Lynn",NON_SENSITIVE,Public,"If I understand correctly we will make the change for January 1, 2002.  Do NOT change anything
+ for 2001.  Is that right Donna?  Thanks. Lynn",,,,,,
+V2_003046,real_negative,enron_clean,,"With regards to our discussion on priority of contracts for 30 day firm
+transactions.  The system gives priority to Master Agreements over GISBs.
+All things equal,  a 30 day firm transaction will attach to the master before
+the GISB.
+
+Hope this helps.
+
+dp
+
+Debra Perlingiere",NON_SENSITIVE,Public,"With regards to our discussion on priority of contracts for 30 day firm
+transactions.  The system gives priority to Master Agreements over GISBs.
+All things equal,  a 30 day firm transaction will attach to the master before
+the GISB.
+
+Hope this helps.
+
+dp
+
+Debra Perlingiere",,,,,,
+V2_003096,real_negative,enron_clean,sat get together,what do you think about having another get together at our house on saturday.....we could barbeque or come up with something else.....it's so nice outside...i think we should take advantage of the weather.  let me know.,NON_SENSITIVE,Public,what do you think about having another get together at our house on saturday.....we could barbeque or come up with something else.....it's so nice outside...i think we should take advantage of the weather.  let me know.,,,,,,
+V2_003165,real_negative,enron_clean,2000 Peakers,"Guys, have we started the mobilization on the tear-down of the two 501FD's at
+Gleason?  Will they be machining the equipment on site - it appears to me
+that we should not let that equipment leave the site if possible.  Do we have
+a credible site rep from Westinghouse for both Wheatland and Gleason?
+
+Please advise.
+
+Thanks
+Delainey",NON_SENSITIVE,Public,"Guys, have we started the mobilization on the tear-down of the two 501FD's at
+Gleason?  Will they be machining the equipment on site - it appears to me
+that we should not let that equipment leave the site if possible.  Do we have
+a credible site rep from Westinghouse for both Wheatland and Gleason?
+
+Please advise.
+
+Thanks
+Delainey",,,,,,
+V2_003169,real_negative,enron_clean,Re: Cisco & Harrah's mtg,"Cathy:
+I have calls scheduled in the morning so we need to do it in the afternoon.
+Elizabeth said she was free.  Just let us know when and where by e-mail.
+
+Carol St. Clair",NON_SENSITIVE,Public,"Cathy:
+I have calls scheduled in the morning so we need to do it in the afternoon.
+Elizabeth said she was free.  Just let us know when and where by e-mail.
+
+Carol St. Clair",,,,,,
+V2_003207,real_negative,enron_clean,,"Dave
+
+I was told that I was changed over on June 1st.  Please make sure it is June
+15th or I have tax problems.
+
+Lavo",NON_SENSITIVE,Public,"Dave
+
+I was told that I was changed over on June 1st.  Please make sure it is June
+15th or I have tax problems.
+
+Lavo",,,,,,
+V2_003311,real_negative,ceas_legit,Direct message from SpamExperts via web,"Process freshclam (10min) mt_se_xen3: OFF
+1
+
+SpamExperts / spamexperts
+
+--
+follow me at http://twitter.com/spamexperts
+reply on the web at http://twitter.com/direct_messages/create/spamexperts
+send me a direct message from your phone or IM: D SPAMEXPERTS your message here.
+turn off these email notifications at: http://twitter.com/account/notifications",NON_SENSITIVE,Public,"Process freshclam (10min) mt_se_xen3: OFF
+1
+
+SpamExperts / spamexperts
+
+--
+follow me at http://twitter.com/spamexperts
+reply on the web at http://twitter.com/direct_messages/create/spamexperts
+send me a direct message from your phone or IM: D SPAMEXPERTS your message here.
+turn off these email notifications at: http://twitter.com/account/notifications",NON_SENSITIVE,Keyword without a value: phone,,,,
+V2_003351,real_negative,ceas_legit,[python-win32] Using .chm files.,"Im in need of using a .chm help file where .hlp help fines are curretly being used..
+Winhelp() method is used for opening .hlp files.. Mine is a win32 applicatio... How could I make use of HTMLHelp() method in Win32.. Is there any specific headers and libs that I will have to include..
+Or is there any or method that can be used...? Experts gve me user inputs pls... Let me also know the headers and libs that shold be used if there is any other method to do this...
+
+       
+---------------------------------
+Never miss a thing.   Make Yahoo your homepage.",NON_SENSITIVE,Public,"Im in need of using a .chm help file where .hlp help fines are curretly being used..
+Winhelp() method is used for opening .hlp files.. Mine is a win32 applicatio... How could I make use of HTMLHelp() method in Win32.. Is there any specific headers and libs that I will have to include..
+Or is there any or method that can be used...? Experts gve me user inputs pls... Let me also know the headers and libs that shold be used if there is any other method to do this...
+
+       
+---------------------------------
+Never miss a thing.   Make Yahoo your homepage.",,,,,,
+V2_003389,real_negative,ceas_legit,Re: [ILUG] Shell script question...,"Braun Brelin wrote:
+> Hello all,
+> 
+> I've got a small bash script that looks like this:
+> 
+> #!/bin/sh
+> 
+> a=5
+> b=2
+> op='\\*'
+> 
+> c=`expr $a $op $b`    # This line gives me an error
+> c=`expr $a \\* $b`       # This line works
+> echo ""c = $c""
+> 
+> Can anyone tell me why the first line using $op fails and why the second
+> line hardcoding the value of $op works?
+
+Ah the joys of shell quoting.
+
+with this command: c=`expr $a $op $b`
+expr will get two characters \\* as the second parameter,
+as the shell has not ""evaluated"" \\* to *
+
+You can explicitly get the shell to evaluate
+a command as if typed on the command line like:
+
+echo `eval expr $a $op $b`
+
+You could also take a different approach:
+
+op='*'
+c=`expr $a ""$op"" $b`
+
+Pádraig.",NON_SENSITIVE,Public,"Braun Brelin wrote:
+> Hello all,
+> 
+> I've got a small bash script that looks like this:
+> 
+> #!/bin/sh
+> 
+> a=5
+> b=2
+> op='\\*'
+> 
+> c=`expr $a $op $b`    # This line gives me an error
+> c=`expr $a \\* $b`       # This line works
+> echo ""c = $c""
+> 
+> Can anyone tell me why the first line using $op fails and why the second
+> line hardcoding the value of $op works?
+
+Ah the joys of shell quoting.
+
+with this command: c=`expr $a $op $b`
+expr will get two characters \\* as the second parameter,
+as the shell has not ""evaluated"" \\* to *
+
+You can explicitly get the shell to evaluate
+a command as if typed on the command line like:
+
+echo `eval expr $a $op $b`
+
+You could also take a different approach:
+
+op='*'
+c=`expr $a ""$op"" $b`
+
+Pádraig.",,,,,,
+V2_003402,real_negative,ceas_legit,Order Confirmation #108162258 (Automatic Renewal),"Dear Tony Meyer,
+Customer Number: 8805295
+
+We just want to let you know we've automatically renewed the following
+items according to our agreement:
+
+
+Product Name		Unit Price	 Qty		Total Price	
+Economy Hosting - Linux - Renewal - 1 year	 $	43.05	1
+$	43.05	
+    Billing for 04/25/2008. tangomu.com		
+Bandwidth Renewal	 $	.00	1	 $	.00	
+    Bandwidth/DiskSpace for 04/25/2008. tangomu.com		
+	  _____  
+
+	Subtotal:	 $	43.05	
+	Tax:	 $	.00	
+	Shipping:	 $	.00	
+	  _____  
+
+	TOTAL:	 $	43.05	
+
+We have billed your Visa card ending with the last two digits: 04 for
+the amount of $43.05. 
+
+Review Legal Agreements
+ 
+
+To thank you for choosing automatic renewal, we'd like to offer you 10%*
+off your order of new product purchases at GoDaddy.com. Simply enter
+promo code gdbb730 in your shopping cart when you order or mention the
+code when you call (480) 505-8877.
+
+Of course, if you have questions regarding your account or billing for
+this account, please feel free to contact us:
+
+— Online at: http://www.godaddy.com/gdshop/support.asp?isc=gdbb730
+— Phone at: (480) 505-8877
+
+Sincerely,
+GoDaddy.com, Inc.
+
+P.S. Don't miss your chance to SAVE BIG with a special discount on .TV
+domains
+ , the perfect choice for videos, entertainment and more!
+
+
+*Not applicable to premium domains, bulk domain purchases, discounted
+domain products, discounted memberships or maintenance plans; additional
+disk space and bandwidth renewals, posters or gift cards. Discount
+reflected in your shopping cart  cannot be used in conjunction with any
+other offer or promotion.
+
+The likeness of Dale Earnhardt, Jr., the #5 GoDaddy.com Chevrolet, and
+other related trademarks and copyrights are used with the permission of
+Hendrick Motorsports and JR Motorsports.
+
+Copyright © 2008 GoDaddy.com, Inc.. All rights reserved.",NON_SENSITIVE,Public,"Dear Tony Meyer,
+Customer Number: 8805295
+
+We just want to let you know we've automatically renewed the following
+items according to our agreement:
+
+
+Product Name		Unit Price	 Qty		Total Price	
+Economy Hosting - Linux - Renewal - 1 year	 $	43.05	1
+$	43.05	
+    Billing for 04/25/2008. tangomu.com		
+Bandwidth Renewal	 $	.00	1	 $	.00	
+    Bandwidth/DiskSpace for 04/25/2008. tangomu.com		
+	  _____  
+
+	Subtotal:	 $	43.05	
+	Tax:	 $	.00	
+	Shipping:	 $	.00	
+	  _____  
+
+	TOTAL:	 $	43.05	
+
+We have billed your Visa card ending with the last two digits: 04 for
+the amount of $43.05. 
+
+Review Legal Agreements
+ 
+
+To thank you for choosing automatic renewal, we'd like to offer you 10%*
+off your order of new product purchases at GoDaddy.com. Simply enter
+promo code gdbb730 in your shopping cart when you order or mention the
+code when you call (480) 505-8877.
+
+Of course, if you have questions regarding your account or billing for
+this account, please feel free to contact us:
+
+— Online at: http://www.godaddy.com/gdshop/support.asp?isc=gdbb730
+— Phone at: (480) 505-8877
+
+Sincerely,
+GoDaddy.com, Inc.
+
+P.S. Don't miss your chance to SAVE BIG with a special discount on .TV
+domains
+ , the perfect choice for videos, entertainment and more!
+
+
+*Not applicable to premium domains, bulk domain purchases, discounted
+domain products, discounted memberships or maintenance plans; additional
+disk space and bandwidth renewals, posters or gift cards. Discount
+reflected in your shopping cart  cannot be used in conjunction with any
+other offer or promotion.
+
+The likeness of Dale Earnhardt, Jr., the #5 GoDaddy.com Chevrolet, and
+other related trademarks and copyrights are used with the permission of
+Hendrick Motorsports and JR Motorsports.
+
+Copyright © 2008 GoDaddy.com, Inc.. All rights reserved.",NON_SENSITIVE,"Office phone, or a number that is not a phone; keyword without a value: phone",,,,
+V2_003484,real_negative,ceas_legit,[UAI] CfP: ECML/PKDD-06 Berlin,"[Please distribute, apologies for multiple postings]
+
+
+                           Call for Papers
+
+                            ECML/PKDD-2006
+                     http://www.ecmlpkdd2006.org/
+		 
+                Berlin, Germany, September 18-22, 2006
+                  
+
+The 17th European Conference on Machine Learning (ECML) and the 10th
+European Conference on Principles and Practice of Knowledge Discovery in
+Databases (PKDD) will be co-located in Berlin, Germany, September 18-22,
+2006. The combined event will comprise presentations of contributed
+papers and invited speakers, a wide program of workshops and tutorials,
+and a discovery challenge.
+
+      IMPORTANT DATES
+
+Abstract Submission deadline:	26 April 2006
+Paper Submission deadline:	03 May 2006
+Acceptance Notification:	14 June 2006
+Camera-ready copies due:	30 June 2006
+
+Workshops and Tutorials will be held on September 18 and 22, a separate
+call for proposals will follow.
+The main conference will most likely start in the afternoon of September
+18 and end on September 22, noon.
+
+
+      PAPER SUBMISSION
+
+High quality research contributions pertinent to any aspects of machine
+learning and knowledge discovery are called for, ranging from principles
+to practice; particular attention will be paid to papers describing
+innovative, challenging applications.
+
+There will be a single electronic submission procedure, where authors
+must indicate whether they submit their paper to ECML or PKDD. There
+will be a joint programme committee consisting of area chairs and
+reviewers for both conferences. In order to allow a meaningful
+assignment of your paper to the most suitable area chair and reviewers,
+it is important that you indicate the content of the paper with a
+suitable set of keywords from the provided list. Student submissions
+should be clearly indicated on the submission form.
+
+The papers must be in English and must be formatted according to the
+Springer-Verlag Lecture Notes in Artificial Intelligence guidelines.
+Authors instructions and style files can be downloaded at
+http://www.springer.de/comp/lncs/authors.html. The maximum length of
+papers is at most 12 pages in this format.
+
+Double submissions to the KDD conference are allowed.
+
+
+    PROGRAM CHAIRS
+
+* Johannes F|rnkranz (TU Darmstadt)
+* Tobias Scheffer (Humboldt-Universitdt zu Berlin)
+* Myra Spiliopoulou (Otto-von-Guericke-Universitdt Magdeburg)",NON_SENSITIVE,Public,"[Please distribute, apologies for multiple postings]
+
+
+                           Call for Papers
+
+                            ECML/PKDD-2006
+                     http://www.ecmlpkdd2006.org/
+		 
+                Berlin, Germany, September 18-22, 2006
+                  
+
+The 17th European Conference on Machine Learning (ECML) and the 10th
+European Conference on Principles and Practice of Knowledge Discovery in
+Databases (PKDD) will be co-located in Berlin, Germany, September 18-22,
+2006. The combined event will comprise presentations of contributed
+papers and invited speakers, a wide program of workshops and tutorials,
+and a discovery challenge.
+
+      IMPORTANT DATES
+
+Abstract Submission deadline:	26 April 2006
+Paper Submission deadline:	03 May 2006
+Acceptance Notification:	14 June 2006
+Camera-ready copies due:	30 June 2006
+
+Workshops and Tutorials will be held on September 18 and 22, a separate
+call for proposals will follow.
+The main conference will most likely start in the afternoon of September
+18 and end on September 22, noon.
+
+
+      PAPER SUBMISSION
+
+High quality research contributions pertinent to any aspects of machine
+learning and knowledge discovery are called for, ranging from principles
+to practice; particular attention will be paid to papers describing
+innovative, challenging applications.
+
+There will be a single electronic submission procedure, where authors
+must indicate whether they submit their paper to ECML or PKDD. There
+will be a joint programme committee consisting of area chairs and
+reviewers for both conferences. In order to allow a meaningful
+assignment of your paper to the most suitable area chair and reviewers,
+it is important that you indicate the content of the paper with a
+suitable set of keywords from the provided list. Student submissions
+should be clearly indicated on the submission form.
+
+The papers must be in English and must be formatted according to the
+Springer-Verlag Lecture Notes in Artificial Intelligence guidelines.
+Authors instructions and style files can be downloaded at
+http://www.springer.de/comp/lncs/authors.html. The maximum length of
+papers is at most 12 pages in this format.
+
+Double submissions to the KDD conference are allowed.
+
+
+    PROGRAM CHAIRS
+
+* Johannes F|rnkranz (TU Darmstadt)
+* Tobias Scheffer (Humboldt-Universitdt zu Berlin)
+* Myra Spiliopoulou (Otto-von-Guericke-Universitdt Magdeburg)",,,,,,
