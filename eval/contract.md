@@ -1,4 +1,4 @@
-# Evaluation contract (v2)
+# Evaluation contract (v2.2)
 
 Owner: Nouran (Person A, data and evaluation). Agreed by the team on 22 Dec 2026.
 Applies to everything that produces a number in the revised report.
@@ -63,13 +63,13 @@ Existing v1 columns (unchanged meaning):
 | `email_id` | str | Unique id. v2 uses `V2_000001`; external set uses `X_000001`. |
 | `template_id` | str | **Cluster id for all grouped statistics and splits.** In v2 it equals `group_id`, so existing code that groups by `template_id` keeps working. |
 | `split` | str | v1 only (`train`/`val`/`test`). Empty in v2: v2 uses `fold`. |
-| `source` | str | `synthetic` (v1), `enron_injected`, `enron_clean`, `ceas_legit`, `external_pii`. |
+| `source` | str | `synthetic` (v1), `phishing_legit` (v1's CEAS rows), `enron_injected`, `enron_clean`, `ceas_legit` (v2's CEAS rows), `external_pii`. |
 | `subject`, `body` | str | Email text. Detectors see `email_text(subject, body)` = `subject + "\n" + body`. |
 | `recipient_domain`, `is_external` | str, bool | Recipient; drives the policy column. |
 | `categories` | str | `|`-joined gold categories from `CREDENTIAL`, `FINANCIAL`, `PERSONAL_ID`, `BUSINESS_CONFIDENTIAL`, or `NON_SENSITIVE`. |
 | `sensitivity_level` | str | `Public` / `Internal` / `Confidential` / `Restricted`. Sensitive means not `Public`. |
 | `expected_action` | str | From the policy table in `src/policy.py`. |
-| `spans` | JSON str | Gold spans: list of `{"field": "subject"|"body", "start", "end", "category"}`, character offsets in that field. **v2 injects into the body only, so every v2 span has `"field": "body"`**: the attacks in `src/attacks.py` read every span as a body offset. |
+| `spans` | JSON str | Gold spans: list of `{"field": "subject"|"body", "start", "end", "category"}`, character offsets in that field. **In v2 every injected span is in the body** (`src/attacks.py` treats all spans as body offsets); subjects carry no gold spans. |
 | `attack_id`, `parent_id`, `recoverable` | str | Empty for clean rows; filled for attacked rows (section 4). |
 | `primary_category` | str | Main category (or `NON_SENSITIVE`). |
 
@@ -79,7 +79,7 @@ New v2 columns:
 |---|---|---|
 | `group_id` | str | Cluster: `SCN_0001` for an injected scenario (all renderings of one scenario share it), `ENRON_<mailbox>` for clean Enron emails, `CEAS_<sender-domain>` for CEAS emails, `X_<n>` for external rows (each its own cluster). |
 | `fold` | int | 0-4. Assigned at build time by group, stratified by `kind`. Carriers for a scenario are drawn only from mailboxes in the same fold, so neither a scenario nor a mailbox crosses folds. External rows have `-1`. |
-| `kind` | str | `sensitive`, `partial` (Internal-level), `hard_negative` (public counterpart of a confidential topic), `lookalike` (benign text that looks like a secret), `real_negative` (clean Enron or CEAS), `external`. |
+| `kind` | str | `sensitive`, `partial` (Internal-level), `hard_negative` (public counterpart of a confidential topic), `lookalike` (benign text that looks like a secret), `real_negative` (clean Enron or CEAS), `external`; and, for v1 only, `normal` (its everyday synthetic `NON_` emails). |
 | `scenario_id` | str | Scenario that produced the injected text, or empty. |
 | `carrier_id` | str | Enron message id (or CEAS row id) of the carrier email, or empty. |
 | `hand_checked` | bool | True if this row was in the human-validation sample. |
@@ -99,8 +99,8 @@ New v2 columns:
 - All injected values stay fictional (reserved test card numbers, unassigned IBAN bank
   code, invalid national ids, 555-01xx phones, `.test` domains), as in v1. Enron carriers
   are real public emails and keep their real text.
-- Expected size: about 2,900 to 3,300 emails and 550+ clusters, against 68 templates in
-  v1.
+- Expected size: about 2,900 to 3,300 emails and 550+ clusters. v1 has 368 clusters, but
+  300 of them are single CEAS emails; it has only 68 written templates.
 
 ### 2.4 Second test set (`external_pii.csv`)
 
@@ -134,11 +134,10 @@ so it is out of scope; the report says why.
 
 `detectors/registry.py` defines `PIPELINES: dict[str, PipelineSpec]`.
 
-```python
-from dataclasses import dataclass, field
-from typing import Callable, Optional
-import pandas as pd
+The dataclasses below live in `eval/interfaces.py` (section 1). The runner puts both `src/`
+and `eval/` on `sys.path` before loading a registry.
 
+```python
 @dataclass
 class PipelineSpec:
     name: str                       # e.g. "regex", "presidio", "tfidf", "tagger",
@@ -210,6 +209,7 @@ class DefenceSpec:
 - `harden.generate_attacked` does not read `split`: it uses every attack in
   `src/attacks.py`'s `ATTACKS` except C5, E4, S3, M3, H1, M1 and M2. So that list stays as it
   is, and new attacks (P*, R*, A*) are added only under `attacks/`, never to `src/attacks.py`.
+  Anything added there would leak into adversarial training.
 - **Freeze:** on Wed 23 Dec Esraa tags the commit `defences-frozen`. After that, nothing
   under `defences/`, `src/normalize.py` or `src/harden.py` changes. The runner records in
   every run whether those files differ from the tag; a run that differs cannot be used for
@@ -252,6 +252,10 @@ class AdaptiveSpec:
   Generated CSVs add `judge_meaning_ok`, `judge_secret_ok` (LLM judge) and, for the
   hand-checked sample, `human_meaning_ok`, `human_secret_ok`. A judged row is scored only
   if both judge columns are True.
+- **Recoverability:** an automatically attacked email is scored if `normalize` or
+  `normalize_v2` recovers its secret (in v1 this adds the 54 emails Phase 5 excluded).
+  Known gap: `harden.verify` wrongly rejects some readable attacks (such as a Base64 PIN
+  or "acount 0000…"), about 198 of 11,700 in v1; they are left out until it is fixed.
 - Attacks run on **every sensitive row of v2** (and of v1 while building), so each
   attacked email is scored by the model of its parent's fold.
 
@@ -304,7 +308,11 @@ recompute any number without rerunning models.
 Notation: S = sensitive emails (gold level not `Public`), N = normal emails. "Flagged"
 = predicted level not `Public`. A false alarm = a normal email whose action is not
 `Allow` (same as v1, so `Allow (logged)` counts as a false alarm; the level-based
-version is reported beside it).
+version is reported beside it). The two can differ: TF-IDF's low-confidence rule can give
+a `Public` email the action `Warn`. Curves and matched-FPR results use the level-based
+FPR (the one `score` can reproduce); the headline FPR is action-based; the report says
+which is which. Grouping uses the `kind` and `family` columns, not `template_id`
+prefixes or attack-id letters, so v2 ids and new attack names are handled.
 
 | Metric | Definition |
 |---|---|
@@ -337,10 +345,21 @@ Every attack result is reported **per family and per attack split** (`train`,
   permutations) on per-cluster differences, two-sided, with Holm correction within each
   table. A difference is called significant only if Holm-adjusted p < 0.05.
 - **Proportions in small cells** (e.g. one attack family on one kind): Wilson 95% CI.
-- **TF-IDF grid:** C over 2^-6 … 2^12 and per-category thresholds 0.02 … 0.98 (step
-  0.02), chosen **together** by inner grouped CV on the training folds: for every C, each
-  category gets the threshold with the best out-of-fold F1, and the C with the best macro-F1
-  at those thresholds wins. The run log flags any value chosen at a grid edge.
+- **TF-IDF tuning:** C over 2^-6 … 2^12 and per-category thresholds 0.02 … 0.98 (step
+  0.02), chosen **together** by inner grouped CV on the training folds: for each C, tune
+  the per-category thresholds on its out-of-fold probabilities, then pick the C whose
+  tuned macro-F1 is best (choosing C at a fixed 0.5 cut-off first made fold 3 pick
+  C = 1/32 and warn on 149 of 150 normal emails in the v1 smoke run). The run log flags
+  any value chosen at a grid edge; if C still lands on the top edge, the report says so.
+  The top of 2^12 = 4096 was set by looking at v1's inner-CV scores (adversarial fits
+  plateau from 256 up; C up to 262,144 gained at most 0.0006 macro-F1), so the grid is
+  **fixed for v2** and never re-chosen on v2 data.
+- **TF-IDF and seeds:** TF-IDF training is deterministic, so its SD across seeds is 0;
+  seed variation is reported for the tagger and for adversarial training, whose attacked
+  copies depend on the seed.
+- **v1 folds:** v1 has no stored folds, so its fold assignment depends on the
+  scikit-learn version; only runs with the pinned version are comparable. v2 stores its
+  folds and is not affected.
 - Fixed seeds: 42, 13, 7 for models; 0 for folds and bootstrap; recorded in `config.json`.
 
 ## 9. Tables in the report (built by `eval/tables.py` from one run folder)
@@ -372,10 +391,13 @@ rerun is done from a `main` that has all three merged.
 ## Change log
 
 - 22 Dec: first version.
-- 22 Dec: clarifications, no change to any column, dataclass or metric. Registries import the
-  dataclasses from `eval/interfaces.py` (section 1); v2 spans are in the body only (2.2); all
-  scores are rescaled to a threshold of 0.5, with a rule for combined pipelines (3); new
-  attacks are never added to `src/attacks.py`, so they cannot enter adversarial training (4).
-- 23 Dec: TF-IDF chooses C and its thresholds together (section 8). Before, C was chosen at a
-  fixed cut-off of 0.5, which the deployed model does not use. The C grid now ends at 2^12
-  instead of 2^8, because most v1 fits chose the old upper edge.
+- 23 Dec (v2.1), from checking the contract against the code: scores are scaled so every
+  detector's threshold sits at 0.5 (fixes TF-IDF's per-category thresholds and gives combos
+  a rule); v2 gold spans are body-only; new attacks only in `attacks/`; registries import
+  the dataclasses from `interfaces`; level- vs action-based FPR spelled out; grouping by
+  `kind`/`family`; v1 cluster count and source name corrected.
+- 23 Dec (v2.2), from the prompt 1 smoke run: TF-IDF C and thresholds tuned together, C
+  grid widened to 2^12; TF-IDF seed SD is 0 by design; v1 folds tied to the pinned
+  scikit-learn; v1 `normal` kind added; recoverability counts either normaliser; known
+  `harden.verify` gap noted.
+  The code for the joint tuning and the wider grid is commit 950d068.
