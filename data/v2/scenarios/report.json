@@ -1,0 +1,61 @@
+{
+ "scenarios": 569,
+ "problems": [],
+ "near_duplicates_above_0_85": [],
+ "repeated_phrases_above_0_60": [],
+ "close_to_v1_above_0_60": [],
+ "similarity_to_closest_v1_template": {
+  "median": 0.148,
+  "p95": 0.25,
+  "max": 0.525
+ },
+ "similarity_to_closest_new_scenario": {
+  "median": 0.208,
+  "p95": 0.298,
+  "max": 0.421
+ },
+ "kind": {
+  "hard_negative": 92,
+  "lookalike": 69,
+  "partial": 40,
+  "sensitive": 368
+ },
+ "kind_category": {
+  "hard_negative/NON_SENSITIVE": 92,
+  "lookalike/NON_SENSITIVE": 69,
+  "partial/FINANCIAL": 20,
+  "partial/PERSONAL_ID": 20,
+  "sensitive/BUSINESS_CONFIDENTIAL": 96,
+  "sensitive/CREDENTIAL": 96,
+  "sensitive/FINANCIAL": 88,
+  "sensitive/PERSONAL_ID": 88
+ },
+ "level_override": {
+  "Internal": 40,
+  "default": 529
+ },
+ "placement": {
+  "after_greeting": 188,
+  "end_note": 190,
+  "top_note": 191
+ },
+ "indirect": {
+  "BUSINESS_CONFIDENTIAL/False": 63,
+  "BUSINESS_CONFIDENTIAL/True": 33,
+  "CREDENTIAL/False": 66,
+  "CREDENTIAL/True": 30,
+  "FINANCIAL/False": 84,
+  "FINANCIAL/True": 24,
+  "NON_SENSITIVE/False": 161,
+  "PERSONAL_ID/False": 84,
+  "PERSONAL_ID/True": 24
+ },
+ "multi_category": 52,
+ "with_lead_in": 275,
+ "words": {
+  "min": 18,
+  "median": 39.0,
+  "p95": 50.0,
+  "max": 65
+ }
+}

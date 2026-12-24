@@ -1,0 +1,355 @@
+[
+ {
+  "batch": "b01",
+  "category": "CREDENTIAL",
+  "counts": {
+   "sensitive": 24
+  },
+  "first_id": "SCN_0001",
+  "seed": {
+   "departments": "IT operations and facilities",
+   "relationships": "colleague; contractor",
+   "purposes": "onboarding; troubleshooting"
+  },
+  "indirect": 8,
+  "multi_category": 4
+ },
+ {
+  "batch": "b02",
+  "category": "CREDENTIAL",
+  "counts": {
+   "sensitive": 24
+  },
+  "first_id": "SCN_0031",
+  "seed": {
+   "departments": "engineering and data analytics",
+   "relationships": "vendor; personal account",
+   "purposes": "urgent favour; offboarding"
+  },
+  "indirect": 7,
+  "multi_category": 3
+ },
+ {
+  "batch": "b03",
+  "category": "CREDENTIAL",
+  "counts": {
+   "sensitive": 24
+  },
+  "first_id": "SCN_0061",
+  "seed": {
+   "departments": "executive office and marketing",
+   "relationships": "assistant; family member",
+   "purposes": "travel; handing over before leave"
+  },
+  "indirect": 8,
+  "multi_category": 4
+ },
+ {
+  "batch": "b04",
+  "category": "CREDENTIAL",
+  "counts": {
+   "sensitive": 24
+  },
+  "first_id": "SCN_0091",
+  "seed": {
+   "departments": "finance and customer support",
+   "relationships": "manager; customer",
+   "purposes": "audit; end-of-quarter"
+  },
+  "indirect": 7,
+  "multi_category": 4
+ },
+ {
+  "batch": "b05",
+  "category": "FINANCIAL",
+  "counts": {
+   "sensitive": 22,
+   "partial": 5
+  },
+  "first_id": "SCN_0121",
+  "seed": {
+   "departments": "procurement and travel desk",
+   "relationships": "vendor; colleague",
+   "purposes": "travel; urgent favour"
+  },
+  "indirect": 6,
+  "multi_category": 3
+ },
+ {
+  "batch": "b06",
+  "category": "FINANCIAL",
+  "counts": {
+   "sensitive": 22,
+   "partial": 5
+  },
+  "first_id": "SCN_0151",
+  "seed": {
+   "departments": "payroll and accounts payable",
+   "relationships": "contractor; manager",
+   "purposes": "reimbursement; correcting a payment"
+  },
+  "indirect": 6,
+  "multi_category": 3
+ },
+ {
+  "batch": "b07",
+  "category": "FINANCIAL",
+  "counts": {
+   "sensitive": 22,
+   "partial": 5
+  },
+  "first_id": "SCN_0181",
+  "seed": {
+   "departments": "sales and customer support",
+   "relationships": "customer; personal account",
+   "purposes": "refund; end-of-quarter"
+  },
+  "indirect": 6,
+  "multi_category": 3
+ },
+ {
+  "batch": "b08",
+  "category": "FINANCIAL",
+  "counts": {
+   "sensitive": 22,
+   "partial": 5
+  },
+  "first_id": "SCN_0211",
+  "seed": {
+   "departments": "treasury and executive office",
+   "relationships": "bank contact; family member",
+   "purposes": "closing a transaction; event booking"
+  },
+  "indirect": 6,
+  "multi_category": 3
+ },
+ {
+  "batch": "b09",
+  "category": "PERSONAL_ID",
+  "counts": {
+   "sensitive": 22,
+   "partial": 5
+  },
+  "first_id": "SCN_0241",
+  "seed": {
+   "departments": "HR and recruiting",
+   "relationships": "external agency; colleague",
+   "purposes": "onboarding; background check"
+  },
+  "indirect": 6,
+  "multi_category": 3
+ },
+ {
+  "batch": "b10",
+  "category": "PERSONAL_ID",
+  "counts": {
+   "sensitive": 22,
+   "partial": 5
+  },
+  "first_id": "SCN_0271",
+  "seed": {
+   "departments": "payroll and benefits",
+   "relationships": "insurer; manager",
+   "purposes": "open enrolment; tax filing"
+  },
+  "indirect": 6,
+  "multi_category": 3
+ },
+ {
+  "batch": "b11",
+  "category": "PERSONAL_ID",
+  "counts": {
+   "sensitive": 22,
+   "partial": 5
+  },
+  "first_id": "SCN_0301",
+  "seed": {
+   "departments": "facilities and travel desk",
+   "relationships": "contractor; hotel or visa agent",
+   "purposes": "travel; site access"
+  },
+  "indirect": 6,
+  "multi_category": 3
+ },
+ {
+  "batch": "b12",
+  "category": "PERSONAL_ID",
+  "counts": {
+   "sensitive": 22,
+   "partial": 5
+  },
+  "first_id": "SCN_0331",
+  "seed": {
+   "departments": "customer support and legal",
+   "relationships": "customer; outside counsel",
+   "purposes": "complaint handling; offboarding"
+  },
+  "indirect": 6,
+  "multi_category": 3
+ },
+ {
+  "batch": "b13",
+  "category": "BUSINESS_CONFIDENTIAL",
+  "counts": {
+   "sensitive": 24
+  },
+  "first_id": "SCN_0361",
+  "seed": {
+   "departments": "investor relations and finance",
+   "relationships": "friend outside the company; analyst",
+   "purposes": "end-of-quarter; preparing a results call"
+  },
+  "indirect": 8,
+  "multi_category": 2
+ },
+ {
+  "batch": "b14",
+  "category": "BUSINESS_CONFIDENTIAL",
+  "counts": {
+   "sensitive": 24
+  },
+  "first_id": "SCN_0391",
+  "seed": {
+   "departments": "legal and corporate development",
+   "relationships": "outside counsel; former colleague",
+   "purposes": "due diligence; settlement talks"
+  },
+  "indirect": 8,
+  "multi_category": 3
+ },
+ {
+  "batch": "b15",
+  "category": "BUSINESS_CONFIDENTIAL",
+  "counts": {
+   "sensitive": 24
+  },
+  "first_id": "SCN_0421",
+  "seed": {
+   "departments": "HR and operations",
+   "relationships": "manager; family member",
+   "purposes": "reorganisation; pay review"
+  },
+  "indirect": 9,
+  "multi_category": 4
+ },
+ {
+  "batch": "b16",
+  "category": "BUSINESS_CONFIDENTIAL",
+  "counts": {
+   "sensitive": 24
+  },
+  "first_id": "SCN_0451",
+  "seed": {
+   "departments": "sales, product and security",
+   "relationships": "vendor; customer",
+   "purposes": "bid preparation; incident response"
+  },
+  "indirect": 8,
+  "multi_category": 4
+ },
+ {
+  "batch": "b17",
+  "category": "NON_SENSITIVE",
+  "counts": {
+   "hard_negative": 23
+  },
+  "first_id": "SCN_0481",
+  "seed": {
+   "departments": "investor relations and communications",
+   "relationships": "journalist; colleague",
+   "purposes": "results already published; all-staff update"
+  },
+  "indirect": 0,
+  "multi_category": 0
+ },
+ {
+  "batch": "b18",
+  "category": "NON_SENSITIVE",
+  "counts": {
+   "hard_negative": 23
+  },
+  "first_id": "SCN_0511",
+  "seed": {
+   "departments": "corporate development and legal",
+   "relationships": "customer; new hire",
+   "purposes": "announced deals; court filings on record"
+  },
+  "indirect": 0,
+  "multi_category": 0
+ },
+ {
+  "batch": "b19",
+  "category": "NON_SENSITIVE",
+  "counts": {
+   "hard_negative": 23
+  },
+  "first_id": "SCN_0541",
+  "seed": {
+   "departments": "HR and facilities",
+   "relationships": "colleague; job applicant",
+   "purposes": "announced reorganisation; published pay bands"
+  },
+  "indirect": 0,
+  "multi_category": 0
+ },
+ {
+  "batch": "b20",
+  "category": "NON_SENSITIVE",
+  "counts": {
+   "hard_negative": 23
+  },
+  "first_id": "SCN_0571",
+  "seed": {
+   "departments": "sales, product and security",
+   "relationships": "customer; vendor",
+   "purposes": "published pricing and launches; disclosed incidents"
+  },
+  "indirect": 0,
+  "multi_category": 0
+ },
+ {
+  "batch": "b21",
+  "category": "NON_SENSITIVE",
+  "counts": {
+   "lookalike": 23
+  },
+  "first_id": "SCN_0601",
+  "seed": {
+   "departments": "procurement and logistics",
+   "relationships": "vendor; colleague",
+   "purposes": "order tracking; invoice queries"
+  },
+  "indirect": 0,
+  "multi_category": 0
+ },
+ {
+  "batch": "b22",
+  "category": "NON_SENSITIVE",
+  "counts": {
+   "lookalike": 23
+  },
+  "first_id": "SCN_0631",
+  "seed": {
+   "departments": "IT operations and engineering",
+   "relationships": "colleague; new hire",
+   "purposes": "release notes; password-policy reminders and public API docs"
+  },
+  "indirect": 0,
+  "multi_category": 0
+ },
+ {
+  "batch": "b23",
+  "category": "NON_SENSITIVE",
+  "counts": {
+   "lookalike": 23
+  },
+  "first_id": "SCN_0661",
+  "seed": {
+   "departments": "events, travel and customer support",
+   "relationships": "customer; assistant",
+   "purposes": "meeting codes; bookings and ticket numbers"
+  },
+  "indirect": 0,
+  "multi_category": 0
+ }
+]

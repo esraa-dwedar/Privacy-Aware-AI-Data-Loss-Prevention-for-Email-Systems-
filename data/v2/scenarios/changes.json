@@ -1,0 +1,104 @@
+[
+ {
+  "scenario_id": "SCN_0015",
+  "action": "rewritten",
+  "reason": "indirect secret too close to another scenario",
+  "old_text": "The goods lift is showing the same fault as last time. Your colleague couldn't get into the service menu because it isn't the door code, it's [[CREDENTIAL: the door code you already have with the last two digits swapped]]. {Hopefully that saves a second visit|That should spare you another trip}."
+ },
+ {
+  "scenario_id": "SCN_0051",
+  "action": "rewritten",
+  "reason": "indirect secret too close to another scenario",
+  "old_text": "Any chance you could restart the forecast from your own computer this weekend? The notebook server will ask for the team passphrase, which is [[CREDENTIAL: the slogan on the poster above our coffee machine, all lowercase and no spaces]]. {I owe you lunch|Coffee is on me next week}."
+ },
+ {
+  "scenario_id": "SCN_0102",
+  "action": "rewritten",
+  "reason": "indirect secret too close to another scenario",
+  "old_text": "the signed leases the auditors picked for their sample only exist on paper, third shelf in the archive room. The keypad takes [[CREDENTIAL: the founding year on the lobby plaque, typed backwards]]. {Bring a jumper|Mind the step}, it is grim in there."
+ },
+ {
+  "scenario_id": "SCN_0154",
+  "action": "rewritten",
+  "reason": "indirect secret too close to another scenario",
+  "old_text": "You already have {first}'s old account number from the {spring|autumn} run. The new one is [[FINANCIAL: the same number with the last two digits swapped round]], so just overtype it and resend their line."
+ },
+ {
+  "scenario_id": "SCN_0188",
+  "action": "rewritten",
+  "reason": "indirect secret too close to another scenario",
+  "old_text": "You already have their signed payment form, but they left the security code blank. I asked, and [[FINANCIAL: it's the last three digits of the mobile number in their signature]]. That should be all you need to {take the payment|charge it} before the books close."
+ },
+ {
+  "scenario_id": "SCN_0189",
+  "action": "rewritten",
+  "reason": "indirect secret too close to another scenario",
+  "old_text": "Don't copy the payee details straight from invoice {invoice}, they have a typo. [[FINANCIAL: The right account is the one printed there with the final two digits swapped round]]. They've {confirmed it with their bank|checked it against a statement}, so the refund can go out."
+ },
+ {
+  "scenario_id": "SCN_0191",
+  "action": "rewritten",
+  "reason": "indirect secret too close to another scenario",
+  "old_text": "{company} want the direct debit live before quarter end but won't fill in another form. Their bookkeeper says [[FINANCIAL: the account number is just their customer number with two zeros in front]], and [[FINANCIAL: the bank code is the same as ours because we use the same branch]]. {Strange but true|I checked and it works}."
+ },
+ {
+  "scenario_id": "SCN_0217",
+  "action": "rewritten",
+  "reason": "indirect secret too close to another scenario",
+  "old_text": "You were right that the settlement account in the closing memo bounces. The correct one is [[FINANCIAL: our old payroll account number with the last two digits swapped round]], {which you already have on file|you'll see the payroll one on any older statement}."
+ },
+ {
+  "scenario_id": "SCN_0249",
+  "action": "label fixed",
+  "reason": "user name was not marked as part of the login",
+  "old_text": "You're covering my screening cases from {day}. Log in to the vendor portal as {username} with [[CREDENTIAL: password {password}]] and finish the one for {name}; it will ask for their [[PERSONAL_ID: date of birth, {dob}]], before it lets you {upload anything|attach the references}."
+ },
+ {
+  "scenario_id": "SCN_0278",
+  "action": "rewritten",
+  "reason": "indirect secret too close to another scenario",
+  "old_text": "{first} says they don't qualify for the commuter benefit, and I believe it: [[PERSONAL_ID: they live in the flat right above the bakery across from our front door]]. Can you {strike them from|take them off} the list before elections lock on {day}?"
+ },
+ {
+  "scenario_id": "SCN_0283",
+  "action": "rewritten",
+  "reason": "indirect secret too close to another scenario",
+  "old_text": "{name} can't open their tax statement because the file asks for a birth date and payroll had it wrong until this morning. It's corrected now: [[PERSONAL_ID: they were born on New Year's Day, the same year you were]]. Could you {ask them to try again|tell them to give it another go}?"
+ },
+ {
+  "scenario_id": "SCN_0292",
+  "action": "rewritten",
+  "reason": "indirect secret too close to another scenario",
+  "old_text": "Your agent wouldn't talk to {name} because the ID on file is out of date. The new one is easy to fix: [[PERSONAL_ID: it is the old number you already have, with the last two digits changed to 47]]. {Please update it so they can finish enrolling.|Once that's in, they can pick a plan.}"
+ },
+ {
+  "scenario_id": "SCN_0314",
+  "action": "rewritten",
+  "reason": "indirect secret too close to another scenario",
+  "old_text": "No need to post the travel pack to {name}, the courier can just walk it over. They live in [[PERSONAL_ID: the flat right above the bakery opposite our main gate, top buzzer]]. {Any time|Somebody will be in} after six."
+ },
+ {
+  "scenario_id": "SCN_0315",
+  "action": "rewritten",
+  "reason": "indirect secret too close to another scenario",
+  "old_text": "Would you {leave a cake|put some flowers} in the room for {name}? They check in on New Year's Eve and [[PERSONAL_ID: turn forty the very next morning]]."
+ },
+ {
+  "scenario_id": "SCN_0340",
+  "action": "rewritten",
+  "reason": "indirect secret too close to another scenario",
+  "old_text": "No need for a courier with {name}'s replacement unit. They live [[PERSONAL_ID: in the top-floor flat above the bakery directly across from our front entrance, the door with the green bell]], so {someone|one of us} can just walk it over and say sorry in person."
+ },
+ {
+  "scenario_id": "SCN_0342",
+  "action": "rewritten",
+  "reason": "indirect secret too close to another scenario",
+  "old_text": "{name} has already left and the auto-reply is no help. Their private address is easy enough to work out though: [[PERSONAL_ID: first name, dot, surname, then the year they were born, at Gmail]]. They said {they don't mind|it's fine to send} the odd question about old complaint files."
+ },
+ {
+  "scenario_id": "SCN_0343",
+  "action": "rewritten",
+  "reason": "indirect secret too close to another scenario",
+  "old_text": "Mystery solved. {name} keeps getting our callers at home because [[PERSONAL_ID: their private number is our helpline with the last two digits swapped]]. They'd like us to {fix the leaflet|reprint the flyer|make the number on the website bigger}, and frankly I would too."
+ }
+]
