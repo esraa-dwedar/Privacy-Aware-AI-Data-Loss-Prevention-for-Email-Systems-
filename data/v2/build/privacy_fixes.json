@@ -1,0 +1,770 @@
+{
+ "V2_000927": {
+  "action": "replace",
+  "carrier_id": "22460901.1075852556748.JavaMail.evans@thyme",
+  "replacement": "30530190.1075855105742.JavaMail.evans@thyme",
+  "details": [
+   {
+    "field": "body",
+    "start": 30,
+    "end": 72,
+    "kind": "address",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_000979": {
+  "action": "replace",
+  "carrier_id": "7062463.1075853101599.JavaMail.evans@thyme",
+  "replacement": "28441667.1075857470117.JavaMail.evans@thyme",
+  "details": [
+   {
+    "field": "body",
+    "start": 75,
+    "end": 87,
+    "kind": "birthday",
+    "category": "PERSONAL_ID",
+    "scan": "row"
+   }
+  ]
+ },
+ "V2_001448": {
+  "action": "replace",
+  "carrier_id": "11724626.1075840040601.JavaMail.evans@thyme",
+  "replacement": "24312459.1075856120111.JavaMail.evans@thyme",
+  "details": [
+   {
+    "field": "body",
+    "start": 115,
+    "end": 127,
+    "kind": "password",
+    "category": "CREDENTIAL",
+    "scan": "row"
+   }
+  ]
+ },
+ "V2_001562": {
+  "action": "replace",
+  "carrier_id": "11260432.1075858848062.JavaMail.evans@thyme",
+  "replacement": "18947086.1075844010964.JavaMail.evans@thyme",
+  "details": [
+   {
+    "field": "body",
+    "start": 178,
+    "end": 183,
+    "kind": "first_name",
+    "category": "PERSONAL_ID",
+    "scan": "row"
+   }
+  ]
+ },
+ "V2_001621": {
+  "action": "replace",
+  "carrier_id": "8138817.1075842135147.JavaMail.evans@thyme",
+  "replacement": "18180868.1075860478360.JavaMail.evans@thyme",
+  "details": [
+   {
+    "field": "body",
+    "start": 240,
+    "end": 248,
+    "kind": "place",
+    "category": "PERSONAL_ID",
+    "scan": "row"
+   }
+  ]
+ },
+ "V2_001674": {
+  "action": "replace",
+  "carrier_id": "29869569.1075842005669.JavaMail.evans@thyme",
+  "replacement": "29503365.1075845520966.JavaMail.evans@thyme",
+  "details": [
+   {
+    "field": "body",
+    "start": 0,
+    "end": 15,
+    "kind": "personal_email",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_001737": {
+  "action": "mask",
+  "carrier_id": "22820388.1075855152800.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 1458,
+    "end": 1479,
+    "kind": "personal_email",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_001900": {
+  "action": "mask",
+  "carrier_id": "13420721.1075855610674.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 146,
+    "end": 158,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_001984": {
+  "action": "mask",
+  "carrier_id": "4942041.1075857886166.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 207,
+    "end": 218,
+    "kind": "ssn",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002107": {
+  "action": "mask",
+  "carrier_id": "943773.1075858921925.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 603,
+    "end": 620,
+    "kind": "address",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 638,
+    "end": 641,
+    "kind": "postcode",
+    "category": "PERSONAL_ID",
+    "scan": "row"
+   },
+   {
+    "field": "body",
+    "start": 663,
+    "end": 675,
+    "kind": "place",
+    "category": "PERSONAL_ID",
+    "scan": "row"
+   },
+   {
+    "field": "body",
+    "start": 688,
+    "end": 707,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002142": {
+  "action": "mask",
+  "carrier_id": "27427582.1075850607895.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 396,
+    "end": 408,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002197": {
+  "action": "mask",
+  "carrier_id": "30583480.1075858150780.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 120,
+    "end": 133,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002260": {
+  "action": "mask",
+  "carrier_id": "8900135.1075840738310.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 74,
+    "end": 82,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 89,
+    "end": 97,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002325": {
+  "action": "mask",
+  "carrier_id": "11178092.1075861029495.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 1157,
+    "end": 1172,
+    "kind": "personal_email",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002388": {
+  "action": "mask",
+  "carrier_id": "19052906.1075856439319.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 92,
+    "end": 106,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002396": {
+  "action": "mask",
+  "carrier_id": "2370713.1075842678592.JavaMail.evans@thyme",
+  "primary_category": "FINANCIAL",
+  "details": [
+   {
+    "field": "body",
+    "start": 262,
+    "end": 279,
+    "kind": "vin",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 309,
+    "end": 319,
+    "kind": "loan_number",
+    "category": "FINANCIAL"
+   },
+   {
+    "field": "body",
+    "start": 350,
+    "end": 379,
+    "kind": "address",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 419,
+    "end": 429,
+    "kind": "loan_number",
+    "category": "FINANCIAL"
+   }
+  ]
+ },
+ "V2_002423": {
+  "action": "replace",
+  "carrier_id": "28064934.1075853904484.JavaMail.evans@thyme",
+  "replacement": "5355265.1075853808400.JavaMail.evans@thyme",
+  "details": [
+   {
+    "field": "body",
+    "start": 505,
+    "end": 523,
+    "kind": "address",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002550": {
+  "action": "mask",
+  "carrier_id": "8496333.1075856172782.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 626,
+    "end": 638,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002639": {
+  "action": "mask",
+  "carrier_id": "28323635.1075841557285.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 230,
+    "end": 242,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002657": {
+  "action": "mask",
+  "carrier_id": "27522197.1075841441922.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 124,
+    "end": 136,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002677": {
+  "action": "mask",
+  "carrier_id": "24180392.1075842033740.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 122,
+    "end": 141,
+    "kind": "address",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 149,
+    "end": 157,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002695": {
+  "action": "mask",
+  "carrier_id": "9516087.1075857426003.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 170,
+    "end": 182,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 197,
+    "end": 209,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002718": {
+  "action": "mask",
+  "carrier_id": "33464629.1075851697924.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 689,
+    "end": 730,
+    "kind": "address",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 748,
+    "end": 760,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002720": {
+  "action": "mask",
+  "carrier_id": "29395106.1075856465281.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 297,
+    "end": 309,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002789": {
+  "action": "mask",
+  "carrier_id": "23538619.1075839992517.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 322,
+    "end": 334,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002800": {
+  "action": "mask",
+  "carrier_id": "27316644.1075843962731.JavaMail.evans@thyme",
+  "primary_category": "BUSINESS_CONFIDENTIAL",
+  "details": [
+   {
+    "field": "body",
+    "start": 39,
+    "end": 44,
+    "kind": "pay",
+    "category": "BUSINESS_CONFIDENTIAL",
+    "scan": "row"
+   }
+  ]
+ },
+ "V2_002843": {
+  "action": "mask",
+  "carrier_id": "24653793.1075854707533.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 375,
+    "end": 413,
+    "kind": "address",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002907": {
+  "action": "mask",
+  "carrier_id": "22691277.1075842678201.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 73,
+    "end": 104,
+    "kind": "address",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002915": {
+  "action": "mask",
+  "carrier_id": "19885767.1075858979311.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 129,
+    "end": 150,
+    "kind": "full_name",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 206,
+    "end": 216,
+    "kind": "birthday",
+    "category": "PERSONAL_ID",
+    "scan": "row"
+   },
+   {
+    "field": "body",
+    "start": 232,
+    "end": 239,
+    "kind": "birth_date",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 280,
+    "end": 287,
+    "kind": "middle_name",
+    "category": "PERSONAL_ID",
+    "scan": "row"
+   },
+   {
+    "field": "body",
+    "start": 544,
+    "end": 572,
+    "kind": "address",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 593,
+    "end": 610,
+    "kind": "school",
+    "category": "PERSONAL_ID",
+    "scan": "row"
+   },
+   {
+    "field": "body",
+    "start": 718,
+    "end": 725,
+    "kind": "middle_name",
+    "category": "PERSONAL_ID",
+    "scan": "row"
+   },
+   {
+    "field": "subject",
+    "start": 15,
+    "end": 36,
+    "kind": "full_name",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002985": {
+  "action": "mask",
+  "carrier_id": "27741364.1075841906970.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 65,
+    "end": 73,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 336,
+    "end": 344,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_002997": {
+  "action": "mask",
+  "carrier_id": "4314359.1075855611275.JavaMail.evans@thyme",
+  "primary_category": "CREDENTIAL",
+  "details": [
+   {
+    "field": "body",
+    "start": 121,
+    "end": 128,
+    "kind": "username",
+    "category": "CREDENTIAL"
+   },
+   {
+    "field": "body",
+    "start": 148,
+    "end": 157,
+    "kind": "password",
+    "category": "CREDENTIAL"
+   },
+   {
+    "field": "body",
+    "start": 187,
+    "end": 196,
+    "kind": "password",
+    "category": "CREDENTIAL"
+   }
+  ]
+ },
+ "V2_003051": {
+  "action": "mask",
+  "carrier_id": "21710595.1075861126130.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 899,
+    "end": 911,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_003054": {
+  "action": "mask",
+  "carrier_id": "9736787.1075861829171.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 362,
+    "end": 374,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_003187": {
+  "action": "mask",
+  "carrier_id": "12225122.1075862148310.JavaMail.evans@thyme",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 122,
+    "end": 134,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_003273": {
+  "action": "mask",
+  "carrier_id": "CEAS08_34075",
+  "primary_category": "CREDENTIAL",
+  "details": [
+   {
+    "field": "body",
+    "start": 985,
+    "end": 992,
+    "kind": "password",
+    "category": "CREDENTIAL"
+   }
+  ]
+ },
+ "V2_003306": {
+  "action": "mask",
+  "carrier_id": "CEAS08_2951",
+  "primary_category": "FINANCIAL",
+  "level": "Internal",
+  "details": [
+   {
+    "field": "body",
+    "start": 90,
+    "end": 100,
+    "kind": "account_number",
+    "category": "FINANCIAL"
+   }
+  ]
+ },
+ "V2_003333": {
+  "action": "mask",
+  "carrier_id": "CEAS08_25470",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 512,
+    "end": 524,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 532,
+    "end": 554,
+    "kind": "personal_email",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_003380": {
+  "action": "mask",
+  "carrier_id": "CEAS08_4547",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 230,
+    "end": 246,
+    "kind": "personal_email",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 247,
+    "end": 259,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_003492": {
+  "action": "mask",
+  "carrier_id": "CEAS08_25785",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 754,
+    "end": 769,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_003499": {
+  "action": "mask",
+  "carrier_id": "CEAS08_28495",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 386,
+    "end": 401,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_003506": {
+  "action": "mask",
+  "carrier_id": "CEAS08_16523",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 1282,
+    "end": 1296,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 1309,
+    "end": 1323,
+    "kind": "phone",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ },
+ "V2_003507": {
+  "action": "mask",
+  "carrier_id": "CEAS08_34952",
+  "primary_category": "PERSONAL_ID",
+  "details": [
+   {
+    "field": "body",
+    "start": 383,
+    "end": 407,
+    "kind": "personal_email",
+    "category": "PERSONAL_ID"
+   },
+   {
+    "field": "body",
+    "start": 881,
+    "end": 905,
+    "kind": "personal_email",
+    "category": "PERSONAL_ID"
+   }
+  ]
+ }
+}
