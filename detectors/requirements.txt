@@ -1,0 +1,6 @@
+# on top of requirements-frozen.txt
+detect-secrets==1.5.0
+pyarrow           # needed by eval/run_all.py
+gliner            # optional second NER; install in its own environment
+anthropic         # optional, LLM classifier through the API
+# TruffleHog v3 is a separate binary: https://github.com/trufflesecurity/trufflehog
