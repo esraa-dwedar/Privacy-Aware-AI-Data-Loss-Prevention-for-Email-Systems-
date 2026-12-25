@@ -1,3 +1,5 @@
+# GPU build used for the RoBERTa results (Linux/Windows):
+#   pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
 annotated-doc==0.0.7
 annotated-types==0.8.0
 anyio==4.16.0
@@ -63,7 +65,7 @@ nbformat==5.11.1
 nest-asyncio2==1.7.4
 networkx==3.7
 numpy==2.4.6
-nvidia-cusolver-cu12 @ file:///tmp/claude-1000/-home-belalosaka-Projects-DLP-Evasion-Project/9f50c700-def8-4377-902b-0c01212d2464/scratchpad/wheels/nvidia_cusolver_cu12-11.7.1.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=e9e49843a7707e42022babb9bcfa33c29857a93b88020c4e4434656a655b698c
+nvidia-cusolver-cu12==11.7.1.2; sys_platform == "linux"
 packaging==26.4
 pandas==3.1.1
 pandocfilters==1.5.1
@@ -111,6 +113,7 @@ thinc==8.3.14
 threadpoolctl==3.8.0
 tinycss2==1.5.1
 tldextract==5.4.0
+torch==2.14.1
 tokenizers==0.23.3
 tornado==6.6.1
 tqdm==4.70.1
