@@ -182,7 +182,7 @@ PRESIDIO_MAP = {
 # Phase 1 definitions), LOCATION / DATE_TIME / NRP (far too common in ordinary email), URL.
 
 class PresidioDetector:
-    """Presidio's default English analyzer (spaCy en_core_web_lg), used as an off-the-shelf baseline.
+    """Presidio's English analyzer with the small spaCy model (en_core_web_sm), used as an off-the-shelf baseline.
     `threshold` is the minimum Presidio score; it is the only setting tuned (on validation)."""
     name = "presidio"
 
